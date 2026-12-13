@@ -84,6 +84,8 @@ pub enum Lang {
     Kw,
     /// Crimean Tatar
     Crh,
+    /// Croatian
+    Hr,
     /// Czech
     Cs,
     /// Old Czech
@@ -272,6 +274,8 @@ pub enum Lang {
     Sco,
     /// Scottish Gaelic
     Gd,
+    /// Serbian
+    Sr,
     /// Serbo-Croatian
     Sh,
     /// Sicilian
@@ -376,11 +380,11 @@ impl From<Edition> for Lang {
 
 impl Lang {
     pub const fn help_isos() -> &'static str {
-        "Supported isos: af | sq | am | arz | afb | ar | apc | ajp | hy | xcl | rup | as | aii | ast | az | ba | eu | be | bn | bcl | bg | my | ca | ceb | zh | yue | cmn | cim | cop | kw | crh | cs | zlw-ocs | da | nl | dum | egy | en | enm | ang | simple | eo | et | fo | fi | fr | frm | fro | gl | ka | de | goh | got | el | grc | gu | haw | he | hi | hu | is | io | id | izh | ia | ga | sga | it | ja | jv | kn | csb | kk | kix | km | ko | ku | kmr | ky | lld | lo | la | lv | lzz | lt | liv | lb | mk | mg | ms | ml | mt | gv | mr | mn | mi | nah | nv | nrf | se | no | nb | nn | oc | or | oj | cu | non | pi | rsk | fa | pdt | pl | zlw-opl | pt | urj-fin-pro | gem-pro | sla-pro | gmw-pro | pa | ro | ru | sa | sco | gd | sh | scn | sk | sl | dsb | es | su | sw | sv | syc | tl | tg | ta | tt | te | th | bo | tok | tr | ota | uk | unm | ur | ug | uz | vec | vi | vo | vot | cy | ady | fy | sah | yi | yo | zu"
+        "Supported isos: af | sq | am | arz | afb | ar | apc | ajp | hy | xcl | rup | as | aii | ast | az | ba | eu | be | bn | bcl | bg | my | ca | ceb | zh | yue | cmn | cim | cop | kw | crh | hr | cs | zlw-ocs | da | nl | dum | egy | en | enm | ang | simple | eo | et | fo | fi | fr | frm | fro | gl | ka | de | goh | got | el | grc | gu | haw | he | hi | hu | is | io | id | izh | ia | ga | sga | it | ja | jv | kn | csb | kk | kix | km | ko | ku | kmr | ky | lld | lo | la | lv | lzz | lt | liv | lb | mk | mg | ms | ml | mt | gv | mr | mn | mi | nah | nv | nrf | se | no | nb | nn | oc | or | oj | cu | non | pi | rsk | fa | pdt | pl | zlw-opl | pt | urj-fin-pro | gem-pro | sla-pro | gmw-pro | pa | ro | ru | sa | sco | gd | sr | sh | scn | sk | sl | dsb | es | su | sw | sv | syc | tl | tg | ta | tt | te | th | bo | tok | tr | ota | uk | unm | ur | ug | uz | vec | vi | vo | vot | cy | ady | fy | sah | yi | yo | zu"
     }
 
     pub const fn help_isos_coloured() -> &'static str {
-        "Supported isos: af | sq | am | arz | afb | ar | apc | ajp | hy | xcl | rup | as | aii | ast | az | ba | eu | be | bn | bcl | bg | my | ca | ceb | [32mzh[0m | yue | cmn | cim | cop | kw | crh | [32mcs[0m | zlw-ocs | da | [32mnl[0m | dum | egy | [32men[0m | enm | ang | [32msimple[0m | eo | et | fo | fi | [32mfr[0m | frm | fro | gl | ka | [32mde[0m | goh | got | [32mel[0m | grc | gu | haw | he | hi | hu | is | io | [32mid[0m | izh | ia | ga | sga | [32mit[0m | [32mja[0m | jv | kn | csb | kk | kix | km | [32mko[0m | [32mku[0m | kmr | ky | lld | lo | la | lv | lzz | lt | liv | lb | mk | mg | [32mms[0m | ml | mt | gv | mr | mn | mi | nah | nv | nrf | se | no | nb | nn | oc | or | oj | cu | non | pi | rsk | fa | pdt | [32mpl[0m | zlw-opl | [32mpt[0m | urj-fin-pro | gem-pro | sla-pro | gmw-pro | pa | ro | [32mru[0m | sa | sco | gd | sh | scn | sk | sl | dsb | [32mes[0m | su | sw | sv | syc | tl | tg | ta | tt | te | [32mth[0m | bo | tok | [32mtr[0m | ota | uk | unm | ur | ug | uz | vec | [32mvi[0m | vo | vot | cy | ady | fy | sah | yi | yo | zu"
+        "Supported isos: af | sq | am | arz | afb | ar | apc | ajp | hy | xcl | rup | as | aii | ast | az | ba | eu | be | bn | bcl | bg | my | ca | ceb | [32mzh[0m | yue | cmn | cim | cop | kw | crh | hr | [32mcs[0m | zlw-ocs | da | [32mnl[0m | dum | egy | [32men[0m | enm | ang | [32msimple[0m | eo | et | fo | fi | [32mfr[0m | frm | fro | gl | ka | [32mde[0m | goh | got | [32mel[0m | grc | gu | haw | he | hi | hu | is | io | [32mid[0m | izh | ia | ga | sga | [32mit[0m | [32mja[0m | jv | kn | csb | kk | kix | km | [32mko[0m | [32mku[0m | kmr | ky | lld | lo | la | lv | lzz | lt | liv | lb | mk | mg | [32mms[0m | ml | mt | gv | mr | mn | mi | nah | nv | nrf | se | no | nb | nn | oc | or | oj | cu | non | pi | rsk | fa | pdt | [32mpl[0m | zlw-opl | [32mpt[0m | urj-fin-pro | gem-pro | sla-pro | gmw-pro | pa | ro | [32mru[0m | sa | sco | gd | sr | sh | scn | sk | sl | dsb | [32mes[0m | su | sw | sv | syc | tl | tg | ta | tt | te | [32mth[0m | bo | tok | [32mtr[0m | ota | uk | unm | ur | ug | uz | vec | [32mvi[0m | vo | vot | cy | ady | fy | sah | yi | yo | zu"
     }
 
     pub const fn help_editions() -> &'static str {
@@ -420,6 +424,7 @@ impl Lang {
             Self::Cop => "Coptic",
             Self::Kw => "Cornish",
             Self::Crh => "Crimean Tatar",
+            Self::Hr => "Croatian",
             Self::Cs => "Czech",
             Self::Zlwocs => "Old Czech",
             Self::Da => "Danish",
@@ -514,6 +519,7 @@ impl Lang {
             Self::Sa => "Sanskrit",
             Self::Sco => "Scots",
             Self::Gd => "Scottish Gaelic",
+            Self::Sr => "Serbian",
             Self::Sh => "Serbo-Croatian",
             Self::Scn => "Sicilian",
             Self::Sk => "Slovak",
@@ -586,6 +592,7 @@ impl Lang {
             Self::Cop,
             Self::Kw,
             Self::Crh,
+            Self::Hr,
             Self::Cs,
             Self::Zlwocs,
             Self::Da,
@@ -680,6 +687,7 @@ impl Lang {
             Self::Sa,
             Self::Sco,
             Self::Gd,
+            Self::Sr,
             Self::Sh,
             Self::Scn,
             Self::Sk,
@@ -787,6 +795,7 @@ impl FromStr for Lang {
             "cop" => Ok(Self::Cop),
             "kw" => Ok(Self::Kw),
             "crh" => Ok(Self::Crh),
+            "hr" => Ok(Self::Hr),
             "cs" => Ok(Self::Cs),
             "zlw-ocs" => Ok(Self::Zlwocs),
             "da" => Ok(Self::Da),
@@ -881,6 +890,7 @@ impl FromStr for Lang {
             "sa" => Ok(Self::Sa),
             "sco" => Ok(Self::Sco),
             "gd" => Ok(Self::Gd),
+            "sr" => Ok(Self::Sr),
             "sh" => Ok(Self::Sh),
             "scn" => Ok(Self::Scn),
             "sk" => Ok(Self::Sk),
@@ -956,6 +966,7 @@ impl AsRef<str> for Lang {
             Self::Cop => "cop",
             Self::Kw => "kw",
             Self::Crh => "crh",
+            Self::Hr => "hr",
             Self::Cs => "cs",
             Self::Zlwocs => "zlw-ocs",
             Self::Da => "da",
@@ -1050,6 +1061,7 @@ impl AsRef<str> for Lang {
             Self::Sa => "sa",
             Self::Sco => "sco",
             Self::Gd => "gd",
+            Self::Sr => "sr",
             Self::Sh => "sh",
             Self::Scn => "scn",
             Self::Sk => "sk",
