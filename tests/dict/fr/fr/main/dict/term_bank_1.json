@@ -626,7 +626,7 @@
                             "data": {
                               "content": "summary-entry"
                             },
-                            "content": "1 exemple"
+                            "content": "2 exemples"
                           },
                           {
                             "tag": "div",
@@ -664,6 +664,46 @@
                                     },
                                     " beaucoup d’argent."
                                   ]
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "tag": "div",
+                            "data": {
+                              "content": "extra-info"
+                            },
+                            "content": {
+                              "tag": "div",
+                              "data": {
+                                "content": "example-sentence"
+                              },
+                              "content": [
+                                {
+                                  "tag": "div",
+                                  "data": {
+                                    "content": "example-sentence-a"
+                                  },
+                                  "lang": "fr",
+                                  "content": [
+                                    "— Mais cet homme est un voleur ! Il garde un argent qui ne lui appartient pas, il le ",
+                                    {
+                                      "tag": "span",
+                                      "data": {
+                                        "content": "bold-text"
+                                      },
+                                      "content": "mange"
+                                    },
+                                    " peut-être."
+                                  ]
+                                },
+                                {
+                                  "tag": "div",
+                                  "data": {
+                                    "content": "example-sentence-c"
+                                  },
+                                  "lang": "fr",
+                                  "content": "Émile Zola, Les Mystères de Marseille, 3ᵉ partie, chapitre 10, 1867"
                                 }
                               ]
                             }

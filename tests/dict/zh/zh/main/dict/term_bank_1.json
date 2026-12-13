@@ -67,50 +67,6 @@
           {
             "tag": "div",
             "data": {
-              "content": "related-words"
-            },
-            "lang": "zh",
-            "content": [
-              {
-                "tag": "div",
-                "data": {
-                  "content": "synonyms"
-                },
-                "content": {
-                  "tag": "ul",
-                  "data": {
-                    "content": "synonyms-list"
-                  },
-                  "content": [
-                    {
-                      "tag": "li",
-                      "data": {
-                        "content": "synonym-item"
-                      },
-                      "content": "啤的"
-                    },
-                    {
-                      "tag": "li",
-                      "data": {
-                        "content": "synonym-item"
-                      },
-                      "content": "畢威"
-                    },
-                    {
-                      "tag": "li",
-                      "data": {
-                        "content": "synonym-item"
-                      },
-                      "content": "畢露"
-                    }
-                  ]
-                }
-              }
-            ]
-          },
-          {
-            "tag": "div",
-            "data": {
               "content": "backlink"
             },
             "content": [

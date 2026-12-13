@@ -145,6 +145,16 @@
                       63
                     ]
                   ]
+                },
+                {
+                  "text": "— Mais cet homme est un voleur ! Il garde un argent qui ne lui appartient pas, il le mange peut-être.",
+                  "ref": "Émile Zola, Les Mystères de Marseille, 3ᵉ partie, chapitre 10, 1867",
+                  "bold_text_offsets": [
+                    [
+                      85,
+                      90
+                    ]
+                  ]
                 }
               ]
             },
