@@ -8,6 +8,7 @@
   <div class="dl-source-dropdown">
     <option value="af">Afrikaans</option>
   <option value="sq">Albanian</option>
+  <option value="am">Amharic</option>
   <option value="arz">Arabic, Egyptian</option>
   <option value="afb">Arabic, Gulf</option>
   <option value="ar">Arabic, MSA</option>
@@ -36,6 +37,7 @@
   <option value="cop">Coptic</option>
   <option value="kw">Cornish</option>
   <option value="crh">Crimean Tatar</option>
+  <option value="hr">Croatian</option>
   <option value="cs">Czech</option>
   <option value="zlw-ocs">Czech, Old</option>
   <option value="da">Danish</option>
@@ -110,6 +112,7 @@
   <option value="nn">Norwegian, Nynorsk</option>
   <option value="oc">Occitan</option>
   <option value="or">Odia</option>
+  <option value="oj">Ojibwe</option>
   <option value="cu">Old Church Slavonic</option>
   <option value="non">Old Norse</option>
   <option value="pi">Pali</option>
@@ -129,6 +132,7 @@
   <option value="sa">Sanskrit</option>
   <option value="sco">Scots</option>
   <option value="gd">Scottish Gaelic</option>
+  <option value="sr">Serbian</option>
   <option value="sh">Serbo-Croatian</option>
   <option value="scn">Sicilian</option>
   <option value="sk">Slovak</option>
@@ -150,6 +154,7 @@
   <option value="tr">Turkish</option>
   <option value="ota">Turkish, Ottoman</option>
   <option value="uk">Ukrainian</option>
+  <option value="unm">Unami</option>
   <option value="ur">Urdu</option>
   <option value="ug">Uyghur</option>
   <option value="uz">Uzbek</option>
@@ -172,6 +177,7 @@
   <div class="dl-target-dropdown">
     <option value="af">Afrikaans</option>
   <option value="sq">Albanian</option>
+  <option value="am">Amharic</option>
   <option value="arz">Arabic, Egyptian</option>
   <option value="afb">Arabic, Gulf</option>
   <option value="ar">Arabic, MSA</option>
@@ -200,6 +206,7 @@
   <option value="cop">Coptic</option>
   <option value="kw">Cornish</option>
   <option value="crh">Crimean Tatar</option>
+  <option value="hr">Croatian</option>
   <option value="cs">Czech</option>
   <option value="zlw-ocs">Czech, Old</option>
   <option value="da">Danish</option>
@@ -274,6 +281,7 @@
   <option value="nn">Norwegian, Nynorsk</option>
   <option value="oc">Occitan</option>
   <option value="or">Odia</option>
+  <option value="oj">Ojibwe</option>
   <option value="cu">Old Church Slavonic</option>
   <option value="non">Old Norse</option>
   <option value="pi">Pali</option>
@@ -293,6 +301,7 @@
   <option value="sa">Sanskrit</option>
   <option value="sco">Scots</option>
   <option value="gd">Scottish Gaelic</option>
+  <option value="sr">Serbian</option>
   <option value="sh">Serbo-Croatian</option>
   <option value="scn">Sicilian</option>
   <option value="sk">Slovak</option>
@@ -314,6 +323,7 @@
   <option value="tr">Turkish</option>
   <option value="ota">Turkish, Ottoman</option>
   <option value="uk">Ukrainian</option>
+  <option value="unm">Unami</option>
   <option value="ur">Urdu</option>
   <option value="ug">Uyghur</option>
   <option value="uz">Uzbek</option>
