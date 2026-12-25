@@ -21,8 +21,7 @@
       "adjective": [
         "extracted",
         [
-          "genitive accusative plural",
-          "nominative accusative plural"
+          "nominative/genitive/accusative plural"
         ]
       ]
     },
@@ -30,7 +29,7 @@
       "adjective": [
         "extracted",
         [
-          "genitive accusative singular"
+          "genitive/accusative singular"
         ]
       ]
     },
@@ -216,8 +215,7 @@
       "noun": [
         "extracted",
         [
-          "genitive accusative plural",
-          "nominative accusative plural"
+          "nominative/genitive/accusative plural"
         ]
       ]
     },
@@ -225,7 +223,7 @@
       "noun": [
         "extracted",
         [
-          "genitive accusative singular"
+          "genitive/accusative singular"
         ]
       ]
     },

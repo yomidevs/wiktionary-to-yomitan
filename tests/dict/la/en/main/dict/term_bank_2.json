@@ -140,13 +140,7 @@
       [
         "lego",
         [
-          "second-person singular present imperative passive"
-        ]
-      ],
-      [
-        "lego",
-        [
-          "second-person singular present passive indicative"
+          "second-person singular present imperative/indicative passive"
         ]
       ]
     ],
@@ -895,13 +889,7 @@
       [
         "lego",
         [
-          "second-person plural present imperative passive"
-        ]
-      ],
-      [
-        "lego",
-        [
-          "second-person plural present passive indicative"
+          "second-person plural present imperative/indicative passive"
         ]
       ]
     ],
@@ -2563,7 +2551,7 @@
       [
         "rectus",
         [
-          "dative/ablative plural masculine feminine neuter"
+          "dative/ablative plural masculine/feminine/neuter"
         ]
       ]
     ],
@@ -2864,13 +2852,7 @@
       [
         "cogito",
         [
-          "second-person singular present imperative passive"
-        ]
-      ],
-      [
-        "cogito",
-        [
-          "second-person singular present passive indicative"
+          "second-person singular present imperative/indicative passive"
         ]
       ]
     ],
@@ -3892,13 +3874,7 @@
       [
         "cogito",
         [
-          "second-person plural present imperative passive"
-        ]
-      ],
-      [
-        "cogito",
-        [
-          "second-person plural present passive indicative"
+          "second-person plural present imperative/indicative passive"
         ]
       ]
     ],
@@ -5673,7 +5649,7 @@
       [
         "pulcher",
         [
-          "dative/ablative plural masculine feminine neuter"
+          "dative/ablative plural masculine/feminine/neuter"
         ]
       ]
     ],
