@@ -866,5 +866,129 @@
         }
       ]
     }
+  },
+  "sein": {
+    "": {
+      "determiner": [
+        {
+          "gloss_tree": {
+            "his": {
+              "examples": [
+                {
+                  "text": "Daniel schickt seiner Schwester eine SMS.",
+                  "translation": "Daniel is sending a text to his sister.",
+                  "bold_text_offsets": [
+                    [
+                      15,
+                      21
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      28,
+                      31
+                    ]
+                  ]
+                },
+                {
+                  "text": "Der Kater spielt oft mit seinen Spielsachen.",
+                  "translation": "The cat often plays with his toys.",
+                  "bold_text_offsets": [
+                    [
+                      25,
+                      31
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      25,
+                      28
+                    ]
+                  ]
+                }
+              ]
+            },
+            "its (agreeing with a masculine or neuter noun)": {
+              "examples": [
+                {
+                  "text": "der Mond und sein Licht",
+                  "translation": "the moon and its light",
+                  "bold_text_offsets": [
+                    [
+                      13,
+                      17
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      13,
+                      16
+                    ]
+                  ]
+                },
+                {
+                  "text": "das Schaf und seine Lämmer",
+                  "translation": "the sheep and its lambs",
+                  "bold_text_offsets": [
+                    [
+                      14,
+                      19
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      14,
+                      17
+                    ]
+                  ]
+                }
+              ],
+              "children": {
+                "Used to express an approximate number, often with so.": {
+                  "tags": [
+                    "informal"
+                  ],
+                  "examples": [
+                    {
+                      "text": "Der kostet so seine zweihundert Euro.",
+                      "translation": "That one costs around two hundred euros.",
+                      "bold_text_offsets": [
+                        [
+                          14,
+                          19
+                        ]
+                      ]
+                    }
+                  ]
+                }
+              }
+            },
+            "one's": {
+              "examples": [
+                {
+                  "text": "Man muss seinem Herzen folgen.",
+                  "translation": "One must follow one’s heart.",
+                  "bold_text_offsets": [
+                    [
+                      9,
+                      15
+                    ]
+                  ],
+                  "bold_translation_offsets": [
+                    [
+                      16,
+                      21
+                    ]
+                  ]
+                }
+              ]
+            }
+          },
+          "etymology_text": "From Middle High German sein, sīn, from Old High German sīn, from Proto-West Germanic *sīn, from Proto-Germanic *sīnaz (“his own, her own, its own, their own”) (a reflexive possessive), from genitive of Proto-Indo-European *swé with denominative suffix Proto-Indo-European *-nós, equivalent to the genitive form of *se-.\nCognate with Low German sien (“his, its”), Dutch zijn (“his, its”), Danish sin (“his, her, its, their”), Old English sīn (“his, its”).",
+          "wlink": "https://en.wiktionary.org/wiki/sein#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/s/se/sein.html"
+        }
+      ]
+    }
   }
 }

@@ -100,5 +100,52 @@
         }
       ]
     }
+  ],
+  [
+    "sein",
+    "ipa",
+    {
+      "reading": "sein",
+      "transcriptions": [
+        {
+          "ipa": "/zaɪ̯n/",
+          "tags": [
+            "🇩🇪"
+          ]
+        },
+        {
+          "ipa": "/saɪ̯n/"
+        },
+        {
+          "ipa": "[saɛ̯n]",
+          "tags": [
+            "🇦🇹",
+            "Southern-Germany",
+            "🇨🇭"
+          ]
+        }
+      ]
+    }
+  ],
+  [
+    "seine",
+    "ipa",
+    {
+      "reading": "seine",
+      "transcriptions": [
+        {
+          "ipa": "/ˈzaɪ̯nə/",
+          "tags": [
+            "🇩🇪"
+          ]
+        },
+        {
+          "ipa": "/ˈsaɛ̯nɛ/",
+          "tags": [
+            "🇦🇹"
+          ]
+        }
+      ]
+    }
   ]
 ]

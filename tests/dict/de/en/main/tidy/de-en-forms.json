@@ -334,5 +334,75 @@
         ]
       ]
     }
+  },
+  "sein": {
+    "seine": {
+      "determiner": [
+        "extracted",
+        [
+          "nominative/accusative plural",
+          "nominative/accusative plural",
+          "nominative/accusative singular feminine/feminine"
+        ]
+      ]
+    },
+    "seines": {
+      "determiner": [
+        "extracted",
+        [
+          "genitive singular masculine/neuter"
+        ]
+      ]
+    },
+    "seiner": {
+      "determiner": [
+        "extracted",
+        [
+          "genitive plural",
+          "genitive/dative singular feminine"
+        ]
+      ]
+    },
+    "seinem": {
+      "determiner": [
+        "extracted",
+        [
+          "dative singular masculine/neuter"
+        ]
+      ]
+    },
+    "seinen": {
+      "determiner": [
+        "extracted",
+        [
+          "accusative singular masculine",
+          "dative plural"
+        ]
+      ]
+    },
+    "frühneuhochdeutsch": {
+      "determiner": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    },
+    "Sebastian Brant": {
+      "determiner": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    },
+    "Jacob Ruff": {
+      "determiner": [
+        "extracted",
+        [
+          "alternative"
+        ]
+      ]
+    }
   }
 }
