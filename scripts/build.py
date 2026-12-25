@@ -9,7 +9,7 @@ import re
 import sys
 from dataclasses import astuple, dataclass
 from pathlib import Path
-from typing import Any
+from typing import Any, TypedDict
 
 
 @dataclass
@@ -105,8 +105,58 @@ def write_warning(f) -> None:
     f.write("//! The source code can be found at scripts/build.py\n\n")
 
 
+class TagGroup(TypedDict):
+    """A group of tag_order.json."""
+
+    # Only for tags that exclude each other: active or passive, but not both
+    merge: bool
+    tags: list[str]
+
+
+def generate_merge_categories(tag_groups: dict[str, TagGroup], w) -> None:
+    idt = " " * 4
+    categories = {}
+    for name, group in tag_groups.items():
+        if group["merge"]:
+            name = name[0].upper() + name[1:]
+            categories[name] = [f'"{tag}"' for tag in group["tags"]]
+
+    w("/// The categories we merge tags by.\n")
+    w("#[derive(Debug, Clone, Copy, PartialEq, Eq)]\n")
+    w("pub enum Category {\n")
+    for name in categories:
+        w(f"{idt}{name},\n")
+    w("}\n\n")
+
+    w("#[rustfmt::skip]\n")
+    w("impl Category {\n")
+    w(f"{idt}/// In merge order.\n")
+    w(f"{idt}pub const ALL: [Self; {len(categories)}] = [\n")
+    for name in categories:
+        w(f"{idt * 2}Self::{name},\n")
+    w(f"{idt}];\n\n")
+    w(f"{idt}/// Its tags, in the order they are merged in.\n")
+    w(f"{idt}pub const fn tags(self) -> &'static [&'static str] {{\n")
+    w(f"{idt * 2}match self {{\n")
+    for name, tags in categories.items():
+        w(f"{idt * 3}Self::{name} => &[{', '.join(tags)}],\n")
+    w(f"{idt * 2}}}\n")
+    w(f"{idt}}}\n")
+    w("}\n\n")
+
+    w("/// The category of a tag, if any.\n")
+    w("#[rustfmt::skip]\n")
+    w("pub fn tag_category(tag: &str) -> Option<Category> {\n")
+    w(f"{idt}match tag {{\n")
+    for name, tags in categories.items():
+        w(f"{idt * 2}{' | '.join(tags)} => Some(Category::{name}),\n")
+    w(f"{idt * 2}_ => None,\n")
+    w(f"{idt}}}\n")
+    w("}\n\n")
+
+
 def generate_tags_rs(
-    tag_order: list[str],
+    tag_groups: dict[str, TagGroup],
     whitelisted_tags: list[WhitelistedTag],
     f,
 ) -> None:
@@ -140,11 +190,14 @@ def generate_tags_rs(
     w("/// Position of the tag in `tag_order.json`, if any.\n")
     w("pub fn tag_order(tag: &str) -> Option<usize> {\n")
     w(f"{idt}match tag {{\n")
+    tag_order = [tag for group in tag_groups.values() for tag in group["tags"]]
     for position, tag in enumerate(tag_order):
         w(f'{idt * 2}"{tag}" => Some({position}),\n')
     w(f"{idt * 2}_ => None,\n")
     w(f"{idt}}}\n")
     w("}\n\n")
+
+    generate_merge_categories(tag_groups, w)
 
     # Not sure why all of this was done in the original, it makes almost no sense
 
@@ -827,14 +880,11 @@ def main() -> None:
     if check_yomitan:
         check_yomitan_langs(langs)
 
-    tag_order: list[str] = []
     with path_tag_order_json.open() as f:
-        data = json.load(f)
-        for _, tags in data.items():
-            tag_order.extend(tags)
+        tag_groups = json.load(f)
     # Overwrite to ensure formatting
     with path_tag_order_json.open("w") as f:
-        json.dump(data, f, indent=4, ensure_ascii=False)
+        json.dump(tag_groups, f, indent=4, ensure_ascii=False)
 
     whitelisted_tags = load_sort_dump_tags(path_tag_bank_json)
     for wt in whitelisted_tags:
@@ -862,13 +912,13 @@ def main() -> None:
 
     # import sys
     # generate_lang_rs(langs, sys.stdout)
-    # generate_tags_rs(tag_order, sys.stdout)
+    # generate_tags_rs(tag_groups, whitelisted_tags, sys.stdout)
 
     with path_lang_rs.open("w") as f:
         generate_lang_rs(langs, f)
         print(f"Wrote rust code @ {path_lang_rs}")
     with path_tags_rs.open("w") as f:
-        generate_tags_rs(tag_order, whitelisted_tags, f)
+        generate_tags_rs(tag_groups, whitelisted_tags, f)
         print(f"Wrote rust code @ {path_tags_rs}")
     with path_tags_loc_rs.open("w") as f:
         generate_tags_localization_rs(locale, whitelisted_tags, f)

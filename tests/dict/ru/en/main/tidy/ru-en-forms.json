@@ -361,9 +361,7 @@
       "adjective": [
         "extracted",
         [
-          "genitive/dative feminine",
-          "instrumental feminine",
-          "prepositional feminine"
+          "genitive/dative/instrumental/prepositional feminine"
         ]
       ]
     },
@@ -372,8 +370,7 @@
         "extracted",
         [
           "accusative plural animate",
-          "genitive plural",
-          "prepositional plural"
+          "genitive/prepositional plural"
         ]
       ]
     },

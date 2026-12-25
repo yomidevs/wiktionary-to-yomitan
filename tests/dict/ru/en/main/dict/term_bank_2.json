@@ -770,19 +770,7 @@
       [
         "зимний",
         [
-          "genitive/dative feminine"
-        ]
-      ],
-      [
-        "зимний",
-        [
-          "instrumental feminine"
-        ]
-      ],
-      [
-        "зимний",
-        [
-          "prepositional feminine"
+          "genitive/dative/instrumental/prepositional feminine"
         ]
       ]
     ],
@@ -805,13 +793,7 @@
       [
         "зимний",
         [
-          "genitive plural"
-        ]
-      ],
-      [
-        "зимний",
-        [
-          "prepositional plural"
+          "genitive/prepositional plural"
         ]
       ]
     ],

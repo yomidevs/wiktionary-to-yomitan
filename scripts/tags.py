@@ -47,8 +47,8 @@ def main() -> None:
     tag_bank.extend(tag_bank_variety)
 
     order_tags = []
-    for group, tags in tag_order.items():
-        for cats in tags:
+    for group, tag_group in tag_order.items():
+        for cats in tag_group["tags"]:
             order_tags.append((group, cats))
     wtags = [WhitelistedTag(*row) for row in tag_bank]
 

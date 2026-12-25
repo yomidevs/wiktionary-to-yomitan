@@ -52,17 +52,17 @@ pub fn tag_order(tag: &str) -> Option<usize> {
         "conditional" => Some(45),
         "conditional-i" => Some(46),
         "conditional-ii" => Some(47),
-        "imperative" => Some(48),
-        "gerund" => Some(49),
-        "imperfective" => Some(50),
-        "perfective" => Some(51),
-        "active" => Some(52),
-        "passive" => Some(53),
-        "participle" => Some(54),
-        "subjunctive" => Some(55),
-        "indicative" => Some(56),
-        "hortative" => Some(57),
-        "interrogative" => Some(58),
+        "imperfective" => Some(48),
+        "perfective" => Some(49),
+        "active" => Some(50),
+        "passive" => Some(51),
+        "imperative" => Some(52),
+        "indicative" => Some(53),
+        "subjunctive" => Some(54),
+        "hortative" => Some(55),
+        "interrogative" => Some(56),
+        "gerund" => Some(57),
+        "participle" => Some(58),
         "weak" => Some(59),
         "strong" => Some(60),
         "mixed" => Some(61),
@@ -86,6 +86,68 @@ pub fn tag_order(tag: &str) -> Option<usize> {
         "object-plural" => Some(79),
         "negative" => Some(80),
         "combined-form" => Some(81),
+        _ => None,
+    }
+}
+
+/// The categories we merge tags by.
+#[derive(Debug, Clone, Copy, PartialEq, Eq)]
+pub enum Category {
+    Case,
+    Person,
+    Definitiveness,
+    Gender,
+    VerbAspect,
+    VerbVoice,
+    VerbMood,
+    VerbNonFinite,
+    VerbTypeGerman,
+}
+
+#[rustfmt::skip]
+impl Category {
+    /// In merge order.
+    pub const ALL: [Self; 9] = [
+        Self::Case,
+        Self::Person,
+        Self::Definitiveness,
+        Self::Gender,
+        Self::VerbAspect,
+        Self::VerbVoice,
+        Self::VerbMood,
+        Self::VerbNonFinite,
+        Self::VerbTypeGerman,
+    ];
+
+    /// Its tags, in the order they are merged in.
+    pub const fn tags(self) -> &'static [&'static str] {
+        match self {
+            Self::Case => &["nominative", "genitive", "dative", "accusative", "vocative", "ablative", "locative", "partitive", "instrumental", "prepositional"],
+            Self::Person => &["first-person", "second-person", "third-person"],
+            Self::Definitiveness => &["definite", "indefinite"],
+            Self::Gender => &["masculine", "feminine", "neuter", "common-gender"],
+            Self::VerbAspect => &["imperfective", "perfective"],
+            Self::VerbVoice => &["active", "passive"],
+            Self::VerbMood => &["imperative", "indicative", "subjunctive", "hortative", "interrogative"],
+            Self::VerbNonFinite => &["gerund", "participle"],
+            Self::VerbTypeGerman => &["weak", "strong", "mixed"],
+        }
+    }
+}
+
+/// The category of a tag, if any.
+#[rustfmt::skip]
+pub fn tag_category(tag: &str) -> Option<Category> {
+    match tag {
+        "nominative" | "genitive" | "dative" | "accusative" | "vocative" | "ablative" | "locative" | "partitive" | "instrumental" | "prepositional" => Some(Category::Case),
+        "first-person" | "second-person" | "third-person" => Some(Category::Person),
+        "definite" | "indefinite" => Some(Category::Definitiveness),
+        "masculine" | "feminine" | "neuter" | "common-gender" => Some(Category::Gender),
+        "imperfective" | "perfective" => Some(Category::VerbAspect),
+        "active" | "passive" => Some(Category::VerbVoice),
+        "imperative" | "indicative" | "subjunctive" | "hortative" | "interrogative" => Some(Category::VerbMood),
+        "gerund" | "participle" => Some(Category::VerbNonFinite),
+        "weak" | "strong" | "mixed" => Some(Category::VerbTypeGerman),
         _ => None,
     }
 }
