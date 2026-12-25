@@ -313,6 +313,32 @@ fn to_odoriji(lemma: &str) -> Option<String> {
 mod tests {
     use super::*;
 
+    fn make_test_postprocess_forms(received: &[&str], expected: &[&str]) {
+        let mut form_map = FormMap::default();
+        let tags = received.iter().map(|s| (*s).to_string()).collect();
+        form_map.insert("lemma", "form", "verb", FormSource::Extracted, tags);
+        postprocess_forms(&mut form_map);
+        let (_, _, _, _, tags) = form_map.flat_iter().next().unwrap();
+        assert_eq!(tags, expected);
+    }
+
+    #[test]
+    fn postprocess_forms_sorts_words() {
+        make_test_postprocess_forms(&["participle past"], &["past participle"]);
+    }
+
+    #[test]
+    fn postprocess_forms_does_not_repeat_rows() {
+        make_test_postprocess_forms(
+            &[
+                "nominative/accusative plural",
+                "plural nominative",
+                "plural accusative",
+            ],
+            &["nominative/accusative plural"],
+        );
+    }
+
     #[test]
     fn ja_odoriji() {
         assert_eq!(to_odoriji("日日"), Some("日々".to_string()));
