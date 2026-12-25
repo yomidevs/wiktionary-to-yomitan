@@ -208,6 +208,17 @@ def generate_tags_rs(
     w(f"{idt}}}\n")
     w("}\n\n")
 
+    w("/// The general version of a precise tag, if any: subjunctive-ii > subjunctive\n")
+    w("pub fn general_tag(tag: &str) -> Option<&'static str> {\n")
+    w(f"{idt}match tag {{\n")
+    for group in tag_groups.values():
+        for general, precise in group.get("precise", {}).items():
+            choices = " | ".join(f'"{tag}"' for tag in precise)
+            w(f'{idt * 2}{choices} => Some("{general}"),\n')
+    w(f"{idt * 2}_ => None,\n")
+    w(f"{idt}}}\n")
+    w("}\n\n")
+
     generate_merge_categories(tag_groups, w)
 
     # Not sure why all of this was done in the original, it makes almost no sense
