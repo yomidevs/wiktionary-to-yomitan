@@ -904,25 +904,13 @@
       [
         "gemischt",
         [
-          "genitive plural strong without-article"
+          "genitive plural strong"
         ]
       ],
       [
         "gemischt",
         [
           "genitive/dative singular feminine strong"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "genitive/dative singular feminine strong without-article"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "nominative singular masculine strong without-article"
         ]
       ],
       [
@@ -980,13 +968,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural strong without-article"
+          "nominative/accusative plural strong"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine strong without-article"
+          "nominative/accusative singular feminine strong"
         ]
       ]
     ],
@@ -1003,7 +991,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter strong without-article"
+          "nominative/accusative singular neuter strong"
         ]
       ]
     ],
@@ -1020,19 +1008,19 @@
       [
         "gemischt",
         [
-          "dative plural strong without-article"
+          "dative plural strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter strong without-article"
+          "genitive singular neuter strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine strong without-article"
+          "genitive/accusative singular masculine strong"
         ]
       ],
       [
@@ -1055,7 +1043,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter strong without-article"
+          "dative singular masculine/neuter strong"
         ]
       ]
     ],
@@ -1072,19 +1060,19 @@
       [
         "gemischt",
         [
-          "genitive plural comparative strong without-article"
+          "genitive plural comparative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/dative singular feminine comparative strong without-article"
+          "genitive/dative singular feminine comparative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative singular masculine comparative strong without-article"
+          "nominative singular masculine comparative strong"
         ]
       ]
     ],
@@ -1101,13 +1089,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural comparative strong without-article"
+          "nominative/accusative plural comparative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine comparative strong without-article"
+          "nominative/accusative singular feminine comparative strong"
         ]
       ]
     ],
@@ -1124,7 +1112,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter comparative strong without-article"
+          "nominative/accusative singular neuter comparative strong"
         ]
       ]
     ],
@@ -1141,19 +1129,19 @@
       [
         "gemischt",
         [
-          "dative plural comparative strong without-article"
+          "dative plural comparative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter comparative strong without-article"
+          "genitive singular neuter comparative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine comparative strong without-article"
+          "genitive/accusative singular masculine comparative strong"
         ]
       ],
       [
@@ -1176,7 +1164,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter comparative strong without-article"
+          "dative singular masculine/neuter comparative strong"
         ]
       ]
     ],
@@ -1193,19 +1181,19 @@
       [
         "gemischt",
         [
-          "genitive plural superlative strong without-article"
+          "genitive plural superlative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/dative singular feminine superlative strong without-article"
+          "genitive/dative singular feminine superlative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative singular masculine superlative strong without-article"
+          "nominative singular masculine superlative strong"
         ]
       ]
     ],
@@ -1222,13 +1210,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural superlative strong without-article"
+          "nominative/accusative plural superlative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine superlative strong without-article"
+          "nominative/accusative singular feminine superlative strong"
         ]
       ]
     ],
@@ -1245,7 +1233,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter superlative strong without-article"
+          "nominative/accusative singular neuter superlative strong"
         ]
       ]
     ],
@@ -1262,19 +1250,19 @@
       [
         "gemischt",
         [
-          "dative plural superlative strong without-article"
+          "dative plural superlative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter superlative strong without-article"
+          "genitive singular neuter superlative strong"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine superlative strong without-article"
+          "genitive/accusative singular masculine superlative strong"
         ]
       ],
       [
@@ -1297,7 +1285,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter superlative strong without-article"
+          "dative singular masculine/neuter superlative strong"
         ]
       ]
     ],

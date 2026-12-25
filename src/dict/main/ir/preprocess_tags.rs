@@ -6,8 +6,21 @@ use crate::{
 };
 
 pub fn preprocess_tags(edition: Edition, source: Lang, entry: &mut WordEntry) {
-    if (edition, source) == (Edition::Ja, Lang::Ja) {
-        preprocess_tags_ja_ja(entry);
+    match (edition, source) {
+        (Edition::Ja, Lang::Ja) => preprocess_tags_ja_ja(entry),
+        (Edition::En, Lang::De) => preprocess_tags_de_en(entry),
+        _ => (),
+    }
+}
+
+fn preprocess_tags_de_en(entry: &mut WordEntry) {
+    for form in &mut entry.forms {
+        let tags = &mut form.tags;
+        // Without article, the inflection is always strong
+        // https://en.wikipedia.org/wiki/German_adjectives#Strong_inflection
+        if tags.iter().any(|tag| tag == "strong") {
+            tags.retain(|tag| tag != "without-article");
+        }
     }
 }
 
