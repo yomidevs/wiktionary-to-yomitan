@@ -1,5 +1,5 @@
 mod tags_constants;
-pub use tags_constants::Pos;
+pub use tags_constants::{Pos, general_tag};
 use tags_constants::{TAG_BANK, tag_order};
 
 mod tags_localization;

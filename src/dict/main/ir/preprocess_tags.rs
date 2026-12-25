@@ -3,13 +3,31 @@
 use crate::{
     lang::{Edition, Lang},
     models::kaikki::WordEntry,
+    tags::general_tag,
 };
 
 pub fn preprocess_tags(edition: Edition, source: Lang, entry: &mut WordEntry) {
+    if edition == Edition::En {
+        remove_general_tags(entry);
+    }
+
     match (edition, source) {
         (Edition::Ja, Lang::Ja) => preprocess_tags_ja_ja(entry),
         (Edition::En, Lang::De) => preprocess_tags_de_en(entry),
         _ => (),
+    }
+}
+
+/// The English edition gives both the general and the precise tag of some table headers:
+/// ["subjunctive", "subjunctive-ii"] -> ["subjunctive-ii"]
+fn remove_general_tags(entry: &mut WordEntry) {
+    for form in &mut entry.forms {
+        let general: Vec<_> = form
+            .tags
+            .iter()
+            .filter_map(|tag| general_tag(tag))
+            .collect();
+        form.tags.retain(|tag| !general.contains(&tag.as_str()));
     }
 }
 

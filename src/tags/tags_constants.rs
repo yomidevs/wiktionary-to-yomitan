@@ -94,6 +94,17 @@ pub fn tag_order(tag: &str) -> Option<usize> {
     }
 }
 
+/// The general version of a precise tag, if any: subjunctive-ii > subjunctive
+pub fn general_tag(tag: &str) -> Option<&'static str> {
+    match tag {
+        "future-i" | "future-ii" => Some("future"),
+        "perfect-i" | "perfect-ii" => Some("perfect"),
+        "conditional-i" | "conditional-ii" => Some("conditional"),
+        "subjunctive-i" | "subjunctive-ii" => Some("subjunctive"),
+        _ => None,
+    }
+}
+
 /// The categories we merge tags by.
 #[derive(Debug, Clone, Copy, PartialEq, Eq)]
 pub enum Category {
