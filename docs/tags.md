@@ -49,7 +49,7 @@ See the relevant section in [css](css.md).
 
 In the main dictionary, tag order depends on its type:
 
-1. **Inflection tags**: we sort them ourselves when building the dictionary, using `assets/tag_order.json`. While this file has categories (formatility, cases etc.), those are later strip and serve only as visual help. The sorting is done with the flattened list.
+1. **Inflection tags**: we sort them ourselves when building the dictionary, using `assets/tags/tag_order.json`. While this file has categories (formatility, cases etc.), those are later strip and serve only as visual help. The sorting is done with the flattened list.
 Tag postprocessing is only done for _forms_ after building the whole intermediate representation, to only sort once with every extracted tag. The relevant function is `src/dict/main.rs::postprocess_forms`.
 They appear in the order they are in the dictionary.
 2. **Top-level tags**: are sorted by yomitan based on `sortingOrder` (see below) of the `tag_bank_term_1.json` shipped with the dictionary. The relevant yomitan code can be found [here](https://github.com/yomidevs/yomitan/blob/e03bae777aa161783ce00128cdc81de221fda56f/ext/js/language/translator.js#L1124). They may **NOT** appear in the order they are in the dictionary.
@@ -57,7 +57,7 @@ They appear in the order they are in the dictionary.
 
 ## Tag processing
 
-Tag processing is ruled by `tag_bank_term` files. Currently, there are two: `assets/tag_bank_term.json` and `assets/tag_bank_term_variety.json`, separated only for visibility, but later merged via the build script in `tag_constants.rs`. The items of this JSON list are a custom version of:
+Tag processing is ruled by `tag_bank_term` files. Currently, there are two: `assets/tags/tag_bank_term.json` and `assets/tags/tag_bank_term_variety.json`, separated only for visibility, but later merged via the build script in `tag_constants.rs`. The items of this JSON list are a custom version of:
 
 ```typescript
 type TagInformation = [
@@ -119,7 +119,7 @@ Each entry is a pair of `[short, long]` forms, where `short` is shown in the dic
 
 The `short` field can be left empty, in which case we default to using `long` at both places.
 
-The key must match the 4th field of the corresponding entry in `assets/tag_bank_term.json`.
+The key must match the 4th field of the corresponding entry in `assets/tags/tag_bank_term.json`.
 When that field is a string, use it directly. When it is an array, use the **first** element (the primary alias):
 ```json
 ["v", "partOfSpeech", -1, "verb", 1]
@@ -139,7 +139,7 @@ You do not need to localize every tag: any tag without a localization entry will
 On how to write a `tags_{iso}.json` localization file.
 
 * Start with a simple subset. If you are familiar with the dictionary, localize the most common tags first. You can also localize a common category like `partOfSpech`
-* (_For finding the English long tag_) Be familiar with long tag forms of `assets/tag_bank_term.json`. Reminder that you only need to localize the first element. If the tag is not yet localized, the English long tag is displayed on hovering a tag.
+* (_For finding the English long tag_) Be familiar with long tag forms of `assets/tags/tag_bank_term.json`. Reminder that you only need to localize the first element. If the tag is not yet localized, the English long tag is displayed on hovering a tag.
 * (_For finding the localized long tag_) You can check what wiktextract does when translating `raw_tags` to `tags`/`topics` and do the inverse. For instance, this is the relevant file for [Japanese](https://github.com/tatuylonen/wiktextract/blob/master/src/wiktextract/extractor/ja/tags.py), and this one for [Greek](https://github.com/tatuylonen/wiktextract/blob/master/src/wiktextract/extractor/el/tags.py). To chose between aliases that get normalized in wiktextract, consulting Wiktionary can be a solution (and sometimes, they happen to [document](https://ja.wiktionary.org/wiki/テンプレート:context) it), but ultimately is a matter of personal taste.
 * (_For Japanese_) Because of the Japanese-focused roots of yomitan, one can take inspiration of the [official JMDict page](https://www.edrdg.org/jmwsgi/edhelp.py?svc=jmdict&sid=#kw_pos) (found in the yomitan [wiki](https://github.com/yomidevs/yomitan/blob/master/docs/making-yomitan-dictionaries.md))
 * (_For finding the localized short tag_) One can take inspiration, among other places, from wordreference abbreviations. Here is the one for [Japanese](https://www.wordreference.com/english/abbreviationsWRD.aspx?dict=jaen), and this one for [Greek](https://www.wordreference.com/english/abbreviationsWRD.aspx?dict=gren).

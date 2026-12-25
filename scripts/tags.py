@@ -34,10 +34,10 @@ class WhitelistedTag:
 
 
 def main() -> None:
-    jsons_root = ASSETS_PATH
-    path_tag_order_json = jsons_root / "tag_order.json"
-    path_tag_bank_json = jsons_root / "tag_bank_term.json"
-    path_tag_bank_variety_json = jsons_root / "tag_bank_term_variety.json"
+    tags_root = ASSETS_PATH / "tags"
+    path_tag_order_json = tags_root / "tag_order.json"
+    path_tag_bank_json = tags_root / "tag_bank_term.json"
+    path_tag_bank_variety_json = tags_root / "tag_bank_term_variety.json"
     with path_tag_bank_json.open("r", encoding="utf-8") as f:
         tag_bank = json.load(f)
     with path_tag_bank_variety_json.open("r", encoding="utf-8") as f:
