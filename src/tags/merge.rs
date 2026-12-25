@@ -2,64 +2,7 @@ use crate::Map;
 
 use crate::models::kaikki::Tag;
 use crate::tags::TAG_SEP;
-
-/// Define the merge categories with their tag words.
-///
-/// Registering the words once via the macro gives both the list the merges use, and the
-/// [`tag_category`] match, so the two cannot drift apart.
-macro_rules! categories {
-    ($($variant:ident => [$($word:literal),+ $(,)?],)+) => {
-        /// The categories we merge tags by.
-        #[derive(Debug, Clone, Copy, PartialEq, Eq)]
-        enum Category {
-            $($variant,)+
-        }
-
-        impl Category {
-            /// In merge order.
-            const ALL: [Self; [$(Self::$variant,)+].len()] = [$(Self::$variant,)+];
-
-            /// Its tag words, in the order they are merged in.
-            const fn tags(self) -> &'static [&'static str] {
-                match self {
-                    $(Self::$variant => &[$($word,)+],)+
-                }
-            }
-        }
-
-        /// The category of a tag word, if any.
-        fn tag_category(word: &str) -> Option<Category> {
-            match word {
-                $($($word)|+ => Some(Category::$variant),)+
-                _ => None,
-            }
-        }
-    };
-}
-
-// Everything but the person tags is a subset of tag_order.json.
-// TODO: At some point, generate those from that file
-categories! {
-    Person => ["first-person", "second-person", "third-person"],
-    Case => [
-        "nominative",
-        "genitive",
-        "dative",
-        "accusative",
-        "vocative",
-        "ablative",
-        "locative",
-        "partitive",
-    ],
-    Voice => ["active", "passive"],
-    Aspect => ["imperfective", "perfective"],
-    Mood => ["imperative", "subjunctive", "indicative", "hortative", "interrogative"],
-    NonFinite => ["gerund", "participle"],
-    // [ko-en]
-    Definitiveness => ["definite", "indefinite"],
-    Gender => ["masculine", "feminine", "neuter"],
-    GermanVerbType => ["weak", "strong", "mixed"],
-}
+use crate::tags::tags_constants::{Category, tag_category};
 
 impl Category {
     /// Join tags of this category: first-person, third-person > "first/third-person"

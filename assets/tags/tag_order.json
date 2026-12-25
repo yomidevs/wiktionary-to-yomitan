@@ -1,108 +1,174 @@
 {
-    "formality": [
-        "informal",
-        "formal"
-    ],
-    "cases": [
-        "nominative",
-        "genitive",
-        "dative",
-        "accusative",
-        "vocative",
-        "ablative",
-        "locative",
-        "partitive",
-        "instrumental",
-        "prepositional"
-    ],
-    "persons": [
-        "first-person",
-        "second-person",
-        "third-person",
-        "first",
-        "second",
-        "third",
-        "first-person-semantically",
-        "second-person-semantically",
-        "third-person-semantically"
-    ],
-    "numbers": [
-        "singular",
-        "plural",
-        "plural-only"
-    ],
-    "definitiveness": [
-        "definite",
-        "indefinite"
-    ],
-    "genders": [
-        "masculine",
-        "feminine",
-        "neuter",
-        "common-gender"
-    ],
-    "animacy": [
-        "inanimate",
-        "animate"
-    ],
-    "comparativeForms": [
-        "comparative",
-        "positive",
-        "superlative"
-    ],
-    "tenses": [
-        "present",
-        "past",
-        "non-past",
-        "future",
-        "future-i",
-        "future-ii",
-        "perfect",
-        "pluperfect",
-        "aorist",
-        "imperfect",
-        "conditional",
-        "conditional-i",
-        "conditional-ii"
-    ],
-    "verbForms": [
-        "imperative",
-        "gerund",
-        "imperfective",
-        "perfective",
-        "active",
-        "passive",
-        "participle",
-        "subjunctive",
-        "indicative",
-        "hortative",
-        "interrogative"
-    ],
-    "germanVerbType": [
-        "weak",
-        "strong",
-        "mixed"
-    ],
-    "modifiers": [
-        "adjective",
-        "noun-from-verb",
-        "infinitive",
-        "adverbial",
-        "emphatic",
-        "relational",
-        "diminutive",
-        "poetic",
-        "regional",
-        "rare",
-        "augmentative",
-        "archaic",
-        "with-genitive",
-        "object-first-person",
-        "object-second-person",
-        "object-third-person",
-        "object-singular",
-        "object-plural",
-        "negative",
-        "combined-form"
-    ]
+    "formality": {
+        "merge": false,
+        "tags": [
+            "informal",
+            "formal"
+        ]
+    },
+    "case": {
+        "merge": true,
+        "tags": [
+            "nominative",
+            "genitive",
+            "dative",
+            "accusative",
+            "vocative",
+            "ablative",
+            "locative",
+            "partitive",
+            "instrumental",
+            "prepositional"
+        ]
+    },
+    "person": {
+        "merge": true,
+        "tags": [
+            "first-person",
+            "second-person",
+            "third-person"
+        ]
+    },
+    "personShort": {
+        "merge": false,
+        "tags": [
+            "first",
+            "second",
+            "third"
+        ]
+    },
+    "personSemantically": {
+        "merge": false,
+        "tags": [
+            "first-person-semantically",
+            "second-person-semantically",
+            "third-person-semantically"
+        ]
+    },
+    "number": {
+        "merge": false,
+        "tags": [
+            "singular",
+            "plural"
+        ]
+    },
+    "pluralOnly": {
+        "merge": false,
+        "tags": [
+            "plural-only"
+        ]
+    },
+    "definitiveness": {
+        "merge": true,
+        "tags": [
+            "definite",
+            "indefinite"
+        ]
+    },
+    "gender": {
+        "merge": true,
+        "tags": [
+            "masculine",
+            "feminine",
+            "neuter",
+            "common-gender"
+        ]
+    },
+    "animacy": {
+        "merge": false,
+        "tags": [
+            "inanimate",
+            "animate"
+        ]
+    },
+    "comparativeForm": {
+        "merge": false,
+        "tags": [
+            "comparative",
+            "positive",
+            "superlative"
+        ]
+    },
+    "tense": {
+        "merge": false,
+        "tags": [
+            "present",
+            "past",
+            "non-past",
+            "future",
+            "future-i",
+            "future-ii",
+            "perfect",
+            "pluperfect",
+            "aorist",
+            "imperfect",
+            "conditional",
+            "conditional-i",
+            "conditional-ii"
+        ]
+    },
+    "verbAspect": {
+        "merge": true,
+        "tags": [
+            "imperfective",
+            "perfective"
+        ]
+    },
+    "verbVoice": {
+        "merge": true,
+        "tags": [
+            "active",
+            "passive"
+        ]
+    },
+    "verbMood": {
+        "merge": true,
+        "tags": [
+            "imperative",
+            "indicative",
+            "subjunctive",
+            "hortative",
+            "interrogative"
+        ]
+    },
+    "verbNonFinite": {
+        "merge": true,
+        "tags": [
+            "gerund",
+            "participle"
+        ]
+    },
+    "verbTypeGerman": {
+        "merge": true,
+        "tags": [
+            "weak",
+            "strong",
+            "mixed"
+        ]
+    },
+    "modifier": {
+        "merge": false,
+        "tags": [
+            "adjective",
+            "noun-from-verb",
+            "infinitive",
+            "adverbial",
+            "emphatic",
+            "relational",
+            "diminutive",
+            "poetic",
+            "regional",
+            "rare",
+            "augmentative",
+            "archaic",
+            "with-genitive",
+            "object-first-person",
+            "object-second-person",
+            "object-third-person",
+            "object-singular",
+            "object-plural",
+            "negative",
+            "combined-form"
+        ]
+    }
 }
