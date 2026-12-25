@@ -733,5 +733,165 @@
     ],
     0,
     ""
+  ],
+  [
+    "seine",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "nominative/accusative plural"
+        ]
+      ],
+      [
+        "sein",
+        [
+          "nominative/accusative plural"
+        ]
+      ],
+      [
+        "sein",
+        [
+          "nominative/accusative singular feminine/feminine"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "seines",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "genitive singular masculine/neuter"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "seiner",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "genitive plural"
+        ]
+      ],
+      [
+        "sein",
+        [
+          "genitive/dative singular feminine"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "seinem",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "dative singular masculine/neuter"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "seinen",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "accusative singular masculine"
+        ]
+      ],
+      [
+        "sein",
+        [
+          "dative plural"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "frühneuhochdeutsch",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "alternative"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "Sebastian Brant",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "alternative"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "Jacob Ruff",
+    "",
+    "non-lemma",
+    "",
+    0,
+    [
+      [
+        "sein",
+        [
+          "alternative"
+        ]
+      ]
+    ],
+    0,
+    ""
   ]
 ]

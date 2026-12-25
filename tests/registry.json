@@ -35950,6 +35950,1076 @@
           "lang": "German",
           "lang_code": "de"
         }
+      },
+      {
+        "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/s/se/sein.html",
+        "download_url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/s/se/sein.jsonl",
+        "json": {
+          "word": "sein",
+          "pos": "det",
+          "senses": [
+            {
+              "examples": [
+                {
+                  "text": "Daniel schickt seiner Schwester eine SMS.",
+                  "bold_text_offsets": [
+                    [
+                      15,
+                      21
+                    ]
+                  ],
+                  "translation": "Daniel is sending a text to his sister.",
+                  "english": "Daniel is sending a text to his sister.",
+                  "bold_translation_offsets": [
+                    [
+                      28,
+                      31
+                    ]
+                  ],
+                  "type": "example"
+                },
+                {
+                  "text": "Der Kater spielt oft mit seinen Spielsachen.",
+                  "bold_text_offsets": [
+                    [
+                      25,
+                      31
+                    ]
+                  ],
+                  "translation": "The cat often plays with his toys.",
+                  "english": "The cat often plays with his toys.",
+                  "bold_translation_offsets": [
+                    [
+                      25,
+                      28
+                    ]
+                  ],
+                  "type": "example"
+                }
+              ],
+              "links": [
+                [
+                  "his",
+                  "his"
+                ]
+              ],
+              "glosses": [
+                "his"
+              ],
+              "categories": [
+                "German terms with usage examples"
+              ]
+            },
+            {
+              "examples": [
+                {
+                  "text": "der Mond und sein Licht",
+                  "bold_text_offsets": [
+                    [
+                      13,
+                      17
+                    ]
+                  ],
+                  "translation": "the moon and its light",
+                  "english": "the moon and its light",
+                  "bold_translation_offsets": [
+                    [
+                      13,
+                      16
+                    ]
+                  ],
+                  "type": "example"
+                },
+                {
+                  "text": "das Schaf und seine Lämmer",
+                  "bold_text_offsets": [
+                    [
+                      14,
+                      19
+                    ]
+                  ],
+                  "translation": "the sheep and its lambs",
+                  "english": "the sheep and its lambs",
+                  "bold_translation_offsets": [
+                    [
+                      14,
+                      17
+                    ]
+                  ],
+                  "type": "example"
+                }
+              ],
+              "links": [
+                [
+                  "its",
+                  "its"
+                ]
+              ],
+              "glosses": [
+                "its (agreeing with a masculine or neuter noun)"
+              ],
+              "categories": [
+                "German terms with usage examples"
+              ]
+            },
+            {
+              "examples": [
+                {
+                  "text": "Der kostet so seine zweihundert Euro.",
+                  "bold_text_offsets": [
+                    [
+                      14,
+                      19
+                    ]
+                  ],
+                  "translation": "That one costs around two hundred euros.",
+                  "english": "That one costs around two hundred euros.",
+                  "type": "example"
+                }
+              ],
+              "links": [
+                [
+                  "its",
+                  "its"
+                ],
+                [
+                  "so",
+                  "so#German"
+                ]
+              ],
+              "raw_glosses": [
+                "its (agreeing with a masculine or neuter noun)",
+                "(informal) Used to express an approximate number, often with so."
+              ],
+              "glosses": [
+                "its (agreeing with a masculine or neuter noun)",
+                "Used to express an approximate number, often with so."
+              ],
+              "categories": [
+                "German informal terms",
+                "German terms with usage examples"
+              ],
+              "tags": [
+                "informal"
+              ]
+            },
+            {
+              "examples": [
+                {
+                  "text": "Man muss seinem Herzen folgen.",
+                  "bold_text_offsets": [
+                    [
+                      9,
+                      15
+                    ]
+                  ],
+                  "translation": "One must follow one’s heart.",
+                  "english": "One must follow one’s heart.",
+                  "bold_translation_offsets": [
+                    [
+                      16,
+                      21
+                    ]
+                  ],
+                  "type": "example"
+                }
+              ],
+              "links": [
+                [
+                  "one's",
+                  "one's"
+                ]
+              ],
+              "glosses": [
+                "one's"
+              ],
+              "categories": [
+                "German terms with usage examples"
+              ]
+            }
+          ],
+          "categories": [
+            "German copulative verbs",
+            "German determiners",
+            "German entries with incorrect language header",
+            "German lemmas",
+            "German non-lemma forms",
+            "German possessive determiners",
+            "German possessive pronouns",
+            "German pronoun forms",
+            "German suppletive verbs",
+            "German terms derived from Middle High German",
+            "German terms derived from Old High German",
+            "German terms derived from Proto-Germanic",
+            "German terms derived from Proto-Indo-European",
+            "German terms derived from Proto-West Germanic",
+            "German terms inherited from Middle High German",
+            "German terms inherited from Old High German",
+            "German terms inherited from Proto-Germanic",
+            "German terms inherited from Proto-West Germanic",
+            "German terms with homophones",
+            "Pages with 19 entries",
+            "Pages with entries",
+            "Rhymes:German/aɪ̯n",
+            "Rhymes:German/aɪ̯n/1 syllable"
+          ],
+          "forms": [
+            {
+              "form": "no-table-tags",
+              "source": "declension",
+              "tags": [
+                "table-tags"
+              ]
+            },
+            {
+              "form": "g",
+              "source": "declension",
+              "tags": [
+                "inflection-template"
+              ]
+            },
+            {
+              "form": "sein",
+              "tags": [
+                "masculine",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "feminine",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "sein",
+              "tags": [
+                "neuter",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "nominative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seines",
+              "tags": [
+                "genitive",
+                "masculine",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seiner",
+              "tags": [
+                "feminine",
+                "genitive",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seines",
+              "tags": [
+                "genitive",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seiner",
+              "tags": [
+                "genitive",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seinem",
+              "tags": [
+                "dative",
+                "masculine",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seiner",
+              "tags": [
+                "dative",
+                "feminine",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seinem",
+              "tags": [
+                "dative",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seinen",
+              "tags": [
+                "dative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seinen",
+              "tags": [
+                "accusative",
+                "masculine",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "accusative",
+                "feminine",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "sein",
+              "tags": [
+                "accusative",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "accusative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "no-table-tags",
+              "source": "declension",
+              "tags": [
+                "table-tags"
+              ]
+            },
+            {
+              "form": "l-self",
+              "source": "declension",
+              "tags": [
+                "inflection-template"
+              ]
+            },
+            {
+              "form": "mein",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "masculine",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "meine",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "mein",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "neuter",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "meine",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dein",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Dein",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "deine",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Deine",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dein",
+              "tags": [
+                "error-unrecognized-form",
+                "neuter",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Dein",
+              "tags": [
+                "error-unrecognized-form",
+                "neuter",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "deine",
+              "tags": [
+                "error-unrecognized-form",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Deine",
+              "tags": [
+                "error-unrecognized-form",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "sein",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "neuter",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "masculine",
+                "neuter",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seine",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "neuter",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "masculine",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihre",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "neuter",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unser",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "masculine",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unsre",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unsere",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unser",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "neuter",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unsre",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "unsere",
+              "tags": [
+                "error-unrecognized-form",
+                "first-person",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "euer",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eure",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "euer",
+              "tags": [
+                "error-unrecognized-form",
+                "neuter",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eure",
+              "tags": [
+                "error-unrecognized-form",
+                "possessive",
+                "second-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "neuter",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ihre",
+              "tags": [
+                "error-unrecognized-form",
+                "possessive",
+                "third-person"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "masculine",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Ihre",
+              "tags": [
+                "error-unrecognized-form",
+                "feminine",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Ihr",
+              "tags": [
+                "error-unrecognized-form",
+                "neuter",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "Ihre",
+              "tags": [
+                "error-unrecognized-form",
+                "possessive"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "seyn",
+              "tags": [
+                "alternative",
+                "obsolete"
+              ]
+            },
+            {
+              "form": "syn",
+              "tags": [
+                "alternative",
+                "obsolete"
+              ]
+            },
+            {
+              "form": "frühneuhochdeutsch",
+              "tags": [
+                "alternative"
+              ]
+            },
+            {
+              "form": "Sebastian Brant",
+              "tags": [
+                "alternative"
+              ]
+            },
+            {
+              "form": "Jacob Ruff",
+              "tags": [
+                "alternative"
+              ]
+            }
+          ],
+          "etymology_number": "2",
+          "etymology_text": "From Middle High German sein, sīn, from Old High German sīn, from Proto-West Germanic *sīn, from Proto-Germanic *sīnaz (“his own, her own, its own, their own”) (a reflexive possessive), from genitive of Proto-Indo-European *swé with denominative suffix Proto-Indo-European *-nós, equivalent to the genitive form of *se-.\nCognate with Low German sien (“his, its”), Dutch zijn (“his, its”), Danish sin (“his, her, its, their”), Old English sīn (“his, its”).",
+          "etymology_links": [
+            [
+              "sein",
+              "sein#Middle_High_German"
+            ],
+            [
+              "sīn",
+              "sin#Middle_High_German"
+            ],
+            [
+              "sīn",
+              "sin#Old_High_German"
+            ],
+            [
+              "*sīn",
+              "Reconstruction:Proto-West Germanic/sīn"
+            ],
+            [
+              "*sīnaz",
+              "Reconstruction:Proto-Germanic/sīnaz"
+            ],
+            [
+              "*swé",
+              "Reconstruction:Proto-Indo-European/swé"
+            ],
+            [
+              "*-nós",
+              "Reconstruction:Proto-Indo-European/-nós"
+            ],
+            [
+              "*se-",
+              "Reconstruction:Proto-Germanic/se-"
+            ],
+            [
+              "sien",
+              "sien#Low_German"
+            ],
+            [
+              "zijn",
+              "zijn#Dutch"
+            ],
+            [
+              "sin",
+              "sin#Danish"
+            ],
+            [
+              "sīn",
+              "sin#Old_English"
+            ]
+          ],
+          "etymology_templates": [
+            {
+              "name": "inh",
+              "args": {
+                "1": "de",
+                "2": "gmh",
+                "3": "sein"
+              },
+              "expansion": "Middle High German sein"
+            },
+            {
+              "name": "inh",
+              "args": {
+                "1": "de",
+                "2": "goh",
+                "3": "sīn"
+              },
+              "expansion": "Old High German sīn"
+            },
+            {
+              "name": "inh",
+              "args": {
+                "1": "de",
+                "2": "gmw-pro",
+                "3": "*sīn"
+              },
+              "expansion": "Proto-West Germanic *sīn"
+            },
+            {
+              "name": "inh",
+              "args": {
+                "1": "de",
+                "2": "gem-pro",
+                "3": "*sīnaz",
+                "4": "",
+                "5": "his own, her own, its own, their own"
+              },
+              "expansion": "Proto-Germanic *sīnaz (“his own, her own, its own, their own”)"
+            },
+            {
+              "name": "der",
+              "args": {
+                "1": "de",
+                "2": "ine-pro",
+                "3": "*swé"
+              },
+              "expansion": "Proto-Indo-European *swé"
+            },
+            {
+              "name": "der",
+              "args": {
+                "1": "de",
+                "2": "ine-pro",
+                "3": "*-nós"
+              },
+              "expansion": "Proto-Indo-European *-nós"
+            },
+            {
+              "name": "cog",
+              "args": {
+                "1": "nds",
+                "2": "sien",
+                "3": "",
+                "4": "his, its"
+              },
+              "expansion": "Low German sien (“his, its”)"
+            },
+            {
+              "name": "cog",
+              "args": {
+                "1": "nl",
+                "2": "zijn",
+                "3": "",
+                "4": "his, its"
+              },
+              "expansion": "Dutch zijn (“his, its”)"
+            },
+            {
+              "name": "cog",
+              "args": {
+                "1": "da",
+                "2": "sin",
+                "3": "",
+                "4": "his, her, its, their"
+              },
+              "expansion": "Danish sin (“his, her, its, their”)"
+            },
+            {
+              "name": "cog",
+              "args": {
+                "1": "ang",
+                "2": "sīn",
+                "3": "",
+                "4": "his, its"
+              },
+              "expansion": "Old English sīn (“his, its”)"
+            }
+          ],
+          "lang": "German",
+          "lang_code": "de",
+          "sounds": [
+            {
+              "tags": [
+                "Germany"
+              ],
+              "ipa": "/zaɪ̯n/"
+            },
+            {
+              "audio": "De-sein.ogg",
+              "tags": [
+                "Germany"
+              ],
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/De-sein.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/c7/De-sein.ogg/De-sein.ogg.mp3"
+            },
+            {
+              "audio": "De-sein2.ogg",
+              "tags": [
+                "Germany",
+                "Berlin"
+              ],
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/5/52/De-sein2.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/52/De-sein2.ogg/De-sein2.ogg.mp3"
+            },
+            {
+              "ipa": "/saɪ̯n/"
+            },
+            {
+              "tags": [
+                "Austria",
+                "Southern-Germany",
+                "Switzerland"
+              ],
+              "ipa": "[saɛ̯n]"
+            },
+            {
+              "rhymes": "-aɪ̯n"
+            },
+            {
+              "homophone": "seinen (according to a common pronunciation of this form)"
+            }
+          ]
+        }
+      },
+      {
+        "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/s/se/seine.html",
+        "download_url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/s/se/seine.jsonl",
+        "json": {
+          "word": "seine",
+          "pos": "det",
+          "senses": [
+            {
+              "links": [
+                [
+                  "sein",
+                  "sein#German"
+                ]
+              ],
+              "form_of": [
+                {
+                  "word": "sein"
+                }
+              ],
+              "glosses": [
+                "inflection of sein:",
+                "nominative/accusative feminine singular"
+              ],
+              "tags": [
+                "accusative",
+                "feminine",
+                "form-of",
+                "nominative",
+                "plural",
+                "singular"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "sein",
+                  "sein#German"
+                ]
+              ],
+              "form_of": [
+                {
+                  "word": "sein"
+                }
+              ],
+              "glosses": [
+                "inflection of sein:",
+                "nominative/accusative plural"
+              ],
+              "tags": [
+                "accusative",
+                "feminine",
+                "form-of",
+                "nominative",
+                "plural",
+                "singular"
+              ]
+            }
+          ],
+          "head_templates": [
+            {
+              "name": "head",
+              "args": {
+                "1": "de",
+                "2": "determiner form",
+                "g": "f-s",
+                "g2": "p"
+              },
+              "expansion": "seine f sg or pl"
+            }
+          ],
+          "categories": [
+            "German determiner forms",
+            "German entries with incorrect language header",
+            "German non-lemma forms",
+            "German pronoun forms",
+            "Pages with 10 entries",
+            "Pages with entries",
+            "West Frisian basic verbs",
+            "West Frisian class 1 weak verbs",
+            "West Frisian entries with incorrect language header",
+            "West Frisian lemmas",
+            "West Frisian terms suffixed with -e",
+            "West Frisian verbs"
+          ],
+          "lang": "German",
+          "lang_code": "de",
+          "sounds": [
+            {
+              "tags": [
+                "Germany"
+              ],
+              "ipa": "/ˈzaɪ̯nə/"
+            },
+            {
+              "tags": [
+                "Austria"
+              ],
+              "ipa": "/ˈsaɛ̯nɛ/"
+            },
+            {
+              "audio": "De-seine.ogg",
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/4/48/De-seine.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/4/48/De-seine.ogg/De-seine.ogg.mp3"
+            },
+            {
+              "audio": "De-seine2.ogg",
+              "tags": [
+                "Germany",
+                "Berlin"
+              ],
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/5/59/De-seine2.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/59/De-seine2.ogg/De-seine2.ogg.mp3"
+            }
+          ]
+        }
       }
     ]
   },
