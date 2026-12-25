@@ -64,8 +64,7 @@
         "extracted",
         [
           "present active infinitive",
-          "second-person singular present imperative passive",
-          "second-person singular present passive indicative"
+          "second-person singular present imperative/indicative passive"
         ]
       ]
     },
@@ -412,8 +411,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural present imperative passive",
-          "second-person plural present passive indicative"
+          "second-person plural present imperative/indicative passive"
         ]
       ]
     },
@@ -1190,7 +1188,7 @@
       "verb": [
         "extracted",
         [
-          "dative/ablative plural masculine feminine neuter"
+          "dative/ablative plural masculine/feminine/neuter"
         ]
       ]
     },
@@ -1332,8 +1330,7 @@
         "extracted",
         [
           "present active infinitive",
-          "second-person singular present imperative passive",
-          "second-person singular present passive indicative"
+          "second-person singular present imperative/indicative passive"
         ]
       ]
     },
@@ -1803,8 +1800,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural present imperative passive",
-          "second-person plural present passive indicative"
+          "second-person plural present imperative/indicative passive"
         ]
       ]
     },
@@ -2636,7 +2632,7 @@
       "adjective": [
         "extracted",
         [
-          "dative/ablative plural masculine feminine neuter"
+          "dative/ablative plural masculine/feminine/neuter"
         ]
       ]
     },

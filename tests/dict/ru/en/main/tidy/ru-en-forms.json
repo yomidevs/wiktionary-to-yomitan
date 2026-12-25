@@ -353,7 +353,7 @@
         "extracted",
         [
           "accusative masculine animate",
-          "genitive masculine neuter"
+          "genitive masculine/neuter"
         ]
       ]
     },
@@ -381,7 +381,7 @@
       "adjective": [
         "extracted",
         [
-          "dative masculine neuter"
+          "dative masculine/neuter"
         ]
       ]
     },
@@ -390,7 +390,7 @@
         "extracted",
         [
           "dative plural",
-          "instrumental masculine neuter"
+          "instrumental masculine/neuter"
         ]
       ]
     },
@@ -422,7 +422,7 @@
       "adjective": [
         "extracted",
         [
-          "prepositional masculine neuter"
+          "prepositional masculine/neuter"
         ]
       ]
     },

@@ -51,19 +51,10 @@ categories! {
         "locative",
         "partitive",
     ],
-    VerbForm => [
-        "imperative",
-        "gerund",
-        "imperfective",
-        "perfective",
-        "active",
-        "passive",
-        "participle",
-        "subjunctive",
-        "indicative",
-        "hortative",
-        "interrogative",
-    ],
+    Voice => ["active", "passive"],
+    Aspect => ["imperfective", "perfective"],
+    Mood => ["imperative", "subjunctive", "indicative", "hortative", "interrogative"],
+    NonFinite => ["gerund", "participle"],
     // [ko-en]
     Definitiveness => ["definite", "indefinite"],
     Gender => ["masculine", "feminine", "neuter"],
@@ -112,21 +103,20 @@ impl Category {
         let mut groups: Map<Vec<&str>, Vec<&str>> = Map::default();
 
         for tag in &*tags {
-            // found: [["nominative"]], shared: ["singular", "feminine"]
+            // found: ["nominative"], shared: ["singular", "feminine"]
             let (mut found, mut shared) = (Vec::new(), Vec::new());
             for word in tag.split(' ') {
                 match self.split(word) {
-                    Some(parts) => found.push(parts),
+                    Some(parts) => found.extend(parts),
                     None => shared.push(word),
                 }
             }
 
-            match found.as_slice() {
-                [one] => {
-                    shared.sort_unstable();
-                    groups.entry(shared).or_default().extend(one);
-                }
-                _ => merged.push(tag.clone()),
+            if found.is_empty() {
+                merged.push(tag.clone());
+            } else {
+                shared.sort_unstable();
+                groups.entry(shared).or_default().extend(found);
             }
         }
 
@@ -202,6 +192,13 @@ mod tests {
         ]);
         merge_tags_by_categories(&mut received);
         assert_eq!(received, ["nominative/accusative plural strong"]);
+    }
+
+    #[test]
+    fn merge_joins_words_of_the_same_row() {
+        let mut received = to_string_vec(&["dative genitive plural"]);
+        merge_tags_by_categories(&mut received);
+        assert_eq!(received, ["plural genitive/dative"]);
     }
 
     #[test]
