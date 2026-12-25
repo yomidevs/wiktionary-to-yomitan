@@ -990,5 +990,22 @@
         }
       ]
     }
+  },
+  "gemischt": {
+    "": {
+      "adjective": [
+        {
+          "gloss_tree": {
+            "mixed, blended": {},
+            "hybrid": {},
+            "assorted": {},
+            "composite": {}
+          },
+          "head_info_text": "gemischt (strong nominative masculine singular gemischter, comparative gemischter, superlative am gemischtesten)",
+          "wlink": "https://en.wiktionary.org/wiki/gemischt#German",
+          "klink": "https://kaikki.org/dictionary/German/meaning/g/ge/gemischt.html"
+        }
+      ]
+    }
   }
 }

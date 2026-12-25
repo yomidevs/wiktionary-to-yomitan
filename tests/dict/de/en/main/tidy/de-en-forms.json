@@ -403,5 +403,159 @@
         ]
       ]
     }
+  },
+  "gemischt": {
+    "gemischter": {
+      "adjective": [
+        "extracted",
+        [
+          "comparative degree",
+          "genitive plural strong without-article",
+          "genitive/dative singular feminine strong",
+          "genitive/dative singular feminine strong without-article",
+          "nominative singular masculine strong without-article",
+          "nominative singular masculine strong/mixed",
+          "plural comparative predicative",
+          "singular masculine/feminine/neuter comparative predicative"
+        ]
+      ]
+    },
+    "am gemischtesten": {
+      "adjective": [
+        "extracted",
+        [
+          "plural superlative predicative",
+          "singular masculine/feminine/neuter superlative predicative"
+        ]
+      ]
+    },
+    "gemischte": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative plural strong without-article",
+          "nominative/accusative singular feminine strong without-article"
+        ]
+      ]
+    },
+    "gemischtes": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative singular neuter strong without-article"
+        ]
+      ]
+    },
+    "gemischten": {
+      "adjective": [
+        "extracted",
+        [
+          "dative plural strong without-article",
+          "genitive singular neuter strong without-article",
+          "genitive/accusative singular masculine strong without-article",
+          "nominative/genitive/dative/accusative plural indefinite mixed"
+        ]
+      ]
+    },
+    "gemischtem": {
+      "adjective": [
+        "extracted",
+        [
+          "dative singular masculine/neuter strong without-article"
+        ]
+      ]
+    },
+    "gemischterer": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive plural comparative strong without-article",
+          "genitive/dative singular feminine comparative strong without-article",
+          "nominative singular masculine comparative strong without-article"
+        ]
+      ]
+    },
+    "gemischtere": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative plural comparative strong without-article",
+          "nominative/accusative singular feminine comparative strong without-article"
+        ]
+      ]
+    },
+    "gemischteres": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative singular neuter comparative strong without-article"
+        ]
+      ]
+    },
+    "gemischteren": {
+      "adjective": [
+        "extracted",
+        [
+          "dative plural comparative strong without-article",
+          "genitive singular neuter comparative strong without-article",
+          "genitive/accusative singular masculine comparative strong without-article",
+          "nominative/genitive/dative/accusative plural indefinite comparative mixed"
+        ]
+      ]
+    },
+    "gemischterem": {
+      "adjective": [
+        "extracted",
+        [
+          "dative singular masculine/neuter comparative strong without-article"
+        ]
+      ]
+    },
+    "gemischtester": {
+      "adjective": [
+        "extracted",
+        [
+          "genitive plural superlative strong without-article",
+          "genitive/dative singular feminine superlative strong without-article",
+          "nominative singular masculine superlative strong without-article"
+        ]
+      ]
+    },
+    "gemischteste": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative plural superlative strong without-article",
+          "nominative/accusative singular feminine superlative strong without-article"
+        ]
+      ]
+    },
+    "gemischtestes": {
+      "adjective": [
+        "extracted",
+        [
+          "nominative/accusative singular neuter superlative strong without-article"
+        ]
+      ]
+    },
+    "gemischtesten": {
+      "adjective": [
+        "extracted",
+        [
+          "dative plural superlative strong without-article",
+          "genitive singular neuter superlative strong without-article",
+          "genitive/accusative singular masculine superlative strong without-article",
+          "nominative/genitive/dative/accusative plural indefinite superlative mixed"
+        ]
+      ]
+    },
+    "gemischtestem": {
+      "adjective": [
+        "extracted",
+        [
+          "dative singular masculine/neuter superlative strong without-article"
+        ]
+      ]
+    }
   }
 }

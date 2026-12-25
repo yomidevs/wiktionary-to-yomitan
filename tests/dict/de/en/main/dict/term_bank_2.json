@@ -887,5 +887,421 @@
     ],
     0,
     ""
+  ],
+  [
+    "gemischter",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "comparative degree"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive plural strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/dative singular feminine strong"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/dative singular feminine strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative singular masculine strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative singular masculine strong/mixed"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "plural comparative predicative"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "singular masculine/feminine/neuter comparative predicative"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "am gemischtesten",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "plural superlative predicative"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "singular masculine/feminine/neuter superlative predicative"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischte",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative plural strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular feminine strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtes",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular neuter strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischten",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative plural strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive singular neuter strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/accusative singular masculine strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/genitive/dative/accusative plural indefinite mixed"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtem",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative singular masculine/neuter strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischterer",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "genitive plural comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/dative singular feminine comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative singular masculine comparative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtere",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative plural comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular feminine comparative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischteres",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular neuter comparative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischteren",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative plural comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive singular neuter comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/accusative singular masculine comparative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/genitive/dative/accusative plural indefinite comparative mixed"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischterem",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative singular masculine/neuter comparative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtester",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "genitive plural superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/dative singular feminine superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative singular masculine superlative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischteste",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative plural superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular feminine superlative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtestes",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "nominative/accusative singular neuter superlative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtesten",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative plural superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive singular neuter superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "genitive/accusative singular masculine superlative strong without-article"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "nominative/genitive/dative/accusative plural indefinite superlative mixed"
+        ]
+      ]
+    ],
+    0,
+    ""
+  ],
+  [
+    "gemischtestem",
+    "",
+    "non-lemma",
+    "adj",
+    0,
+    [
+      [
+        "gemischt",
+        [
+          "dative singular masculine/neuter superlative strong without-article"
+        ]
+      ]
+    ],
+    0,
+    ""
   ]
 ]

@@ -147,5 +147,17 @@
         }
       ]
     }
+  ],
+  [
+    "gemischt",
+    "ipa",
+    {
+      "reading": "gemischt",
+      "transcriptions": [
+        {
+          "ipa": "/ɡəˈmɪʃt/"
+        }
+      ]
+    }
   ]
 ]

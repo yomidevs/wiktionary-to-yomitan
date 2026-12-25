@@ -37020,6 +37020,2350 @@
             }
           ]
         }
+      },
+      {
+        "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischt.html",
+        "download_url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischt.jsonl",
+        "json": {
+          "word": "gemischt",
+          "pos": "adj",
+          "senses": [
+            {
+              "links": [
+                [
+                  "mixed",
+                  "mixed"
+                ],
+                [
+                  "blended",
+                  "blended"
+                ]
+              ],
+              "glosses": [
+                "mixed, blended"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "hybrid",
+                  "hybrid"
+                ]
+              ],
+              "glosses": [
+                "hybrid"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "assorted",
+                  "assorted"
+                ]
+              ],
+              "glosses": [
+                "assorted"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "composite",
+                  "composite"
+                ]
+              ],
+              "glosses": [
+                "composite"
+              ]
+            }
+          ],
+          "head_templates": [
+            {
+              "name": "de-adj",
+              "args": {
+                "1": "comp"
+              },
+              "expansion": "gemischt (strong nominative masculine singular gemischter, comparative gemischter, superlative am gemischtesten)"
+            }
+          ],
+          "categories": [
+            "German adjectives",
+            "German entries with incorrect language header",
+            "German lemmas",
+            "German non-lemma forms",
+            "German past participles",
+            "Pages with 1 entry",
+            "Pages with entries"
+          ],
+          "forms": [
+            {
+              "form": "gemischter",
+              "tags": [
+                "masculine",
+                "nominative",
+                "singular",
+                "strong"
+              ]
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "comparative"
+              ]
+            },
+            {
+              "form": "am gemischtesten",
+              "tags": [
+                "superlative"
+              ]
+            },
+            {
+              "form": "no-table-tags",
+              "source": "declension",
+              "tags": [
+                "table-tags"
+              ]
+            },
+            {
+              "form": "de-adecl",
+              "source": "declension",
+              "tags": [
+                "inflection-template"
+              ]
+            },
+            {
+              "form": "gemischt",
+              "tags": [
+                "masculine",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischt",
+              "tags": [
+                "feminine",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischt",
+              "tags": [
+                "neuter",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischt",
+              "tags": [
+                "plural",
+                "predicative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "masculine",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischte",
+              "tags": [
+                "feminine",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtes",
+              "tags": [
+                "neuter",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischte",
+              "tags": [
+                "nominative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "genitive",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "feminine",
+                "genitive",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "genitive",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "genitive",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtem",
+              "tags": [
+                "dative",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "dative",
+                "feminine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtem",
+              "tags": [
+                "dative",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "dative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "accusative",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischte",
+              "tags": [
+                "accusative",
+                "feminine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtes",
+              "tags": [
+                "accusative",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischte",
+              "tags": [
+                "accusative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischte",
+              "tags": [
+                "definite",
+                "includes-article",
+                "masculine",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischte",
+              "tags": [
+                "definite",
+                "feminine",
+                "includes-article",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischte",
+              "tags": [
+                "definite",
+                "includes-article",
+                "neuter",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischten",
+              "tags": [
+                "definite",
+                "includes-article",
+                "nominative",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischten",
+              "tags": [
+                "definite",
+                "feminine",
+                "genitive",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischten",
+              "tags": [
+                "dative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischten",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischte",
+              "tags": [
+                "accusative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischte",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischten",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischter",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischte",
+              "tags": [
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischtes",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "indefinite",
+                "mixed",
+                "nominative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischten",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "nominative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischten",
+              "tags": [
+                "feminine",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "genitive",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keiner gemischten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischten",
+              "tags": [
+                "dative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "dative",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keinen gemischten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einen gemischten",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischte",
+              "tags": [
+                "accusative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischtes",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischten",
+              "tags": [
+                "accusative",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischten",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "no-table-tags",
+              "source": "declension",
+              "tags": [
+                "table-tags"
+              ]
+            },
+            {
+              "form": "de-adecl",
+              "source": "declension",
+              "tags": [
+                "inflection-template"
+              ]
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "comparative",
+                "masculine",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "comparative",
+                "feminine",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "comparative",
+                "neuter",
+                "predicative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischter",
+              "tags": [
+                "comparative",
+                "plural",
+                "predicative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterer",
+              "tags": [
+                "comparative",
+                "masculine",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtere",
+              "tags": [
+                "comparative",
+                "feminine",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteres",
+              "tags": [
+                "comparative",
+                "neuter",
+                "nominative",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtere",
+              "tags": [
+                "comparative",
+                "nominative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterer",
+              "tags": [
+                "comparative",
+                "feminine",
+                "genitive",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterer",
+              "tags": [
+                "comparative",
+                "genitive",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterem",
+              "tags": [
+                "comparative",
+                "dative",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterer",
+              "tags": [
+                "comparative",
+                "dative",
+                "feminine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischterem",
+              "tags": [
+                "comparative",
+                "dative",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "masculine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtere",
+              "tags": [
+                "accusative",
+                "comparative",
+                "feminine",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteres",
+              "tags": [
+                "accusative",
+                "comparative",
+                "neuter",
+                "singular",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtere",
+              "tags": [
+                "accusative",
+                "comparative",
+                "plural",
+                "strong",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischtere",
+              "tags": [
+                "comparative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischtere",
+              "tags": [
+                "comparative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischtere",
+              "tags": [
+                "comparative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "nominative",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischteren",
+              "tags": [
+                "comparative",
+                "definite",
+                "includes-article",
+                "nominative",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischteren",
+              "tags": [
+                "comparative",
+                "definite",
+                "genitive",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischteren",
+              "tags": [
+                "comparative",
+                "definite",
+                "feminine",
+                "genitive",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischteren",
+              "tags": [
+                "comparative",
+                "definite",
+                "genitive",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischteren",
+              "tags": [
+                "comparative",
+                "definite",
+                "genitive",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "definite",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischtere",
+              "tags": [
+                "accusative",
+                "comparative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischtere",
+              "tags": [
+                "accusative",
+                "comparative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "definite",
+                "includes-article",
+                "plural",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischterer",
+              "tags": [
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischtere",
+              "tags": [
+                "comparative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischteres",
+              "tags": [
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "nominative",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "indefinite",
+                "mixed",
+                "nominative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischteren",
+              "tags": [
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "nominative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischteren",
+              "tags": [
+                "comparative",
+                "feminine",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keiner gemischteren",
+              "tags": [
+                "comparative",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keinen gemischteren",
+              "tags": [
+                "comparative",
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einen gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischtere",
+              "tags": [
+                "accusative",
+                "comparative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischteres",
+              "tags": [
+                "accusative",
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "indefinite",
+                "mixed",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischteren",
+              "tags": [
+                "accusative",
+                "comparative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "no-table-tags",
+              "source": "declension",
+              "tags": [
+                "table-tags"
+              ]
+            },
+            {
+              "form": "de-adecl",
+              "source": "declension",
+              "tags": [
+                "inflection-template"
+              ]
+            },
+            {
+              "form": "am gemischtesten",
+              "tags": [
+                "masculine",
+                "predicative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "am gemischtesten",
+              "tags": [
+                "feminine",
+                "predicative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "am gemischtesten",
+              "tags": [
+                "neuter",
+                "predicative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "am gemischtesten",
+              "tags": [
+                "plural",
+                "predicative",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtester",
+              "tags": [
+                "masculine",
+                "nominative",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteste",
+              "tags": [
+                "feminine",
+                "nominative",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtestes",
+              "tags": [
+                "neuter",
+                "nominative",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteste",
+              "tags": [
+                "nominative",
+                "plural",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "genitive",
+                "masculine",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtester",
+              "tags": [
+                "feminine",
+                "genitive",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "genitive",
+                "neuter",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtester",
+              "tags": [
+                "genitive",
+                "plural",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtestem",
+              "tags": [
+                "dative",
+                "masculine",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtester",
+              "tags": [
+                "dative",
+                "feminine",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtestem",
+              "tags": [
+                "dative",
+                "neuter",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "dative",
+                "plural",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "accusative",
+                "masculine",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteste",
+              "tags": [
+                "accusative",
+                "feminine",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtestes",
+              "tags": [
+                "accusative",
+                "neuter",
+                "singular",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischteste",
+              "tags": [
+                "accusative",
+                "plural",
+                "strong",
+                "superlative",
+                "without-article"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischteste",
+              "tags": [
+                "definite",
+                "includes-article",
+                "masculine",
+                "nominative",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischteste",
+              "tags": [
+                "definite",
+                "feminine",
+                "includes-article",
+                "nominative",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischteste",
+              "tags": [
+                "definite",
+                "includes-article",
+                "neuter",
+                "nominative",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischtesten",
+              "tags": [
+                "definite",
+                "includes-article",
+                "nominative",
+                "plural",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischtesten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "masculine",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischtesten",
+              "tags": [
+                "definite",
+                "feminine",
+                "genitive",
+                "includes-article",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "des gemischtesten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "neuter",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischtesten",
+              "tags": [
+                "definite",
+                "genitive",
+                "includes-article",
+                "plural",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischtesten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "der gemischtesten",
+              "tags": [
+                "dative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "dem gemischtesten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischtesten",
+              "tags": [
+                "dative",
+                "definite",
+                "includes-article",
+                "plural",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "den gemischtesten",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "masculine",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischteste",
+              "tags": [
+                "accusative",
+                "definite",
+                "feminine",
+                "includes-article",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "das gemischteste",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "neuter",
+                "singular",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "die gemischtesten",
+              "tags": [
+                "accusative",
+                "definite",
+                "includes-article",
+                "plural",
+                "superlative",
+                "weak"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischtester",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "nominative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischteste",
+              "tags": [
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "nominative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischtestes",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "nominative",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "indefinite",
+                "mixed",
+                "nominative",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischtesten",
+              "tags": [
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "nominative",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischtesten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischtesten",
+              "tags": [
+                "feminine",
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eines gemischtesten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "genitive",
+                "indefinite",
+                "mixed",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keiner gemischtesten",
+              "tags": [
+                "genitive",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischtesten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einer gemischtesten",
+              "tags": [
+                "dative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einem gemischtesten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "dative",
+                "indefinite",
+                "mixed",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keinen gemischtesten",
+              "tags": [
+                "dative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "einen gemischtesten",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "masculine",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "eine gemischteste",
+              "tags": [
+                "accusative",
+                "feminine",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "ein gemischtestes",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "neuter",
+                "singular",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "gemischtesten",
+              "tags": [
+                "accusative",
+                "indefinite",
+                "mixed",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            },
+            {
+              "form": "keine gemischtesten",
+              "tags": [
+                "accusative",
+                "includes-article",
+                "indefinite",
+                "mixed",
+                "negative",
+                "plural",
+                "superlative"
+              ],
+              "source": "declension"
+            }
+          ],
+          "inflection_templates": [
+            {
+              "name": "de-adecl",
+              "args": {
+                "1": "comp"
+              }
+            }
+          ],
+          "derived": [
+            {
+              "word": "rassengemischt"
+            }
+          ],
+          "descendants": [
+            {
+              "lang": "Serbo-Croatian",
+              "lang_code": "sh",
+              "word": "gèmišt"
+            }
+          ],
+          "lang": "German",
+          "lang_code": "de",
+          "sounds": [
+            {
+              "ipa": "/ɡəˈmɪʃt/"
+            },
+            {
+              "audio": "De-gemischt.ogg",
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/1/1b/De-gemischt.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/1/1b/De-gemischt.ogg/De-gemischt.ogg.mp3"
+            }
+          ]
+        }
+      },
+      {
+        "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischter.html",
+        "download_url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischter.jsonl",
+        "json": {
+          "word": "gemischter",
+          "pos": "adj",
+          "senses": [
+            {
+              "categories": [
+                "German comparative adjectives"
+              ],
+              "links": [
+                [
+                  "gemischt",
+                  "gemischt#German"
+                ]
+              ],
+              "glosses": [
+                "comparative degree of gemischt"
+              ],
+              "tags": [
+                "comparative",
+                "form-of"
+              ],
+              "form_of": [
+                {
+                  "word": "gemischt"
+                }
+              ]
+            }
+          ],
+          "head_templates": [
+            {
+              "name": "head",
+              "args": {
+                "1": "de",
+                "2": "comparative adjective"
+              },
+              "expansion": "gemischter"
+            }
+          ],
+          "categories": [
+            "German adjective forms",
+            "German comparative adjectives",
+            "German entries with incorrect language header",
+            "German non-lemma forms",
+            "Pages with 1 entry",
+            "Pages with entries"
+          ],
+          "lang": "German",
+          "lang_code": "de",
+          "sounds": [
+            {
+              "audio": "De-gemischter.ogg",
+              "tags": [
+                "Germany",
+                "Berlin"
+              ],
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/De-gemischter.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/De-gemischter.ogg/De-gemischter.ogg.mp3"
+            }
+          ]
+        }
+      },
+      {
+        "url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischter.html",
+        "download_url": "https://kaikki.org/dictionary/All%20languages%20combined/meaning/g/ge/gemischter.jsonl",
+        "json": {
+          "word": "gemischter",
+          "pos": "adj",
+          "senses": [
+            {
+              "links": [
+                [
+                  "gemischt",
+                  "gemischt#German"
+                ]
+              ],
+              "form_of": [
+                {
+                  "word": "gemischt"
+                }
+              ],
+              "glosses": [
+                "inflection of gemischt:",
+                "strong/mixed nominative masculine singular"
+              ],
+              "tags": [
+                "form-of",
+                "masculine",
+                "mixed",
+                "nominative",
+                "singular",
+                "strong"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "gemischt",
+                  "gemischt#German"
+                ]
+              ],
+              "form_of": [
+                {
+                  "word": "gemischt"
+                }
+              ],
+              "glosses": [
+                "inflection of gemischt:",
+                "strong genitive/dative feminine singular"
+              ],
+              "tags": [
+                "dative",
+                "feminine",
+                "form-of",
+                "genitive",
+                "singular",
+                "strong"
+              ]
+            },
+            {
+              "links": [
+                [
+                  "gemischt",
+                  "gemischt#German"
+                ]
+              ],
+              "form_of": [
+                {
+                  "word": "gemischt"
+                }
+              ],
+              "glosses": [
+                "inflection of gemischt:",
+                "strong genitive plural"
+              ],
+              "tags": [
+                "form-of",
+                "genitive",
+                "plural",
+                "strong"
+              ]
+            }
+          ],
+          "head_templates": [
+            {
+              "name": "head",
+              "args": {
+                "1": "de",
+                "2": "adjective form"
+              },
+              "expansion": "gemischter"
+            }
+          ],
+          "categories": [
+            "German adjective forms",
+            "German comparative adjectives",
+            "German entries with incorrect language header",
+            "German non-lemma forms",
+            "Pages with 1 entry",
+            "Pages with entries"
+          ],
+          "lang": "German",
+          "lang_code": "de",
+          "sounds": [
+            {
+              "audio": "De-gemischter.ogg",
+              "tags": [
+                "Germany",
+                "Berlin"
+              ],
+              "ogg_url": "https://upload.wikimedia.org/wikipedia/commons/7/7b/De-gemischter.ogg",
+              "mp3_url": "https://upload.wikimedia.org/wikipedia/commons/transcoded/7/7b/De-gemischter.ogg/De-gemischter.ogg.mp3"
+            }
+          ]
+        }
       }
     ]
   },
