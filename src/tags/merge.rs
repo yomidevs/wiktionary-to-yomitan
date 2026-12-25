@@ -80,21 +80,21 @@ impl Category {
 
 /// Apply every category merge.
 ///
-/// Most forms have no category word at all, so classify the words once and skip the merges that
-/// cannot match. Note that some merges are only relevant for certain editions, but they are
+/// Most forms have nothing to merge, so count the words once and skip the categories with fewer
+/// than two. Note that some merges are only relevant for certain editions, but they are
 /// cheap enough not to gate on (Edition, Lang) pairs.
 pub fn merge_tags_by_categories(tags: &mut Vec<Tag>) {
-    let mut present = [false; Category::ALL.len()];
+    let mut count = [0; Category::ALL.len()];
     for tag in &*tags {
-        for word in tag.split(' ') {
+        for word in tag.split([' ', '/']) {
             if let Some(category) = tag_category(word) {
-                present[category as usize] = true;
+                count[category as usize] += 1;
             }
         }
     }
 
     for category in Category::ALL {
-        if present[category as usize] {
+        if count[category as usize] > 1 {
             category.merge(tags);
         }
     }
@@ -152,7 +152,7 @@ mod tests {
             "plural accusative",
         ]);
         merge_tags_by_categories(&mut received);
-        assert_eq!(received, ["plural nominative/accusative"]);
+        assert_eq!(received, ["nominative/accusative plural"]);
     }
 
     // Improvement over the original that would return:
