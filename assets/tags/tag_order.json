@@ -96,16 +96,26 @@
             "past",
             "non-past",
             "future",
-            "future-i",
-            "future-ii",
             "perfect",
             "pluperfect",
             "aorist",
             "imperfect",
-            "conditional",
-            "conditional-i",
-            "conditional-ii"
-        ]
+            "conditional"
+        ],
+        "precise": {
+            "future": [
+                "future-i",
+                "future-ii"
+            ],
+            "perfect": [
+                "perfect-i",
+                "perfect-ii"
+            ],
+            "conditional": [
+                "conditional-i",
+                "conditional-ii"
+            ]
+        }
     },
     "verbAspect": {
         "merge": true,
@@ -129,7 +139,13 @@
             "subjunctive",
             "hortative",
             "interrogative"
-        ]
+        ],
+        "precise": {
+            "subjunctive": [
+                "subjunctive-i",
+                "subjunctive-ii"
+            ]
+        }
     },
     "verbNonFinite": {
         "merge": true,

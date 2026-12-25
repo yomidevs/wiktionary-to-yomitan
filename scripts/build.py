@@ -9,7 +9,7 @@ import re
 import sys
 from dataclasses import astuple, dataclass
 from pathlib import Path
-from typing import Any, TypedDict
+from typing import Any, NotRequired, TypedDict
 
 
 @dataclass
@@ -111,6 +111,18 @@ class TagGroup(TypedDict):
     # Only for tags that exclude each other: active or passive, but not both
     merge: bool
     tags: list[str]
+    # More precise versions of a tag, sorted right after it. They are not merged.
+    precise: NotRequired[dict[str, list[str]]]
+
+
+def flatten_tag_groups(tag_groups: dict[str, TagGroup]) -> list[str]:
+    tag_order = []
+    for group in tag_groups.values():
+        precise = group.get("precise", {})
+        assert precise.keys() <= set(group["tags"]), f"Unknown tag in {precise}"
+        for tag in group["tags"]:
+            tag_order.extend([tag, *precise.get(tag, [])])
+    return tag_order
 
 
 def generate_merge_categories(tag_groups: dict[str, TagGroup], w) -> None:
@@ -190,8 +202,7 @@ def generate_tags_rs(
     w("/// Position of the tag in `tag_order.json`, if any.\n")
     w("pub fn tag_order(tag: &str) -> Option<usize> {\n")
     w(f"{idt}match tag {{\n")
-    tag_order = [tag for group in tag_groups.values() for tag in group["tags"]]
-    for position, tag in enumerate(tag_order):
+    for position, tag in enumerate(flatten_tag_groups(tag_groups)):
         w(f'{idt * 2}"{tag}" => Some({position}),\n')
     w(f"{idt * 2}_ => None,\n")
     w(f"{idt}}}\n")

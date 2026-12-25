@@ -15,7 +15,7 @@
         "extracted",
         [
           "first/third-person singular indicative preterite",
-          "formal first/third-person singular subjunctive rare subjunctive-ii",
+          "formal first/third-person singular subjunctive subjunctive-ii rare",
           "past"
         ]
       ]
@@ -49,7 +49,7 @@
       "verb": [
         "extracted",
         [
-          "formal first/third-person singular subjunctive rare subjunctive-ii",
+          "formal first/third-person singular subjunctive subjunctive-ii rare",
           "past subjunctive"
         ]
       ]
@@ -101,7 +101,7 @@
         "extracted",
         [
           "first/third-person plural indicative preterite",
-          "formal first/third-person plural subjunctive rare subjunctive-ii"
+          "formal first/third-person plural subjunctive subjunctive-ii rare"
         ]
       ]
     },
@@ -109,7 +109,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person singular subjunctive rare subjunctive-ii",
+          "formal second-person singular subjunctive subjunctive-ii rare",
           "second-person singular indicative preterite"
         ]
       ]
@@ -118,7 +118,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person plural subjunctive rare subjunctive-ii",
+          "formal second-person plural subjunctive subjunctive-ii rare",
           "second-person plural indicative preterite"
         ]
       ]
@@ -143,7 +143,7 @@
       "verb": [
         "extracted",
         [
-          "formal first/third-person plural subjunctive rare subjunctive-ii"
+          "formal first/third-person plural subjunctive subjunctive-ii rare"
         ]
       ]
     },
@@ -167,7 +167,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person singular subjunctive rare subjunctive-ii"
+          "formal second-person singular subjunctive subjunctive-ii rare"
         ]
       ]
     },
@@ -175,7 +175,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person singular subjunctive rare subjunctive-ii"
+          "formal second-person singular subjunctive subjunctive-ii rare"
         ]
       ]
     },
@@ -183,7 +183,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person plural subjunctive rare subjunctive-ii"
+          "formal second-person plural subjunctive subjunctive-ii rare"
         ]
       ]
     },
@@ -191,7 +191,7 @@
       "verb": [
         "extracted",
         [
-          "formal second-person plural subjunctive rare subjunctive-ii"
+          "formal second-person plural subjunctive subjunctive-ii rare"
         ]
       ]
     }
