@@ -95,6 +95,7 @@ pub fn tag_order(tag: &str) -> Option<usize> {
 pub enum Category {
     Case,
     Person,
+    Number,
     Definitiveness,
     Gender,
     VerbAspect,
@@ -107,9 +108,10 @@ pub enum Category {
 #[rustfmt::skip]
 impl Category {
     /// In merge order.
-    pub const ALL: [Self; 9] = [
+    pub const ALL: [Self; 10] = [
         Self::Case,
         Self::Person,
+        Self::Number,
         Self::Definitiveness,
         Self::Gender,
         Self::VerbAspect,
@@ -124,6 +126,7 @@ impl Category {
         match self {
             Self::Case => &["nominative", "genitive", "dative", "accusative", "vocative", "ablative", "locative", "partitive", "instrumental", "prepositional"],
             Self::Person => &["first-person", "second-person", "third-person"],
+            Self::Number => &["singular", "plural"],
             Self::Definitiveness => &["definite", "indefinite"],
             Self::Gender => &["masculine", "feminine", "neuter", "common-gender"],
             Self::VerbAspect => &["imperfective", "perfective"],
@@ -141,6 +144,7 @@ pub fn tag_category(tag: &str) -> Option<Category> {
     match tag {
         "nominative" | "genitive" | "dative" | "accusative" | "vocative" | "ablative" | "locative" | "partitive" | "instrumental" | "prepositional" => Some(Category::Case),
         "first-person" | "second-person" | "third-person" => Some(Category::Person),
+        "singular" | "plural" => Some(Category::Number),
         "definite" | "indefinite" => Some(Category::Definitiveness),
         "masculine" | "feminine" | "neuter" | "common-gender" => Some(Category::Gender),
         "imperfective" | "perfective" => Some(Category::VerbAspect),

@@ -46,7 +46,7 @@
         ]
     },
     "number": {
-        "merge": false,
+        "merge": true,
         "tags": [
             "singular",
             "plural"
