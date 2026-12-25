@@ -410,10 +410,8 @@
         "extracted",
         [
           "comparative degree",
-          "genitive plural strong without-article",
+          "genitive plural strong",
           "genitive/dative singular feminine strong",
-          "genitive/dative singular feminine strong without-article",
-          "nominative singular masculine strong without-article",
           "nominative singular masculine strong/mixed",
           "plural comparative predicative",
           "singular masculine/feminine/neuter comparative predicative"
@@ -433,8 +431,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural strong without-article",
-          "nominative/accusative singular feminine strong without-article"
+          "nominative/accusative plural strong",
+          "nominative/accusative singular feminine strong"
         ]
       ]
     },
@@ -442,7 +440,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter strong without-article"
+          "nominative/accusative singular neuter strong"
         ]
       ]
     },
@@ -450,9 +448,9 @@
       "adjective": [
         "extracted",
         [
-          "dative plural strong without-article",
-          "genitive singular neuter strong without-article",
-          "genitive/accusative singular masculine strong without-article",
+          "dative plural strong",
+          "genitive singular neuter strong",
+          "genitive/accusative singular masculine strong",
           "nominative/genitive/dative/accusative plural indefinite mixed"
         ]
       ]
@@ -461,7 +459,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter strong without-article"
+          "dative singular masculine/neuter strong"
         ]
       ]
     },
@@ -469,9 +467,9 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural comparative strong without-article",
-          "genitive/dative singular feminine comparative strong without-article",
-          "nominative singular masculine comparative strong without-article"
+          "genitive plural comparative strong",
+          "genitive/dative singular feminine comparative strong",
+          "nominative singular masculine comparative strong"
         ]
       ]
     },
@@ -479,8 +477,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural comparative strong without-article",
-          "nominative/accusative singular feminine comparative strong without-article"
+          "nominative/accusative plural comparative strong",
+          "nominative/accusative singular feminine comparative strong"
         ]
       ]
     },
@@ -488,7 +486,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter comparative strong without-article"
+          "nominative/accusative singular neuter comparative strong"
         ]
       ]
     },
@@ -496,9 +494,9 @@
       "adjective": [
         "extracted",
         [
-          "dative plural comparative strong without-article",
-          "genitive singular neuter comparative strong without-article",
-          "genitive/accusative singular masculine comparative strong without-article",
+          "dative plural comparative strong",
+          "genitive singular neuter comparative strong",
+          "genitive/accusative singular masculine comparative strong",
           "nominative/genitive/dative/accusative plural indefinite comparative mixed"
         ]
       ]
@@ -507,7 +505,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter comparative strong without-article"
+          "dative singular masculine/neuter comparative strong"
         ]
       ]
     },
@@ -515,9 +513,9 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural superlative strong without-article",
-          "genitive/dative singular feminine superlative strong without-article",
-          "nominative singular masculine superlative strong without-article"
+          "genitive plural superlative strong",
+          "genitive/dative singular feminine superlative strong",
+          "nominative singular masculine superlative strong"
         ]
       ]
     },
@@ -525,8 +523,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural superlative strong without-article",
-          "nominative/accusative singular feminine superlative strong without-article"
+          "nominative/accusative plural superlative strong",
+          "nominative/accusative singular feminine superlative strong"
         ]
       ]
     },
@@ -534,7 +532,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter superlative strong without-article"
+          "nominative/accusative singular neuter superlative strong"
         ]
       ]
     },
@@ -542,9 +540,9 @@
       "adjective": [
         "extracted",
         [
-          "dative plural superlative strong without-article",
-          "genitive singular neuter superlative strong without-article",
-          "genitive/accusative singular masculine superlative strong without-article",
+          "dative plural superlative strong",
+          "genitive singular neuter superlative strong",
+          "genitive/accusative singular masculine superlative strong",
           "nominative/genitive/dative/accusative plural indefinite superlative mixed"
         ]
       ]
@@ -553,7 +551,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter superlative strong without-article"
+          "dative singular masculine/neuter superlative strong"
         ]
       ]
     }
