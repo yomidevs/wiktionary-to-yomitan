@@ -799,11 +799,12 @@ def main() -> None:
     path_tags_rs = src / "tags" / "tags_constants.rs"
     path_tags_loc_rs = src / "tags" / "tags_localization.rs"
     jsons_root = Path("assets")
+    tags_root = jsons_root / "tags"
     path_languages_json = jsons_root / "languages.json"
-    path_tag_order_json = jsons_root / "tag_order.json"
-    path_tag_bank_json = jsons_root / "tag_bank_term.json"
-    path_tag_bank_variety_json = jsons_root / "tag_bank_term_variety.json"
-    path_tag_locale_folder = jsons_root / "tags" / "locale"
+    path_tag_order_json = tags_root / "tag_order.json"
+    path_tag_bank_json = tags_root / "tag_bank_term.json"
+    path_tag_bank_variety_json = tags_root / "tag_bank_term_variety.json"
+    path_tag_locale_folder = tags_root / "locale"
 
     for path in (
         path_languages_json,
