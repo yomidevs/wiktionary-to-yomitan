@@ -470,40 +470,6 @@ pub fn preprocess_main(
     // WARN: mutates entry::tags, entry::forms::form::tags and entry::senses::sense::tags
     preprocess_tags(edition, source, entry);
 
-    // WARN: mutates entry::senses::sense::tags
-    match edition {
-        Edition::En => {
-            // The original fetched them from head_templates but it is better not to touch that
-            // and we can do the same by looking at the tags of the canonical form.
-            if let Some(cform) = entry.canonical_form() {
-                let cform_tags: Vec<_> = cform.tags.clone();
-                for sense in &mut entry.senses {
-                    for tag in &cform_tags {
-                        if tag != "canonical" && !sense.tags.contains(tag) {
-                            sense.tags.push(tag.into());
-                        }
-                    }
-                }
-            }
-        }
-        Edition::El => {
-            // Fetch gender from a matching form
-            let gender_tags = ["masculine", "feminine", "neuter"];
-            for form in &entry.forms {
-                if form.form == entry.word {
-                    for sense in &mut entry.senses {
-                        for tag in &form.tags {
-                            if gender_tags.contains(&tag.as_str()) && !sense.tags.contains(tag) {
-                                sense.tags.push(tag.into());
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        _ => (),
-    }
-
     // WARN: mutates entry::senses::sense::glosses
     //
     // Deal with "no definition" glosses, cf. https://it.wiktionary.org/wiki/cartoccio#Italian
@@ -519,7 +485,7 @@ pub fn preprocess_main(
         }
     }
 
-    // WARN: mutates entry::senses
+    // WARN: mutates entry::senses and entry::senses::sense::tags
     //
     // What if the current word is an inflection but *also* has an inflection table?
     // https://el.wiktionary.org/wiki/ψηφίσας
@@ -536,7 +502,7 @@ pub fn preprocess_main(
     // nothing. Not ideal.
     //
     // There are two choices, make C point to B, or keep A as a non-lemma. We opt for the latter,
-    // checking that there are no trivial forms (C) in WordEntry. Only then we can safely delete
+    // checking that there are no non-trivial forms (C) in WordEntry. Only then we can safely delete
     // the sense.
     //
     // Note that deleting senses is a good decision overall: it reduces clutter and forces the
@@ -546,10 +512,20 @@ pub fn preprocess_main(
 
     let old_senses = std::mem::take(&mut entry.senses);
     let mut senses_without_inflections = Vec::new();
-    for sense in old_senses {
+    for mut sense in old_senses {
         if may_drop_sense && handle_inflection_sense(edition, source, entry, &sense, irs) {
             // handled as inflection
-        } else if handle_alt_of_sense(entry, &sense, irs) {
+            continue;
+        }
+        // Comes after the inflections, since the canonical tags do not describe them
+        if edition == Edition::En {
+            for tag in entry.canonical_tags() {
+                if !sense.tags.contains(tag) {
+                    sense.tags.push(tag.clone());
+                }
+            }
+        }
+        if handle_alt_of_sense(entry, &sense, irs) {
             // handled as alt-of
         } else if handle_see_sense(edition, entry, &sense, irs) {
             // handled as see
