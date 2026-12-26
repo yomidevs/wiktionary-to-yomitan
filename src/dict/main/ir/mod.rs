@@ -1120,8 +1120,7 @@ fn handle_inflection_sense(
             if !is_inflection {
                 return false;
             }
-            handle_inflection_sense_en(source, entry, sense, irs);
-            true
+            handle_inflection_sense_generic(source, entry, sense, irs)
         }
         _ => handle_inflection_sense_generic(source, entry, sense, irs),
     }
@@ -1176,58 +1175,23 @@ fn handle_inflection_sense_generic(
     } else {
         vec![allowed_tags.join(" ")]
     };
-    // We need to normalize, for instance, for the la-ja, so that appellantur redirects to
-    // appellare and not to appellāre (since only appellare appears as lemma)
-    let norm_form_of_word = normalize_orthography(source, &form_of.word);
+    // Ex. for the la-ja, appellantur redirects to appellare and not to appellāre
+    let uninflected = page_title(source, &form_of.word);
+    if entry.word == uninflected {
+        return true;
+    }
+    // Some editions have other things in the canonical form (ex. a.ba.ci in the la-pt)
+    let inflected = get_canonical_word(source, entry)
+        .filter(|word| page_title(source, word) == entry.word)
+        .unwrap_or_else(|| entry.word.clone());
     irs.insert_form(
-        &norm_form_of_word,
-        &entry.word,
+        &uninflected,
+        &inflected,
         &entry.pos,
         FormSource::Inflection,
         inflection_tags,
     );
     true
-}
-
-fn handle_inflection_sense_en(source: Lang, entry: &WordEntry, sense: &Sense, irs: &mut Tidy) {
-    let uninflected = match sense.form_of.as_slice() {
-        [alt_form] => &alt_form.word,
-        _ => return,
-    };
-
-    // Not sure if this is better (cf. ru-en) over entry.word but it is what was done in
-    // the original, so lets not change that for the moment.
-    let inflected = get_canonical_word(source, entry).unwrap_or_else(|| entry.word.clone());
-
-    if inflected == *uninflected {
-        return;
-    }
-
-    let mut inflections = Set::default();
-    let of_uninflected = format!("of {uninflected}");
-    for gloss in &sense.glosses {
-        if gloss.ends_with(':') {
-            continue;
-        }
-
-        let cleaned = gloss.replace(&of_uninflected, "").replace(':', "");
-
-        let inflection = PARENS_RE.replace_all(&cleaned, "").trim().to_string();
-
-        if !inflection.is_empty() {
-            inflections.insert(inflection);
-        }
-    }
-
-    for inflection in inflections {
-        irs.insert_form(
-            uninflected,
-            &inflected,
-            &entry.pos,
-            FormSource::Inflection,
-            vec![inflection],
-        );
-    }
 }
 
 fn handle_alt_of_sense(entry: &WordEntry, sense: &Sense, irs: &mut Tidy) -> bool {
@@ -1323,6 +1287,9 @@ fn handle_see_sense(edition: Edition, entry: &WordEntry, sense: &Sense, irs: &mu
 
 /// Normalize a word to fit Yomitan behaviour.
 ///
+/// Yomitan also looks up the scanned text without diacritics, so we save the forms without
+/// them. For the lemma that a form redirects to, use `page_title`.
+///
 /// See [diacritics], and the [descriptor registry].
 ///
 /// [diacritics]: https://github.com/yomidevs/yomitan/blob/master/docs/development/language-features.md#removing-diacritics
@@ -1370,5 +1337,29 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
         }
         Lang::Uk | Lang::Ru => word.replace('\u{0301}', ""),
         _ => word.to_string(),
+    }
+}
+
+/// Return the title of the Wiktionary page of a word, which is how we save lemmas.
+///
+/// Ex. appellāre > appellare, σκῠ́λος > σκύλος, but casă > casă
+///
+/// Yomitan looks up the lemma of a form exactly as we write it, without normalizing it.
+///
+/// This is a simple version of the rules of [Wiktionary] (`strip_diacritics`): not 100%
+/// accurate, but better than the plain [`normalize_orthography`] that we used before.
+/// Kaikki has this title in the `links` of a sense, but only for the English edition.
+///
+/// [Wiktionary]: https://en.wiktionary.org/wiki/Module:languages/data/2
+fn page_title(source: Lang, word: &str) -> String {
+    match source {
+        Lang::Ro => word.to_string(),
+        // Remove only the macron and the breve
+        Lang::Grc => word
+            .nfd()
+            .filter(|c| !matches!(c, '\u{0304}' | '\u{0306}'))
+            .nfc()
+            .collect(),
+        _ => normalize_orthography(source, word),
     }
 }

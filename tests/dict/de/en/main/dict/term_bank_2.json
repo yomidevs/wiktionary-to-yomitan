@@ -744,13 +744,7 @@
       [
         "sein",
         [
-          "nominative/accusative plural"
-        ]
-      ],
-      [
-        "sein",
-        [
-          "nominative/accusative singular feminine"
+          "nominative/accusative singular/plural feminine"
         ]
       ]
     ],
@@ -895,12 +889,6 @@
     "adj",
     0,
     [
-      [
-        "gemischt",
-        [
-          "comparative degree"
-        ]
-      ],
       [
         "gemischt",
         [
