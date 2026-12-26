@@ -1102,7 +1102,7 @@ fn handle_inflection_sense(
                 // very rare
                 vec![format!("redirected from {}", entry.word)]
             } else {
-                allowed_tags
+                vec![allowed_tags.join(" ")]
             };
             for form in &sense.form_of {
                 irs.insert_form(
@@ -1189,7 +1189,7 @@ fn handle_inflection_sense(
             let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
                 vec![format!("redirected from {}", entry.word)]
             } else {
-                allowed_tags
+                vec![allowed_tags.join(" ")]
             };
             // We need to normalize, for instance, for the la-ja, so that appellantur redirects to
             // appellare and not to appellāre (since only appellare appears as lemma)
