@@ -16,7 +16,7 @@ use std::sync::LazyLock;
 
 use crate::Map;
 use crate::lang::Lang;
-use crate::models::kaikki::Tag;
+use crate::models::kaikki::TagRow;
 use crate::models::yomitan::TagInfo;
 
 /// Tag separator.
@@ -67,25 +67,25 @@ fn before_sep(s: &str) -> &str {
 ///
 /// Tags not in `tag_order.json` go last, keeping their relative order (the sort is stable).
 ///
-/// Expects (but does not check) tags WITHOUT spaces.
+/// Expects (but does not check) tags WITHOUT spaces (`Tag`).
 pub fn sort_tags(tags: &mut [&str]) {
     debug_assert!(tags.iter().all(|tag| !tag.contains(' ')));
 
     tags.sort_by_key(|tag| tag_order(before_sep(tag)).unwrap_or(usize::MAX));
 }
 
-/// Sort tags by word-by-word lexicographical similarity, grouping tags that
-/// share the same leading words (shorter prefix-only tags sort first).
+/// Sort rows by tag-by-tag lexicographical similarity, grouping rows that
+/// share the same leading tags (shorter prefix-only rows sort first).
 ///
-/// Expects (but does not check) tags WITH spaces.
-pub fn sort_tags_by_similar(tags: &mut [Tag]) {
-    tags.sort_by(|a, b| {
+/// Expects (but does not check) tags that MAY have spaces (`TagRow`).
+pub fn sort_tag_rows(rows: &mut [TagRow]) {
+    rows.sort_by(|a, b| {
         let mut a_iter = a.split(' ');
         let mut b_iter = b.split(' ');
 
         loop {
             match (a_iter.next(), b_iter.next()) {
-                (Some(a_word), Some(b_word)) => match a_word.cmp(b_word) {
+                (Some(a_tag), Some(b_tag)) => match a_tag.cmp(b_tag) {
                     Ordering::Equal => continue,
                     non_eq => return non_eq,
                 },
@@ -97,46 +97,46 @@ pub fn sort_tags_by_similar(tags: &mut [Tag]) {
     });
 }
 
-/// Remove tag1 if there is a tag2 such that tag1 <= tag2.
+/// Remove row1 if there is a row2 such that row1 <= row2.
 ///
-/// Expects (but does not check) tags WITH spaces.
+/// Expects (but does not check) tags that MAY have spaces (`TagRow`).
 ///
 /// Examples:
 /// * ["a b", "b a"] -> ["b a"]
 /// * ["s no ne", "ne s no", "ne", "no"] -> ["ne s no"]
-pub fn remove_redundant_tags(tags: &mut Vec<Tag>) {
-    let mut keep = vec![true; tags.len()];
+pub fn remove_redundant_tag_rows(rows: &mut Vec<TagRow>) {
+    let mut keep = vec![true; rows.len()];
 
-    for i in 0..tags.len() {
+    for i in 0..rows.len() {
         if !keep[i] {
             continue;
         }
-        for j in (i + 1)..tags.len() {
+        for j in (i + 1)..rows.len() {
             if !keep[j] {
                 continue;
             }
 
-            if tags_are_subset(&tags[i], &tags[j]) {
+            if tag_row_is_subset(&rows[i], &rows[j]) {
                 keep[i] = false;
                 break;
-            } else if tags_are_subset(&tags[j], &tags[i]) {
+            } else if tag_row_is_subset(&rows[j], &rows[i]) {
                 keep[j] = false;
             }
         }
     }
 
     let mut idx = 0;
-    tags.retain(|_| {
+    rows.retain(|_| {
         let k = keep[idx];
         idx += 1;
         k
     });
 }
 
-/// Check if all words in `a` are present in `b`, f.e. "foo bar" is subset of "bar foo baz".
-fn tags_are_subset(a: &str, b: &str) -> bool {
+/// Check if all tags in `a` are present in `b`, f.e. "foo bar" is subset of "bar foo baz".
+fn tag_row_is_subset(a: &str, b: &str) -> bool {
     a.split(' ')
-        .all(|a_word| b.split(' ').any(|b_word| b_word == a_word))
+        .all(|a_tag| b.split(' ').any(|b_tag| b_tag == a_tag))
 }
 
 // Note that while target is an Edition for the main dictionary, it can be any Lang
@@ -234,89 +234,89 @@ mod tests {
         assert_eq!(received, expected);
     }
 
-    fn make_test_sort_tags_by_similar(received: &[&str], expected: &[&str]) {
+    fn make_test_sort_tag_rows(received: &[&str], expected: &[&str]) {
         let mut vreceived: Vec<String> = to_string_vec(received);
         let vexpected: Vec<String> = to_string_vec(expected);
-        sort_tags_by_similar(&mut vreceived);
+        sort_tag_rows(&mut vreceived);
         assert_eq!(vreceived, vexpected);
     }
 
     #[test]
-    fn sort_tags_by_similar1() {
-        make_test_sort_tags_by_similar(&["singular", "accusative"], &["accusative", "singular"]);
+    fn sort_tag_rows1() {
+        make_test_sort_tag_rows(&["singular", "accusative"], &["accusative", "singular"]);
     }
 
     #[test]
-    fn sort_tags_by_similar2() {
-        make_test_sort_tags_by_similar(
+    fn sort_tag_rows2() {
+        make_test_sort_tag_rows(
             &["accusative", "singular", "neuter", "nominative", "vocative"],
             &["accusative", "neuter", "nominative", "singular", "vocative"],
         );
     }
 
     #[test]
-    fn sort_tags_by_similar3() {
-        make_test_sort_tags_by_similar(
+    fn sort_tag_rows3() {
+        make_test_sort_tag_rows(
             &["dual nominative", "accusative dual", "dual vocative"],
             &["accusative dual", "dual nominative", "dual vocative"],
         );
     }
 
     #[test]
-    fn remove_redundant_tags1() {
+    fn remove_redundant_tag_rows1() {
         let mut received = to_string_vec(&["foo", "bar", "foo bar", "foo bar zee"]);
         let expected = to_string_vec(&["foo bar zee"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn remove_redundant_tags2() {
+    fn remove_redundant_tag_rows2() {
         let mut received = to_string_vec(&[
             "first-person singular indicative preterite",
             "first-person singular preterite",
         ]);
         let expected = to_string_vec(&["first-person singular indicative preterite"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn remove_redundant_tags_duplicates1() {
+    fn remove_redundant_tag_rows_duplicates1() {
         let mut received = to_string_vec(&["a b", "a b"]);
         let expected = to_string_vec(&["a b"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn remove_redundant_tags_duplicates2() {
+    fn remove_redundant_tag_rows_duplicates2() {
         let mut received = to_string_vec(&["a b", "b a"]);
         let expected = to_string_vec(&["b a"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn remove_redundant_tags_duplicates3() {
+    fn remove_redundant_tag_rows_duplicates3() {
         let mut received = to_string_vec(&["a b", "c a b", "b a", "b a c", "c b a"]);
         let expected = to_string_vec(&["c b a"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn remove_redundant_tags_duplicates4() {
+    fn remove_redundant_tag_rows_duplicates4() {
         let mut received = to_string_vec(&["s no ne", "ne s no", "ne", "no"]);
         let expected = to_string_vec(&["ne s no"]);
-        remove_redundant_tags(&mut received);
+        remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
-    fn tags_subsets() {
-        assert!(tags_are_subset("foo bar", "bar foo baz"));
-        assert!(!tags_are_subset("foo qux", "foo bar baz"));
+    fn tag_row_subsets() {
+        assert!(tag_row_is_subset("foo bar", "bar foo baz"));
+        assert!(!tag_row_is_subset("foo qux", "foo bar baz"));
     }
 
     use crate::{lang::Lang, models::yomitan::TagInfo};

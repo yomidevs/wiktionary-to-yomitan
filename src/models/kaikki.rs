@@ -16,7 +16,11 @@ use serde::{Deserialize, Serialize};
 use crate::tags::{BLACKLISTED_FORM_TAGS, IDENTITY_FORM_TAGS, ScriptTag};
 
 // In case we ever decide to narrow them
+/// A single tag: "nominative", or "nominative/accusative" once merged.
 pub type Tag = String;
+/// One or more tags of a form that go together, separated by spaces: "nominative singular".
+/// It can also be text from a definition: "redirected from foo".
+pub type TagRow = String;
 
 #[derive(Debug, Deserialize, Serialize, Default)]
 #[serde(default)]

@@ -23,7 +23,7 @@ use crate::{
     cli::{LangSpecs, Options},
     dict::Intermediate,
     lang::{Edition, Lang},
-    models::kaikki::{Example, Form, HeadTemplate, Linkage, Sense, Tag, WordEntry},
+    models::kaikki::{Example, Form, HeadTemplate, Linkage, Sense, Tag, TagRow, WordEntry},
     path::PathManager,
     tags::{Pos, REDUNDANT_FORM_TAGS},
     utils::{human_size, link_kaikki, link_wiktionary},
@@ -68,10 +68,10 @@ impl Tidy {
         inflected: &str,
         pos: &str,
         source: FormSource,
-        tags: Vec<Tag>,
+        rows: Vec<TagRow>,
     ) {
         self.form_map
-            .insert(uninflected, inflected, pos, source, tags);
+            .insert(uninflected, inflected, pos, source, rows);
     }
 
     #[tracing::instrument(skip_all)]
@@ -254,7 +254,7 @@ impl FormKey {
 }
 
 #[derive(Debug, Default)]
-pub struct FormMap(Map<FormKey, (FormSource, Vec<String>)>);
+pub struct FormMap(Map<FormKey, (FormSource, Vec<TagRow>)>);
 
 impl FormMap {
     fn insert(
@@ -263,10 +263,10 @@ impl FormMap {
         inflected: &str,
         pos: &str,
         source: FormSource,
-        tags: Vec<Tag>,
+        rows: Vec<TagRow>,
     ) {
         // There are too many callers of this function: better check it here.
-        if tags.is_empty()
+        if rows.is_empty()
             || uninflected.is_empty()
             || inflected.is_empty()
             || uninflected == inflected
@@ -278,10 +278,10 @@ impl FormMap {
 
         match self.0.entry(key) {
             Entry::Vacant(e) => {
-                e.insert((source, tags));
+                e.insert((source, rows));
             }
             Entry::Occupied(mut e) => {
-                e.get_mut().1.extend(tags);
+                e.get_mut().1.extend(rows);
             }
         }
     }
@@ -296,7 +296,7 @@ impl Serialize for FormMap {
         S: serde::Serializer,
     {
         #[expect(clippy::type_complexity)]
-        let mut nested: Map<&str, Map<&str, Map<Pos, &(FormSource, Vec<String>)>>> = Map::default();
+        let mut nested: Map<&str, Map<&str, Map<Pos, &(FormSource, Vec<TagRow>)>>> = Map::default();
 
         for (key, infos) in &self.0 {
             let (uninflected, inflected, pos) = key.unpack();
@@ -313,21 +313,21 @@ impl Serialize for FormMap {
 }
 
 impl FormMap {
-    /// Iterates over: uninflected, inflected, pos, source, tags
-    pub fn flat_iter(&self) -> impl Iterator<Item = (&str, &str, Pos, &FormSource, &Vec<String>)> {
-        self.0.iter().map(|(key, (source, tags))| {
+    /// Iterates over: uninflected, inflected, pos, source, tag rows
+    pub fn flat_iter(&self) -> impl Iterator<Item = (&str, &str, Pos, &FormSource, &Vec<TagRow>)> {
+        self.0.iter().map(|(key, (source, rows))| {
             let (uninflected, inflected, pos) = key.unpack();
-            (uninflected, inflected, pos, source, tags)
+            (uninflected, inflected, pos, source, rows)
         })
     }
 
-    /// Iterates over: uninflected, inflected, pos, source, tags
+    /// Iterates over: uninflected, inflected, pos, source, tag rows
     pub fn flat_iter_mut(
         &mut self,
-    ) -> impl Iterator<Item = (&str, &str, Pos, &mut FormSource, &mut Vec<String>)> {
-        self.0.iter_mut().map(|(key, (source, tags))| {
+    ) -> impl Iterator<Item = (&str, &str, Pos, &mut FormSource, &mut Vec<TagRow>)> {
+        self.0.iter_mut().map(|(key, (source, rows))| {
             let (uninflected, inflected, pos) = key.unpack();
-            (uninflected, inflected, pos, source, tags)
+            (uninflected, inflected, pos, source, rows)
         })
     }
 
@@ -590,7 +590,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
             continue;
         }
 
-        let filtered_tags = form
+        let row = form
             .tags
             .iter()
             .map(String::as_str)
@@ -603,7 +603,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
             &form.form,
             &entry.pos,
             FormSource::Extracted,
-            vec![filtered_tags],
+            vec![row],
         );
     }
 }
