@@ -1147,63 +1147,70 @@ fn handle_inflection_sense(
             handle_inflection_sense_en(source, entry, sense, irs);
             true
         }
-        // (This comment talks about the Italian edition since it was the first implementation)
-        //
-        // Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
-        //
-        // This is the most generic way of dealing with inflection, but assumes that the
-        // edition is parsed by kaikki with "form_of" at sense level. It could be extended to
-        // other languages.
-        //
-        // Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
-        // are guaranteed that if we find an inflection, all the glosses are variations of that
-        // inflection.
-        // This means that a word like "cura", that both in Spanish and Italian is both a verb
-        // and a noun, will not have the glosses intermingled: we will only find glosses for
-        // the verb in the verb "etymology", and similarly for the noun.
-        // Therefore, we can safely assume that, if we have a form_of, every gloss is an
-        // explanation about the inflection, and that the only condition we really care about,
-        // is the presence of a "form_of".
-        //
-        // Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
-        // Cf. https://it.wiktionary.org/wiki/ceni#Italiano
-        _ => {
-            if sense.form_of.len() != 1 {
-                return false;
-            }
-            // One could use sense::glosses as tags, but while they carry important
-            // information, they are obscenely verbose.
-            let form_of = &sense.form_of[0];
-            // Some redirections may not contain the "form-of" tag at sense level!
-            // https://kaikki.org/jawiktionary/日本語/meaning/名/名前/名前.html
-            debug_assert!(
-                sense.tags.iter().any(|tag| *tag == "form-of")
-                    || entry.tags.iter().any(|tag| *tag == "form-of")
-            );
-            let allowed_tags: Vec<_> = sense
-                .tags
-                .iter()
-                .filter(|tag| *tag != "form-of")
-                .map(String::from)
-                .collect();
-            let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
-                vec![format!("redirected from {}", entry.word)]
-            } else {
-                vec![allowed_tags.join(" ")]
-            };
-            // We need to normalize, for instance, for the la-ja, so that appellantur redirects to
-            // appellare and not to appellāre (since only appellare appears as lemma)
-            let norm_form_of_word = normalize_orthography(source, &form_of.word);
-            irs.insert_form(
-                &norm_form_of_word,
-                &entry.word,
-                &entry.pos,
-                FormSource::Inflection,
-                inflection_tags,
-            );
-            true
-        }
+        _ => handle_inflection_sense_generic(source, entry, sense, irs),
     }
+}
+
+// (This comment talks about the Italian edition since it was the first implementation)
+//
+// Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
+//
+// This is the most generic way of dealing with inflection, but assumes that the
+// edition is parsed by kaikki with "form_of" at sense level. It could be extended to
+// other languages.
+//
+// Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
+// are guaranteed that if we find an inflection, all the glosses are variations of that
+// inflection.
+// This means that a word like "cura", that both in Spanish and Italian is both a verb
+// and a noun, will not have the glosses intermingled: we will only find glosses for
+// the verb in the verb "etymology", and similarly for the noun.
+// Therefore, we can safely assume that, if we have a form_of, every gloss is an
+// explanation about the inflection, and that the only condition we really care about,
+// is the presence of a "form_of".
+//
+// Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
+// Cf. https://it.wiktionary.org/wiki/ceni#Italiano
+fn handle_inflection_sense_generic(
+    source: Lang,
+    entry: &WordEntry,
+    sense: &Sense,
+    irs: &mut Tidy,
+) -> bool {
+    if sense.form_of.len() != 1 {
+        return false;
+    }
+    // One could use sense::glosses as tags, but while they carry important
+    // information, they are obscenely verbose.
+    let form_of = &sense.form_of[0];
+    // Some redirections may not contain the "form-of" tag at sense level!
+    // https://kaikki.org/jawiktionary/日本語/meaning/名/名前/名前.html
+    debug_assert!(
+        sense.tags.iter().any(|tag| *tag == "form-of")
+            || entry.tags.iter().any(|tag| *tag == "form-of")
+    );
+    let allowed_tags: Vec<_> = sense
+        .tags
+        .iter()
+        .filter(|tag| *tag != "form-of")
+        .map(String::from)
+        .collect();
+    let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
+        vec![format!("redirected from {}", entry.word)]
+    } else {
+        vec![allowed_tags.join(" ")]
+    };
+    // We need to normalize, for instance, for the la-ja, so that appellantur redirects to
+    // appellare and not to appellāre (since only appellare appears as lemma)
+    let norm_form_of_word = normalize_orthography(source, &form_of.word);
+    irs.insert_form(
+        &norm_form_of_word,
+        &entry.word,
+        &entry.pos,
+        FormSource::Inflection,
+        inflection_tags,
+    );
+    true
 }
 
 fn handle_inflection_sense_en(source: Lang, entry: &WordEntry, sense: &Sense, irs: &mut Tidy) {
