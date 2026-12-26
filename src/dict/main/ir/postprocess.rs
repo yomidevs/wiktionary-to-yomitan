@@ -7,7 +7,8 @@ use crate::{
     cli::LangSpecs,
     dict::main::ir::{FormMap, FormSource, LemmaMap, Tidy, found_ir_message_impl},
     lang::{Edition, Lang},
-    tags::{merge_tags_by_categories, remove_redundant_tags, sort_tags, sort_tags_by_similar},
+    models::kaikki::TagRow,
+    tags::{merge_tag_rows, remove_redundant_tag_rows, sort_tag_rows, sort_tags},
     utils::{has_kanji, is_kana, is_kanji_c},
 };
 
@@ -34,7 +35,7 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
         found_ir_message_impl(langs, irs);
     }
 
-    // Comes last in case some other postprocessing logic added redundant tags.
+    // Comes last in case some other postprocessing logic added redundant rows.
     postprocess_forms(&mut irs.form_map);
 }
 
@@ -62,32 +63,32 @@ fn check_orphaned_redirects(irs: &mut Tidy) {
 }
 
 fn postprocess_forms(form_map: &mut FormMap) {
-    for (_, _, _, _, tags) in form_map.flat_iter_mut() {
-        // Keep only unique tags and remove tags subsets
-        remove_redundant_tags(tags);
+    for (_, _, _, _, rows) in form_map.flat_iter_mut() {
+        // Keep only unique rows and remove row subsets
+        remove_redundant_tag_rows(rows);
 
         // Merges
-        merge_tags_by_categories(tags);
+        merge_tag_rows(rows);
 
-        // Sort inner words
-        for tag in tags.iter_mut() {
-            let mut words: Vec<&str> = tag.split(' ').collect();
-            sort_tags(&mut words);
-            *tag = words.join(" ");
+        // Sort the tags of each row
+        for row in rows.iter_mut() {
+            let mut tags: Vec<&str> = row.split(' ').collect();
+            sort_tags(&mut tags);
+            *row = tags.join(" ");
         }
 
-        sort_tags_by_similar(tags);
+        sort_tag_rows(rows);
     }
 }
 
-fn is_kana_to_kanji_tag(tag: &str) -> bool {
+fn is_kana_to_kanji_row(row: &str) -> bool {
     // "redirected from" are from "form-of" of wagokanji templates
     // NOTE: the redirected from is error prone since it's used by other logic
-    tag == "kanji" || tag.starts_with("redirected from")
+    row == "kanji" || row.starts_with("redirected from")
 }
 
-fn is_kana_to_kanji_form(tags: &[String]) -> bool {
-    tags.iter().any(|t| is_kana_to_kanji_tag(t))
+fn is_kana_to_kanji_form(rows: &[TagRow]) -> bool {
+    rows.iter().any(|row| is_kana_to_kanji_row(row))
 }
 
 fn is_kana_to_kanji_pair(kana: &str, kanji: &str) -> bool {
@@ -96,10 +97,10 @@ fn is_kana_to_kanji_pair(kana: &str, kanji: &str) -> bool {
 
 fn collect_kana_to_kanji(form_map: &FormMap) -> Map<String, Vec<String>> {
     let mut map: Map<String, Vec<String>> = Map::default();
-    for (uninflected, inflected, _, _, tags) in form_map.flat_iter() {
-        // NOTE: because the "redirected from" tag is error prone, be sure to only
+    for (uninflected, inflected, _, _, rows) in form_map.flat_iter() {
+        // NOTE: because the "redirected from" row is error prone, be sure to only
         // add kana to kanji pairs.
-        if is_kana_to_kanji_form(tags) && is_kana_to_kanji_pair(uninflected, inflected) {
+        if is_kana_to_kanji_form(rows) && is_kana_to_kanji_pair(uninflected, inflected) {
             map.entry(uninflected.to_string())
                 .or_default()
                 .push(inflected.to_string());
@@ -151,17 +152,17 @@ fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String,
         .collect();
 
     let n_forms_before = irs.form_map.len();
-    irs.form_map.0.retain(|key, (_, tags)| {
+    irs.form_map.0.retain(|key, (_, rows)| {
         // Remove promoted kanji entries entirely
         if promoted.contains(key.uninflected.as_str()) {
             return false;
         }
         // Remove kanji > kana redirections only if the uninflected kanji has a lemma.
-        // That is, remove redirection tags, and the form itself if it has no tags.
+        // That is, remove redirection rows, and the form itself if it has no rows.
         if lemmas.contains(key.uninflected.as_str()) {
-            tags.retain(|tag| !is_kana_to_kanji_tag(tag))
+            rows.retain(|row| !is_kana_to_kanji_row(row))
         }
-        !tags.is_empty()
+        !rows.is_empty()
     });
     let n_forms_removed = n_forms_before - irs.form_map.len();
 
@@ -174,15 +175,15 @@ fn postprocess_japanese_kanji_forms(
     form_map: &mut FormMap,
     kana_to_kanji: &Map<String, Vec<String>>,
 ) {
-    // Step 1: Collect conjugated kana forms: kana_root -> Vec<(conjugated_kana, pos, tags)>
+    // Step 1: Collect conjugated kana forms: kana_root -> Vec<(conjugated_kana, pos, rows)>
     // uninflected=kana, inflected=conjugated_kana
-    let mut kana_conjugations: Map<String, Vec<(String, String, Vec<String>)>> = Map::default();
-    for (uninflected, inflected, pos, _, tags) in form_map.flat_iter() {
+    let mut kana_conjugations: Map<String, Vec<(String, String, Vec<TagRow>)>> = Map::default();
+    for (uninflected, inflected, pos, _, rows) in form_map.flat_iter() {
         if kana_to_kanji.contains_key(uninflected) {
             kana_conjugations
                 .entry(uninflected.to_string())
                 .or_default()
-                .push((inflected.to_string(), pos.long().to_string(), tags.clone()));
+                .push((inflected.to_string(), pos.long().to_string(), rows.clone()));
         }
     }
 
@@ -194,7 +195,7 @@ fn postprocess_japanese_kanji_forms(
             continue;
         };
         for kanji in kanji_writings {
-            for (conjugated_kana, pos, tags) in conjugations {
+            for (conjugated_kana, pos, rows) in conjugations {
                 if let Some(inflected_kanji) =
                     replace_kana_prefix_with_kanji(kana, kanji, conjugated_kana)
                 {
@@ -203,7 +204,7 @@ fn postprocess_japanese_kanji_forms(
                         &inflected_kanji,
                         pos,
                         FormSource::PostProcessed,
-                        tags.clone(),
+                        rows.clone(),
                     );
                 }
             }
@@ -212,8 +213,8 @@ fn postprocess_japanese_kanji_forms(
 
     let n_forms_synthesized = new_forms.len();
     let before = form_map.len();
-    for (uninflected, inflected, pos, source, tags) in new_forms.flat_iter() {
-        form_map.insert(uninflected, inflected, pos.long(), *source, tags.clone());
+    for (uninflected, inflected, pos, source, rows) in new_forms.flat_iter() {
+        form_map.insert(uninflected, inflected, pos.long(), *source, rows.clone());
     }
     let n_forms_inserted = form_map.len() - before;
 
@@ -315,15 +316,15 @@ mod tests {
 
     fn make_test_postprocess_forms(received: &[&str], expected: &[&str]) {
         let mut form_map = FormMap::default();
-        let tags = received.iter().map(|s| (*s).to_string()).collect();
-        form_map.insert("lemma", "form", "verb", FormSource::Extracted, tags);
+        let rows = received.iter().map(|s| (*s).to_string()).collect();
+        form_map.insert("lemma", "form", "verb", FormSource::Extracted, rows);
         postprocess_forms(&mut form_map);
-        let (_, _, _, _, tags) = form_map.flat_iter().next().unwrap();
-        assert_eq!(tags, expected);
+        let (_, _, _, _, rows) = form_map.flat_iter().next().unwrap();
+        assert_eq!(rows, expected);
     }
 
     #[test]
-    fn postprocess_forms_sorts_words() {
+    fn postprocess_forms_sorts_tags() {
         make_test_postprocess_forms(&["participle past"], &["past participle"]);
     }
 

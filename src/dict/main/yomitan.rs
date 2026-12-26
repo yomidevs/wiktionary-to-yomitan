@@ -521,13 +521,13 @@ fn sanitize_offsets(offsets: &[Offset], upto: usize) -> Vec<Offset> {
 fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> {
     form_map
         .flat_iter()
-        .map(move |(uninflected, inflected, pos, _, tags)| {
-            // There needs to be DetailedDefinition per tag because yomitan reads
+        .map(move |(uninflected, inflected, pos, _, rows)| {
+            // There needs to be DetailedDefinition per row because yomitan reads
             // multiple tags in a single Inflection as a causal inflection chain.
-            let deinflection_definitions: Vec<_> = tags
+            let deinflection_definitions: Vec<_> = rows
                 .iter()
-                .map(|tag| {
-                    DetailedDefinition::Inflection((uninflected.to_string(), vec![tag.clone()]))
+                .map(|row| {
+                    DetailedDefinition::Inflection((uninflected.to_string(), vec![row.clone()]))
                 })
                 .collect();
 
@@ -543,7 +543,7 @@ fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> 
             // The changes are minimal, at any rate.
             let mut seen = Set::default();
             let short_tags: Vec<_> = std::iter::once(pos.long())
-                .chain(tags.iter().map(String::as_str))
+                .chain(rows.iter().map(String::as_str))
                 .filter_map(find_tag_in_bank)
                 .map(|tag| tag.short_tag)
                 .filter(|short_tag| seen.insert(short_tag.clone()))

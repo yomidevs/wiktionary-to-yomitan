@@ -1,62 +1,62 @@
 use crate::Map;
 
-use crate::models::kaikki::Tag;
+use crate::models::kaikki::{Tag, TagRow};
 use crate::tags::TAG_SEP;
 use crate::tags::tags_constants::{Category, tag_category};
 
 impl Category {
-    /// Join tags of this category: first-person, third-person > "first/third-person"
-    fn join(self, tags: &[&str]) -> String {
-        let word = tags.join(TAG_SEP);
+    /// Join tags of this category into a merged tag: first-person, third-person > first/third-person
+    fn join(self, tags: &[&str]) -> Tag {
+        let merged = tags.join(TAG_SEP);
         match self {
-            Self::Person => word.replace("-person/", "/"),
-            _ => word,
+            Self::Person => merged.replace("-person/", "/"),
+            _ => merged,
         }
     }
 
-    /// The inverse of [`Self::join`]. `None` if the word is not made of tags of this category.
-    fn split(self, word: &str) -> Option<Vec<&'static str>> {
-        let find = |part: &str| self.tags().iter().copied().find(|tag| *tag == part);
+    /// Split a merged tag. `None` if it has a tag that is not of this category.
+    fn split(self, merged: &str) -> Option<Vec<&'static str>> {
+        let find = |tag: &str| self.tags().iter().copied().find(|t| *t == tag);
 
-        // Most words are not merged: skip the allocations below
-        if !word.contains(TAG_SEP) {
-            return find(word).map(|tag| vec![tag]);
+        // Most tags are not merged: skip the allocations below
+        if !merged.contains(TAG_SEP) {
+            return find(merged).map(|tag| vec![tag]);
         }
 
-        let word = match self {
-            Self::Person => word.replace('/', "-person/"),
-            _ => word.to_string(),
+        let merged = match self {
+            Self::Person => merged.replace('/', "-person/"),
+            _ => merged.to_string(),
         };
-        word.split(TAG_SEP).map(find).collect()
+        merged.split(TAG_SEP).map(find).collect()
     }
 
-    /// Merge tags that only differ in the words of this category.
+    /// Merge rows that only differ in the tags of this category.
     ///
-    /// Word order is not preserved, so this should be called before `sort_tags`.
+    /// Tag order is not preserved, so this should be called before `sort_tags`.
     ///
-    /// INVARIANT: if there are no duplicates in `tags` (ignoring word order), there are none after.
-    fn merge(self, tags: &mut Vec<Tag>) {
-        let mut merged = Vec::with_capacity(tags.len());
+    /// INVARIANT: if there are no duplicates in `rows` (ignoring tag order), there are none after.
+    fn merge(self, rows: &mut Vec<TagRow>) {
+        let mut merged = Vec::with_capacity(rows.len());
 
-        // EXAMPLE: self is Case and tags are
+        // EXAMPLE: self is Case and rows are
         // ["nominative singular feminine", "accusative feminine singular"]
         //
-        // Sorted shared words > tags of this category
+        // Sorted shared tags > tags of this category
         // ["feminine", "singular"] > ["nominative", "accusative"]
         let mut groups: Map<Vec<&str>, Vec<&str>> = Map::default();
 
-        for tag in &*tags {
+        for row in &*rows {
             // found: ["nominative"], shared: ["singular", "feminine"]
             let (mut found, mut shared) = (Vec::new(), Vec::new());
-            for word in tag.split(' ') {
-                match self.split(word) {
+            for tag in row.split(' ') {
+                match self.split(tag) {
                     Some(parts) => found.extend(parts),
-                    None => shared.push(word),
+                    None => shared.push(tag),
                 }
             }
 
             if found.is_empty() {
-                merged.push(tag.clone());
+                merged.push(row.clone());
             } else {
                 shared.sort_unstable();
                 groups.entry(shared).or_default().extend(found);
@@ -69,25 +69,25 @@ impl Category {
             found.dedup();
 
             // ["nominative", "accusative"] > "feminine singular nominative/accusative"
-            let word = self.join(&found);
-            shared.push(&word);
+            let tag = self.join(&found);
+            shared.push(&tag);
             merged.push(shared.join(" "));
         }
 
-        *tags = merged;
+        *rows = merged;
     }
 }
 
 /// Apply every category merge.
 ///
-/// Most forms have nothing to merge, so count the words once and skip the categories with fewer
+/// Most forms have nothing to merge, so count the tags once and skip the categories with fewer
 /// than two. Note that some merges are only relevant for certain editions, but they are
 /// cheap enough not to gate on (Edition, Lang) pairs.
-pub fn merge_tags_by_categories(tags: &mut Vec<Tag>) {
+pub fn merge_tag_rows(rows: &mut Vec<TagRow>) {
     let mut count = [0; Category::ALL.len()];
-    for tag in &*tags {
-        for word in tag.split([' ', '/']) {
-            if let Some(category) = tag_category(word) {
+    for row in &*rows {
+        for tag in row.split([' ', '/']) {
+            if let Some(category) = tag_category(tag) {
                 count[category as usize] += 1;
             }
         }
@@ -95,7 +95,7 @@ pub fn merge_tags_by_categories(tags: &mut Vec<Tag>) {
 
     for category in Category::ALL {
         if count[category as usize] > 1 {
-            category.merge(tags);
+            category.merge(rows);
         }
     }
 }
@@ -133,14 +133,14 @@ mod tests {
             "strong plural nominative",
             "strong plural accusative",
         ]);
-        merge_tags_by_categories(&mut received);
+        merge_tag_rows(&mut received);
         assert_eq!(received, ["nominative/accusative plural strong"]);
     }
 
     #[test]
-    fn merge_joins_words_of_the_same_row() {
+    fn merge_joins_tags_of_the_same_row() {
         let mut received = to_string_vec(&["dative genitive plural"]);
-        merge_tags_by_categories(&mut received);
+        merge_tag_rows(&mut received);
         assert_eq!(received, ["plural genitive/dative"]);
     }
 
@@ -151,7 +151,7 @@ mod tests {
             "plural nominative",
             "plural accusative",
         ]);
-        merge_tags_by_categories(&mut received);
+        merge_tag_rows(&mut received);
         assert_eq!(received, ["nominative/accusative plural"]);
     }
 
