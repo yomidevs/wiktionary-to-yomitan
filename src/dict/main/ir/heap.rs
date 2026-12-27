@@ -16,6 +16,12 @@ impl HeapSize for String {
     }
 }
 
+impl HeapSize for TagRow {
+    fn heap_size(&self) -> usize {
+        self.as_str().len()
+    }
+}
+
 impl HeapSize for Example {
     fn heap_size(&self) -> usize {
         self.text.heap_size() + self.translation.heap_size() + self.reference.heap_size()
