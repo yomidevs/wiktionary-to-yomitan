@@ -1232,7 +1232,7 @@ fn handle_alt_of_sense(entry: &WordEntry, sense: &Sense, irs: &mut Tidy) -> bool
             &entry.word,
             &entry.pos,
             FormSource::AltOfSense,
-            sense_tags.clone(),
+            vec![sense_tags.join(" ")],
         );
         handled = true;
     }

@@ -543,7 +543,7 @@ fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> 
             // The changes are minimal, at any rate.
             let mut seen = Set::default();
             let short_tags: Vec<_> = std::iter::once(pos.long())
-                .chain(rows.iter().map(String::as_str))
+                .chain(rows.iter().flat_map(|row| row.split(' ')))
                 .filter_map(find_tag_in_bank)
                 .map(|tag| tag.short_tag)
                 .filter(|short_tag| seen.insert(short_tag.clone()))
