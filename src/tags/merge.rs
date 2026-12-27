@@ -48,7 +48,7 @@ impl Category {
         for row in &*rows {
             // found: ["nominative"], shared: ["singular", "feminine"]
             let (mut found, mut shared) = (Vec::new(), Vec::new());
-            for tag in row.split(' ') {
+            for tag in row.tags() {
                 match self.split(tag) {
                     Some(parts) => found.extend(parts),
                     None => shared.push(tag),
@@ -71,7 +71,7 @@ impl Category {
             // ["nominative", "accusative"] > "feminine singular nominative/accusative"
             let tag = self.join(&found);
             shared.push(&tag);
-            merged.push(shared.join(" "));
+            merged.push(TagRow::from_tags(&shared));
         }
 
         *rows = merged;
@@ -86,7 +86,8 @@ impl Category {
 pub fn merge_tag_rows(rows: &mut Vec<TagRow>) {
     let mut count = [0; Category::ALL.len()];
     for row in &*rows {
-        for tag in row.split([' ', '/']) {
+        // Performance: a single split is faster than row.tags() and then splitting each tag
+        for tag in row.as_str().split([' ', '/']) {
             if let Some(category) = tag_category(tag) {
                 count[category as usize] += 1;
             }
@@ -103,14 +104,11 @@ pub fn merge_tag_rows(rows: &mut Vec<TagRow>) {
 #[cfg(test)]
 mod tests {
     use super::*;
-
-    fn to_string_vec(str_vec: &[&str]) -> Vec<String> {
-        str_vec.iter().map(|s| (*s).to_string()).collect()
-    }
+    use crate::models::kaikki::to_tag_rows;
 
     fn make_test_merge_person_tags(received: &[&str], expected: &[&str]) {
-        let mut vreceived: Vec<String> = to_string_vec(received);
-        let vexpected: Vec<String> = to_string_vec(expected);
+        let mut vreceived = to_tag_rows(received);
+        let vexpected = to_tag_rows(expected);
         Category::Person.merge(&mut vreceived);
         assert_eq!(vreceived, vexpected);
     }
@@ -128,31 +126,34 @@ mod tests {
 
     #[test]
     fn merge_does_not_repeat_tags() {
-        let mut received = to_string_vec(&[
+        let mut received = to_tag_rows(&[
             "strong plural nominative/accusative",
             "strong plural nominative",
             "strong plural accusative",
         ]);
         merge_tag_rows(&mut received);
-        assert_eq!(received, ["nominative/accusative plural strong"]);
+        assert_eq!(
+            received,
+            to_tag_rows(&["nominative/accusative plural strong"])
+        );
     }
 
     #[test]
     fn merge_joins_tags_of_the_same_row() {
-        let mut received = to_string_vec(&["dative genitive plural"]);
+        let mut received = to_tag_rows(&["dative genitive plural"]);
         merge_tag_rows(&mut received);
-        assert_eq!(received, ["plural genitive/dative"]);
+        assert_eq!(received, to_tag_rows(&["plural genitive/dative"]));
     }
 
     #[test]
     fn merge_does_not_repeat_rows() {
-        let mut received = to_string_vec(&[
+        let mut received = to_tag_rows(&[
             "plural nominative/accusative",
             "plural nominative",
             "plural accusative",
         ]);
         merge_tag_rows(&mut received);
-        assert_eq!(received, ["nominative/accusative plural"]);
+        assert_eq!(received, to_tag_rows(&["nominative/accusative plural"]));
     }
 
     // Improvement over the original that would return:

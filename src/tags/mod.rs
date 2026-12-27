@@ -11,7 +11,6 @@ pub use merge::*;
 mod examples;
 pub use examples::ScriptTag;
 
-use std::cmp::Ordering;
 use std::sync::LazyLock;
 
 use crate::Map;
@@ -67,39 +66,21 @@ fn before_sep(s: &str) -> &str {
 ///
 /// Tags not in `tag_order.json` go last, keeping their relative order (the sort is stable).
 ///
-/// Expects (but does not check) tags WITHOUT spaces (`Tag`).
+/// Expects tags WITHOUT spaces (`Tag`).
 pub fn sort_tags(tags: &mut [&str]) {
     debug_assert!(tags.iter().all(|tag| !tag.contains(' ')));
 
     tags.sort_by_key(|tag| tag_order(before_sep(tag)).unwrap_or(usize::MAX));
 }
 
-/// Sort rows by tag-by-tag lexicographical similarity, grouping rows that
-/// share the same leading tags (shorter prefix-only rows sort first).
+/// Sort rows alphabetically, grouping rows that share the same leading tags.
 ///
-/// Expects (but does not check) tags that MAY have spaces (`TagRow`).
+/// A space sorts before any character of a tag, so this is the same as comparing tag by tag.
 pub fn sort_tag_rows(rows: &mut [TagRow]) {
-    rows.sort_by(|a, b| {
-        let mut a_iter = a.split(' ');
-        let mut b_iter = b.split(' ');
-
-        loop {
-            match (a_iter.next(), b_iter.next()) {
-                (Some(a_tag), Some(b_tag)) => match a_tag.cmp(b_tag) {
-                    Ordering::Equal => continue,
-                    non_eq => return non_eq,
-                },
-                (Some(_), None) => return Ordering::Greater,
-                (None, Some(_)) => return Ordering::Less,
-                (None, None) => return Ordering::Equal,
-            }
-        }
-    });
+    rows.sort_by(|a, b| a.as_str().cmp(b.as_str()));
 }
 
 /// Remove row1 if there is a row2 such that row1 <= row2.
-///
-/// Expects (but does not check) tags that MAY have spaces (`TagRow`).
 ///
 /// Examples:
 /// * ["a b", "b a"] -> ["b a"]
@@ -137,9 +118,8 @@ pub fn remove_redundant_tag_rows(rows: &mut Vec<TagRow>) {
 }
 
 /// Check if all tags in `a` are present in `b`, f.e. "foo bar" is subset of "bar foo baz".
-fn tag_row_is_subset(a: &str, b: &str) -> bool {
-    a.split(' ')
-        .all(|a_tag| b.split(' ').any(|b_tag| b_tag == a_tag))
+fn tag_row_is_subset(a: &TagRow, b: &TagRow) -> bool {
+    a.tags().all(|a_tag| b.tags().any(|b_tag| b_tag == a_tag))
 }
 
 // Note that while target is an Edition for the main dictionary, it can be any Lang
@@ -194,6 +174,7 @@ pub fn find_tag_in_bank(tag: &str) -> Option<TagInfo> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::models::kaikki::to_tag_rows;
 
     fn to_string_vec(str_vec: &[&str]) -> Vec<String> {
         str_vec.iter().map(|s| (*s).to_string()).collect()
@@ -238,8 +219,8 @@ mod tests {
     }
 
     fn make_test_sort_tag_rows(received: &[&str], expected: &[&str]) {
-        let mut vreceived: Vec<String> = to_string_vec(received);
-        let vexpected: Vec<String> = to_string_vec(expected);
+        let mut vreceived = to_tag_rows(received);
+        let vexpected = to_tag_rows(expected);
         sort_tag_rows(&mut vreceived);
         assert_eq!(vreceived, vexpected);
     }
@@ -267,59 +248,60 @@ mod tests {
 
     #[test]
     fn remove_redundant_tag_rows1() {
-        let mut received = to_string_vec(&["foo", "bar", "foo bar", "foo bar zee"]);
-        let expected = to_string_vec(&["foo bar zee"]);
+        let mut received = to_tag_rows(&["foo", "bar", "foo bar", "foo bar zee"]);
+        let expected = to_tag_rows(&["foo bar zee"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn remove_redundant_tag_rows2() {
-        let mut received = to_string_vec(&[
+        let mut received = to_tag_rows(&[
             "first-person singular indicative preterite",
             "first-person singular preterite",
         ]);
-        let expected = to_string_vec(&["first-person singular indicative preterite"]);
+        let expected = to_tag_rows(&["first-person singular indicative preterite"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn remove_redundant_tag_rows_duplicates1() {
-        let mut received = to_string_vec(&["a b", "a b"]);
-        let expected = to_string_vec(&["a b"]);
+        let mut received = to_tag_rows(&["a b", "a b"]);
+        let expected = to_tag_rows(&["a b"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn remove_redundant_tag_rows_duplicates2() {
-        let mut received = to_string_vec(&["a b", "b a"]);
-        let expected = to_string_vec(&["b a"]);
+        let mut received = to_tag_rows(&["a b", "b a"]);
+        let expected = to_tag_rows(&["b a"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn remove_redundant_tag_rows_duplicates3() {
-        let mut received = to_string_vec(&["a b", "c a b", "b a", "b a c", "c b a"]);
-        let expected = to_string_vec(&["c b a"]);
+        let mut received = to_tag_rows(&["a b", "c a b", "b a", "b a c", "c b a"]);
+        let expected = to_tag_rows(&["c b a"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn remove_redundant_tag_rows_duplicates4() {
-        let mut received = to_string_vec(&["s no ne", "ne s no", "ne", "no"]);
-        let expected = to_string_vec(&["ne s no"]);
+        let mut received = to_tag_rows(&["s no ne", "ne s no", "ne", "no"]);
+        let expected = to_tag_rows(&["ne s no"]);
         remove_redundant_tag_rows(&mut received);
         assert_eq!(received, expected);
     }
 
     #[test]
     fn tag_row_subsets() {
-        assert!(tag_row_is_subset("foo bar", "bar foo baz"));
-        assert!(!tag_row_is_subset("foo qux", "foo bar baz"));
+        let is_subset = |a: &str, b: &str| tag_row_is_subset(&TagRow::new(a), &TagRow::new(b));
+        assert!(is_subset("foo bar", "bar foo baz"));
+        assert!(!is_subset("foo qux", "foo bar baz"));
     }
 
     use crate::{lang::Lang, models::yomitan::TagInfo};

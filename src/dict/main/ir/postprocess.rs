@@ -72,23 +72,24 @@ fn postprocess_forms(form_map: &mut FormMap) {
 
         // Sort the tags of each row
         for row in rows.iter_mut() {
-            let mut tags: Vec<&str> = row.split(' ').collect();
+            let mut tags: Vec<&str> = row.tags().collect();
             sort_tags(&mut tags);
-            *row = tags.join(" ");
+            *row = TagRow::from_tags(&tags);
         }
 
         sort_tag_rows(rows);
     }
 }
 
-fn is_kana_to_kanji_row(row: &str) -> bool {
+fn is_kana_to_kanji_row(row: &TagRow) -> bool {
+    let row = row.as_str();
     // "redirected from" are from "form-of" of wagokanji templates
     // NOTE: the redirected from is error prone since it's used by other logic
     row == "kanji" || row.starts_with("redirected from")
 }
 
 fn is_kana_to_kanji_form(rows: &[TagRow]) -> bool {
-    rows.iter().any(|row| is_kana_to_kanji_row(row))
+    rows.iter().any(is_kana_to_kanji_row)
 }
 
 fn is_kana_to_kanji_pair(kana: &str, kanji: &str) -> bool {
@@ -313,14 +314,15 @@ fn to_odoriji(lemma: &str) -> Option<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+    use crate::models::kaikki::to_tag_rows;
 
     fn make_test_postprocess_forms(received: &[&str], expected: &[&str]) {
         let mut form_map = FormMap::default();
-        let rows = received.iter().map(|s| (*s).to_string()).collect();
+        let rows = to_tag_rows(received);
         form_map.insert("lemma", "form", "verb", FormSource::Extracted, rows);
         postprocess_forms(&mut form_map);
         let (_, _, _, _, rows) = form_map.flat_iter().next().unwrap();
-        assert_eq!(rows, expected);
+        assert_eq!(rows, &to_tag_rows(expected));
     }
 
     #[test]

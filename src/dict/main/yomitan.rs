@@ -527,7 +527,10 @@ fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> 
             let deinflection_definitions: Vec<_> = rows
                 .iter()
                 .map(|row| {
-                    DetailedDefinition::Inflection((uninflected.to_string(), vec![row.clone()]))
+                    DetailedDefinition::Inflection((
+                        uninflected.to_string(),
+                        vec![row.as_str().to_string()],
+                    ))
                 })
                 .collect();
 
@@ -543,7 +546,7 @@ fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> 
             // The changes are minimal, at any rate.
             let mut seen = Set::default();
             let short_tags: Vec<_> = std::iter::once(pos.long())
-                .chain(rows.iter().flat_map(|row| row.split(' ')))
+                .chain(rows.iter().flat_map(|row| row.tags()))
                 .filter_map(find_tag_in_bank)
                 .map(|tag| tag.short_tag)
                 .filter(|short_tag| seen.insert(short_tag.clone()))

@@ -566,20 +566,19 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
             continue;
         }
 
-        let row = form
+        let tags: Vec<_> = form
             .tags
             .iter()
             .map(String::as_str)
             .filter(|tag| !REDUNDANT_FORM_TAGS.contains(tag))
-            .collect::<Vec<_>>()
-            .join(" ");
+            .collect();
 
         irs.insert_form(
             &entry.word,
             &form.form,
             &entry.pos,
             FormSource::Extracted,
-            vec![row],
+            vec![TagRow::from_tags(&tags)],
         );
     }
 }
@@ -702,7 +701,7 @@ fn process_alt_forms(entry: &WordEntry, irs: &mut Tidy) {
             &alt_form.word,
             &entry.pos,
             FormSource::AltOfTop,
-            vec!["alt-of".to_string()],
+            vec![TagRow::new("alt-of")],
         );
     }
 }
@@ -726,7 +725,7 @@ fn process_no_gloss(edition: Edition, entry: &WordEntry, irs: &mut Tidy) {
                     &entry.word,
                     &entry.pos,
                     FormSource::Inflection,
-                    vec![format!("redirected from {}", entry.word)],
+                    vec![TagRow::new(format!("redirected from {}", entry.word))],
                 );
             }
         }
@@ -1060,7 +1059,7 @@ fn handle_inflection_sense(
                 &entry.word,
                 &entry.pos,
                 FormSource::Inflection,
-                vec![inflection_tags.to_string()],
+                vec![TagRow::new(inflection_tags)],
             );
             true
         }
@@ -1074,11 +1073,11 @@ fn handle_inflection_sense(
                 .filter(|tag| TAGS_RETAINED_EL.contains(&tag.as_str()))
                 .map(String::from)
                 .collect();
-            let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
+            let row = if allowed_tags.is_empty() {
                 // very rare
-                vec![format!("redirected from {}", entry.word)]
+                TagRow::new(format!("redirected from {}", entry.word))
             } else {
-                vec![allowed_tags.join(" ")]
+                TagRow::from_tags(&allowed_tags)
             };
             for form in &sense.form_of {
                 irs.insert_form(
@@ -1087,7 +1086,7 @@ fn handle_inflection_sense(
                     &entry.pos,
                     FormSource::Inflection,
                     // Unfortunate clone. Most sense.form_of only contain one form...
-                    inflection_tags.clone(),
+                    vec![row.clone()],
                 );
             }
             true
@@ -1170,10 +1169,10 @@ fn handle_inflection_sense_generic(
         .filter(|tag| *tag != "form-of")
         .map(String::from)
         .collect();
-    let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
-        vec![format!("redirected from {}", entry.word)]
+    let row = if allowed_tags.is_empty() {
+        TagRow::new(format!("redirected from {}", entry.word))
     } else {
-        vec![allowed_tags.join(" ")]
+        TagRow::from_tags(&allowed_tags)
     };
     // Ex. for the la-ja, appellantur redirects to appellare and not to appellāre
     let uninflected = page_title(source, &form_of.word);
@@ -1189,7 +1188,7 @@ fn handle_inflection_sense_generic(
         &inflected,
         &entry.pos,
         FormSource::Inflection,
-        inflection_tags,
+        vec![row],
     );
     true
 }
@@ -1232,7 +1231,7 @@ fn handle_alt_of_sense(entry: &WordEntry, sense: &Sense, irs: &mut Tidy) -> bool
             &entry.word,
             &entry.pos,
             FormSource::AltOfSense,
-            vec![sense_tags.join(" ")],
+            vec![TagRow::from_tags(&sense_tags)],
         );
         handled = true;
     }
@@ -1280,7 +1279,7 @@ fn handle_see_sense(edition: Edition, entry: &WordEntry, sense: &Sense, irs: &mu
         &entry.word,
         &entry.pos,
         FormSource::Inflection,
-        vec![format!("redirected from {}", entry.word)],
+        vec![TagRow::new(format!("redirected from {}", entry.word))],
     );
     true
 }

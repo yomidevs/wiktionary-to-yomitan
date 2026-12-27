@@ -11,6 +11,8 @@
 //! Example (el):
 //! <https://github.com/tatuylonen/wiktextract/blob/master/src/wiktextract/extractor/el/models.py>
 
+use std::borrow::Borrow;
+
 use serde::{Deserialize, Serialize};
 
 use crate::tags::{BLACKLISTED_FORM_TAGS, IDENTITY_FORM_TAGS, ScriptTag};
@@ -19,8 +21,32 @@ use crate::tags::{BLACKLISTED_FORM_TAGS, IDENTITY_FORM_TAGS, ScriptTag};
 /// A single tag: "nominative", or "nominative/accusative" once merged.
 pub type Tag = String;
 /// One or more tags of a form that go together, separated by spaces: "nominative singular".
-/// It can also be text from a definition: "redirected from foo".
-pub type TagRow = String;
+/// It can also be text: "redirected from foo", or the German definitions.
+#[derive(Debug, Clone, PartialEq, Eq, Serialize)]
+pub struct TagRow(String);
+
+impl TagRow {
+    pub fn new(text: impl Into<String>) -> Self {
+        Self(text.into())
+    }
+
+    pub fn from_tags(tags: &[impl Borrow<str>]) -> Self {
+        Self(tags.join(" "))
+    }
+
+    pub fn tags(&self) -> impl Iterator<Item = &str> {
+        self.0.split(' ')
+    }
+
+    pub fn as_str(&self) -> &str {
+        &self.0
+    }
+}
+
+#[cfg(test)]
+pub fn to_tag_rows(rows: &[&str]) -> Vec<TagRow> {
+    rows.iter().map(|row| TagRow::new(*row)).collect()
+}
 
 #[derive(Debug, Deserialize, Serialize, Default)]
 #[serde(default)]
