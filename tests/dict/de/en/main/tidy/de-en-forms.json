@@ -5,8 +5,8 @@
         "extracted",
         [
           "second-person plural imperative",
-          "second-person plural present indicative",
-          "third-person singular present indicative"
+          "second-person plural present",
+          "third-person singular present"
         ]
       ]
     },
@@ -14,7 +14,7 @@
       "verb": [
         "extracted",
         [
-          "first/third-person singular indicative preterite",
+          "first/third-person singular preterite",
           "formal first/third-person singular subjunctive-ii rare",
           "past"
         ]
@@ -32,7 +32,7 @@
       "verb": [
         "extracted",
         [
-          "first/third-person singular indicative preterite",
+          "first/third-person singular preterite",
           "past"
         ]
       ]
@@ -66,7 +66,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular present indicative",
+          "first-person singular present",
           "first/third-person singular subjunctive-i",
           "second-person singular imperative"
         ]
@@ -76,7 +76,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular present indicative"
+          "second-person singular present"
         ]
       ]
     },
@@ -100,7 +100,7 @@
       "verb": [
         "extracted",
         [
-          "first/third-person plural indicative preterite",
+          "first/third-person plural preterite",
           "formal first/third-person plural subjunctive-ii rare"
         ]
       ]
@@ -110,7 +110,7 @@
         "extracted",
         [
           "formal second-person singular subjunctive-ii rare",
-          "second-person singular indicative preterite"
+          "second-person singular preterite"
         ]
       ]
     },
@@ -119,7 +119,7 @@
         "extracted",
         [
           "formal second-person plural subjunctive-ii rare",
-          "second-person plural indicative preterite"
+          "second-person plural preterite"
         ]
       ]
     },
@@ -135,7 +135,7 @@
       "verb": [
         "extracted",
         [
-          "first/third-person plural indicative preterite"
+          "first/third-person plural preterite"
         ]
       ]
     },
@@ -151,7 +151,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular indicative preterite"
+          "second-person singular preterite"
         ]
       ]
     },
@@ -159,7 +159,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural indicative preterite"
+          "second-person plural preterite"
         ]
       ]
     },
@@ -209,7 +209,7 @@
       "noun": [
         "extracted",
         [
-          "definite nominative/genitive/accusative plural"
+          "nominative/genitive/accusative plural"
         ]
       ]
     },
@@ -249,7 +249,7 @@
       "noun": [
         "extracted",
         [
-          "definite dative plural"
+          "dative plural"
         ]
       ]
     }
@@ -268,7 +268,7 @@
         "extracted",
         [
           "dative singular",
-          "definite nominative/genitive/dative/accusative plural"
+          "nominative/genitive/dative/accusative plural"
         ]
       ]
     },
@@ -310,7 +310,7 @@
       "noun": [
         "extracted",
         [
-          "definite dative plural"
+          "dative plural"
         ]
       ]
     }
@@ -330,7 +330,7 @@
       "noun": [
         "extracted",
         [
-          "definite nominative/genitive/dative/accusative plural"
+          "nominative/genitive/dative/accusative plural"
         ]
       ]
     }
@@ -408,8 +408,7 @@
       "adjective": [
         "extracted",
         [
-          "masculine/feminine/neuter singular comparative predicative",
-          "plural comparative predicative",
+          "comparative predicative",
           "strong genitive plural",
           "strong genitive/dative feminine singular",
           "strong/mixed nominative masculine singular"
@@ -420,8 +419,7 @@
       "adjective": [
         "extracted",
         [
-          "masculine/feminine/neuter singular superlative predicative",
-          "plural superlative predicative"
+          "superlative predicative"
         ]
       ]
     },

@@ -2,7 +2,7 @@
 
 use crate::{
     lang::{Edition, Lang},
-    models::kaikki::WordEntry,
+    models::kaikki::{Tag, WordEntry},
     tags::general_tag,
 };
 
@@ -32,13 +32,40 @@ fn remove_general_tags(entry: &mut WordEntry) {
     }
 }
 
+/// Remove the tags that only the tables have, to merge their rows with the definitions.
 fn preprocess_tags_de_en(entry: &mut WordEntry) {
+    let is_noun = matches!(entry.pos.as_str(), "noun" | "name");
+
     for form in &mut entry.forms {
         let tags = &mut form.tags;
+        let has = |tags: &[Tag], tag: &str| tags.iter().any(|t| t == tag);
+
         // Without article, the inflection is always strong
         // https://en.wikipedia.org/wiki/German_adjectives#Strong_inflection
-        if tags.iter().any(|tag| tag == "strong") {
+        if has(tags, "strong") {
             tags.retain(|tag| tag != "without-article");
+        }
+
+        // Redundant: the subjunctive is "subjunctive-i/ii", never "present" or "preterite"
+        if has(tags, "present") || has(tags, "preterite") {
+            tags.retain(|tag| tag != "indicative");
+        }
+
+        // Only means that the table shows the article: die Häuser
+        if is_noun && has(tags, "plural") {
+            tags.retain(|tag| tag != "definite");
+        }
+
+        // Predicative adjectives do not decline
+        // NOTE: removing every complete category (all genders etc.) was tried instead, but it
+        // depends on the language and the merge order. Outside of German, it only shortens rows.
+        if has(tags, "predicative") {
+            tags.retain(|tag| {
+                !matches!(
+                    tag.as_str(),
+                    "masculine" | "feminine" | "neuter" | "singular" | "plural"
+                )
+            });
         }
     }
 }
