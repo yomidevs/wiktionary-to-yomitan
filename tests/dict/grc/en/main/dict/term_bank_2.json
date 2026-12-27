@@ -213,7 +213,7 @@
       [
         "Ἀθηναῖος",
         [
-          "nominative singular masculine"
+          "nominative masculine singular"
         ]
       ]
     ],
@@ -236,7 +236,7 @@
       [
         "Ἀθηναῖος",
         [
-          "nominative/vocative singular feminine"
+          "nominative/vocative feminine singular"
         ]
       ]
     ],
@@ -253,13 +253,13 @@
       [
         "Ἀθηναῖος",
         [
-          "accusative singular masculine"
+          "accusative masculine singular"
         ]
       ],
       [
         "Ἀθηναῖος",
         [
-          "nominative/accusative/vocative singular neuter"
+          "nominative/accusative/vocative neuter singular"
         ]
       ]
     ],
@@ -293,7 +293,7 @@
       [
         "Ἀθηναῖος",
         [
-          "nominative/vocative plural masculine"
+          "nominative/vocative masculine plural"
         ]
       ]
     ],
@@ -310,7 +310,7 @@
       [
         "Ἀθηναῖος",
         [
-          "nominative/vocative plural feminine"
+          "nominative/vocative feminine plural"
         ]
       ]
     ],
@@ -327,7 +327,7 @@
       [
         "Ἀθηναῖος",
         [
-          "nominative/accusative/vocative plural neuter"
+          "nominative/accusative/vocative neuter plural"
         ]
       ]
     ],
@@ -344,7 +344,7 @@
       [
         "Ἀθηναῖος",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ]
     ],
@@ -361,13 +361,13 @@
       [
         "Ἀθηναῖος",
         [
-          "accusative plural feminine"
+          "accusative feminine plural"
         ]
       ],
       [
         "Ἀθηναῖος",
         [
-          "genitive singular feminine"
+          "genitive feminine singular"
         ]
       ]
     ],
@@ -418,7 +418,7 @@
       [
         "Ἀθηναῖος",
         [
-          "genitive plural masculine/feminine/neuter"
+          "genitive masculine/feminine/neuter plural"
         ]
       ]
     ],
@@ -435,7 +435,7 @@
       [
         "Ἀθηναῖος",
         [
-          "dative singular masculine/neuter"
+          "dative masculine/neuter singular"
         ]
       ]
     ],
@@ -452,7 +452,7 @@
       [
         "Ἀθηναῖος",
         [
-          "dative singular feminine"
+          "dative feminine singular"
         ]
       ]
     ],
@@ -469,7 +469,7 @@
       [
         "Ἀθηναῖος",
         [
-          "dative plural masculine/neuter"
+          "dative masculine/neuter plural"
         ]
       ]
     ],
@@ -486,7 +486,7 @@
       [
         "Ἀθηναῖος",
         [
-          "dative plural feminine"
+          "dative feminine plural"
         ]
       ]
     ],
@@ -503,7 +503,7 @@
       [
         "Ἀθηναῖος",
         [
-          "accusative singular feminine"
+          "accusative feminine singular"
         ]
       ]
     ],
@@ -520,7 +520,7 @@
       [
         "Ἀθηναῖος",
         [
-          "accusative plural masculine"
+          "accusative masculine plural"
         ]
       ]
     ],
@@ -537,7 +537,7 @@
       [
         "Ἀθηναῖος",
         [
-          "vocative singular masculine"
+          "vocative masculine singular"
         ]
       ]
     ],

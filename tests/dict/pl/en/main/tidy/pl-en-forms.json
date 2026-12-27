@@ -60,7 +60,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine past"
+          "masculine singular past"
         ]
       ]
     },
@@ -68,7 +68,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine past"
+          "feminine singular past"
         ]
       ]
     },
@@ -76,7 +76,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter past"
+          "neuter singular past"
         ]
       ]
     },
@@ -100,7 +100,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine past"
+          "masculine singular past"
         ]
       ]
     },
@@ -108,7 +108,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine past"
+          "feminine singular past"
         ]
       ]
     },
@@ -116,7 +116,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter past"
+          "neuter singular past"
         ]
       ]
     },
@@ -140,7 +140,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine past"
+          "third-person masculine singular past"
         ]
       ]
     },
@@ -148,7 +148,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular feminine past"
+          "third-person feminine singular past"
         ]
       ]
     },
@@ -156,7 +156,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular neuter past"
+          "third-person neuter singular past"
         ]
       ]
     },
@@ -188,7 +188,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine conditional"
+          "masculine singular conditional"
         ]
       ]
     },
@@ -196,7 +196,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine conditional"
+          "masculine singular conditional"
         ]
       ]
     },
@@ -204,7 +204,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine conditional"
+          "feminine singular conditional"
         ]
       ]
     },
@@ -212,7 +212,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine conditional"
+          "feminine singular conditional"
         ]
       ]
     },
@@ -220,7 +220,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter conditional"
+          "neuter singular conditional"
         ]
       ]
     },
@@ -228,7 +228,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter conditional"
+          "neuter singular conditional"
         ]
       ]
     },
@@ -268,7 +268,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine conditional"
+          "masculine singular conditional"
         ]
       ]
     },
@@ -276,7 +276,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine conditional"
+          "masculine singular conditional"
         ]
       ]
     },
@@ -284,7 +284,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine conditional"
+          "feminine singular conditional"
         ]
       ]
     },
@@ -292,7 +292,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine conditional"
+          "feminine singular conditional"
         ]
       ]
     },
@@ -300,7 +300,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter conditional"
+          "neuter singular conditional"
         ]
       ]
     },
@@ -308,7 +308,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter conditional"
+          "neuter singular conditional"
         ]
       ]
     },
@@ -348,7 +348,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine conditional"
+          "third-person masculine singular conditional"
         ]
       ]
     },
@@ -356,7 +356,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine conditional"
+          "third-person masculine singular conditional"
         ]
       ]
     },
@@ -364,7 +364,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular feminine conditional"
+          "third-person feminine singular conditional"
         ]
       ]
     },
@@ -372,7 +372,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular feminine conditional"
+          "third-person feminine singular conditional"
         ]
       ]
     },
@@ -380,7 +380,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular neuter conditional"
+          "third-person neuter singular conditional"
         ]
       ]
     },
@@ -388,7 +388,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular neuter conditional"
+          "third-person neuter singular conditional"
         ]
       ]
     },

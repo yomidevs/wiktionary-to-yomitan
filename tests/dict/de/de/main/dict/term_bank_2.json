@@ -2037,19 +2037,7 @@
       [
         "unauffällig",
         [
-          "genitive plural positive strong"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "genitive/dative singular feminine positive strong"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "nominative singular masculine positive strong/mixed"
+          "masculine/feminine/neuter singular comparative predicative"
         ]
       ],
       [
@@ -2061,7 +2049,19 @@
       [
         "unauffällig",
         [
-          "singular masculine/feminine/neuter comparative predicative"
+          "strong genitive plural positive"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "strong genitive/dative feminine singular positive"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "strong/mixed nominative masculine singular positive"
         ]
       ]
     ],
@@ -2078,37 +2078,7 @@
       [
         "unauffällig",
         [
-          "dative plural superlative strong"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "genitive singular neuter superlative strong"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "genitive/accusative singular masculine superlative strong"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "genitive/dative singular feminine/neuter superlative weak/mixed"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "genitive/dative/accusative singular masculine superlative weak/mixed"
-        ]
-      ],
-      [
-        "unauffällig",
-        [
-          "nominative/genitive/dative/accusative plural superlative weak/mixed"
+          "masculine/feminine/neuter singular superlative predicative"
         ]
       ],
       [
@@ -2120,7 +2090,37 @@
       [
         "unauffällig",
         [
-          "singular masculine/feminine/neuter superlative predicative"
+          "weak/mixed dative masculine/neuter singular superlative"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "weak/mixed genitive/dative feminine singular superlative"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "weak/mixed nominative/genitive/accusative plural superlative"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "weak/strong/mixed dative plural superlative"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "weak/strong/mixed genitive neuter singular superlative"
+        ]
+      ],
+      [
+        "unauffällig",
+        [
+          "weak/strong/mixed genitive/accusative masculine singular superlative"
         ]
       ]
     ],
@@ -2137,25 +2137,25 @@
       [
         "unauffällig",
         [
-          "nominative singular masculine positive weak"
+          "strong nominative/accusative plural positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative plural positive strong"
+          "weak nominative masculine singular positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine positive strong/mixed"
+          "weak nominative/accusative neuter singular positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine/neuter positive weak"
+          "weak/strong/mixed nominative/accusative feminine singular positive"
         ]
       ]
     ],
@@ -2172,7 +2172,7 @@
       [
         "unauffällig",
         [
-          "nominative/accusative singular neuter positive strong/mixed"
+          "strong/mixed nominative/accusative neuter singular positive"
         ]
       ]
     ],
@@ -2189,37 +2189,37 @@
       [
         "unauffällig",
         [
-          "dative plural positive strong"
+          "weak/mixed dative masculine/neuter singular positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive singular neuter positive strong"
+          "weak/mixed genitive/dative feminine singular positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/accusative singular masculine positive strong"
+          "weak/mixed nominative/genitive/accusative plural positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative singular feminine/neuter positive weak/mixed"
+          "weak/strong/mixed dative plural positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative/accusative singular masculine positive weak/mixed"
+          "weak/strong/mixed genitive neuter singular positive"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/genitive/dative/accusative plural positive weak/mixed"
+          "weak/strong/mixed genitive/accusative masculine singular positive"
         ]
       ]
     ],
@@ -2236,7 +2236,7 @@
       [
         "unauffällig",
         [
-          "dative singular masculine/neuter positive strong"
+          "strong dative masculine/neuter singular positive"
         ]
       ]
     ],
@@ -2253,19 +2253,19 @@
       [
         "unauffällig",
         [
-          "genitive plural comparative strong"
+          "strong genitive plural comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative singular feminine comparative strong"
+          "strong genitive/dative feminine singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative singular masculine comparative strong/mixed"
+          "strong/mixed nominative masculine singular comparative"
         ]
       ]
     ],
@@ -2282,25 +2282,25 @@
       [
         "unauffällig",
         [
-          "nominative singular masculine comparative weak"
+          "strong nominative/accusative plural comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative plural comparative strong"
+          "weak nominative masculine singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine comparative strong/mixed"
+          "weak nominative/accusative neuter singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine/neuter comparative weak"
+          "weak/strong/mixed nominative/accusative feminine singular comparative"
         ]
       ]
     ],
@@ -2317,7 +2317,7 @@
       [
         "unauffällig",
         [
-          "nominative/accusative singular neuter comparative strong/mixed"
+          "strong/mixed nominative/accusative neuter singular comparative"
         ]
       ]
     ],
@@ -2334,37 +2334,37 @@
       [
         "unauffällig",
         [
-          "dative plural comparative strong"
+          "weak/mixed dative masculine/neuter singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive singular neuter comparative strong"
+          "weak/mixed genitive/dative feminine singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/accusative singular masculine comparative strong"
+          "weak/mixed nominative/genitive/accusative plural comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative singular feminine/neuter comparative weak/mixed"
+          "weak/strong/mixed dative plural comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative/accusative singular masculine comparative weak/mixed"
+          "weak/strong/mixed genitive neuter singular comparative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/genitive/dative/accusative plural comparative weak/mixed"
+          "weak/strong/mixed genitive/accusative masculine singular comparative"
         ]
       ]
     ],
@@ -2381,7 +2381,7 @@
       [
         "unauffällig",
         [
-          "dative singular masculine/neuter comparative strong"
+          "strong dative masculine/neuter singular comparative"
         ]
       ]
     ],
@@ -2398,19 +2398,19 @@
       [
         "unauffällig",
         [
-          "genitive plural superlative strong"
+          "strong genitive plural superlative"
         ]
       ],
       [
         "unauffällig",
         [
-          "genitive/dative singular feminine superlative strong"
+          "strong genitive/dative feminine singular superlative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative singular masculine superlative strong/mixed"
+          "strong/mixed nominative masculine singular superlative"
         ]
       ]
     ],
@@ -2427,25 +2427,25 @@
       [
         "unauffällig",
         [
-          "nominative singular masculine superlative weak"
+          "strong nominative/accusative plural superlative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative plural superlative strong"
+          "weak nominative masculine singular superlative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine superlative strong/mixed"
+          "weak nominative/accusative neuter singular superlative"
         ]
       ],
       [
         "unauffällig",
         [
-          "nominative/accusative singular feminine/neuter superlative weak"
+          "weak/strong/mixed nominative/accusative feminine singular superlative"
         ]
       ]
     ],
@@ -2462,7 +2462,7 @@
       [
         "unauffällig",
         [
-          "nominative/accusative singular neuter superlative strong/mixed"
+          "strong/mixed nominative/accusative neuter singular superlative"
         ]
       ]
     ],
@@ -2479,7 +2479,7 @@
       [
         "unauffällig",
         [
-          "dative singular masculine/neuter superlative strong"
+          "strong dative masculine/neuter singular superlative"
         ]
       ]
     ],

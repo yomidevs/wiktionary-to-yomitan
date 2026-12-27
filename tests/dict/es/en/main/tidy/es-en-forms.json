@@ -21,7 +21,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine past participle"
+          "masculine singular past participle"
         ]
       ]
     },
@@ -37,7 +37,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine past participle"
+          "feminine singular past participle"
         ]
       ]
     },
@@ -45,7 +45,7 @@
       "verb": [
         "extracted",
         [
-          "plural masculine past participle"
+          "masculine plural past participle"
         ]
       ]
     },
@@ -53,7 +53,7 @@
       "verb": [
         "extracted",
         [
-          "plural feminine past participle"
+          "feminine plural past participle"
         ]
       ]
     },
@@ -623,7 +623,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-singular with-tú"
+          "informal second-person dative/accusative singular imperative object-first-person object-singular with-tú"
         ]
       ]
     },
@@ -631,7 +631,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-second-person object-singular with-tú"
+          "informal second-person dative/accusative singular imperative object-second-person object-singular with-tú"
         ]
       ]
     },
@@ -639,7 +639,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person dative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     },
@@ -647,7 +647,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-plural with-tú"
+          "informal second-person dative/accusative singular imperative object-first-person object-plural with-tú"
         ]
       ]
     },
@@ -655,7 +655,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person dative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     },
@@ -663,7 +663,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person accusative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     },
@@ -671,7 +671,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person accusative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     },
@@ -679,7 +679,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person accusative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     },
@@ -687,7 +687,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person accusative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     },
@@ -695,7 +695,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-singular with-vos"
+          "informal second-person dative/accusative singular imperative object-first-person object-singular with-vos"
         ]
       ]
     },
@@ -703,7 +703,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-second-person object-singular with-vos"
+          "informal second-person dative/accusative singular imperative object-second-person object-singular with-vos"
         ]
       ]
     },
@@ -711,7 +711,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person dative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     },
@@ -719,7 +719,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-plural with-vos"
+          "informal second-person dative/accusative singular imperative object-first-person object-plural with-vos"
         ]
       ]
     },
@@ -727,7 +727,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person dative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     },
@@ -735,7 +735,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person accusative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     },
@@ -743,7 +743,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person accusative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     },
@@ -751,7 +751,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person accusative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     },
@@ -759,7 +759,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person accusative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     },
@@ -767,7 +767,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person singular imperative object-first-person object-singular"
+          "formal second-person dative/accusative singular imperative object-first-person object-singular"
         ]
       ]
     },
@@ -775,7 +775,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative second-person singular imperative object-third-person object-singular"
+          "formal second-person dative singular imperative object-third-person object-singular"
         ]
       ]
     },
@@ -783,7 +783,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person dative/accusative singular imperative object-third-person object-singular"
         ]
       ]
     },
@@ -791,7 +791,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person singular imperative object-first-person object-plural"
+          "formal second-person dative/accusative singular imperative object-first-person object-plural"
         ]
       ]
     },
@@ -799,7 +799,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative second-person singular imperative object-third-person object-plural"
+          "formal second-person dative singular imperative object-third-person object-plural"
         ]
       ]
     },
@@ -807,7 +807,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person accusative singular imperative object-third-person object-singular"
         ]
       ]
     },
@@ -815,7 +815,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person accusative singular imperative object-third-person object-singular"
         ]
       ]
     },
@@ -823,7 +823,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person singular imperative object-third-person object-plural"
+          "formal second-person accusative singular imperative object-third-person object-plural"
         ]
       ]
     },
@@ -831,7 +831,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person singular imperative object-third-person object-plural"
+          "formal second-person accusative singular imperative object-third-person object-plural"
         ]
       ]
     },
@@ -839,7 +839,7 @@
       "verb": [
         "extracted",
         [
-          "dative/accusative first-person plural imperative object-second-person object-singular"
+          "first-person dative/accusative plural imperative object-second-person object-singular"
         ]
       ]
     },
@@ -847,7 +847,7 @@
       "verb": [
         "extracted",
         [
-          "dative first-person plural imperative object-third-person object-singular"
+          "first-person dative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -855,7 +855,7 @@
       "verb": [
         "extracted",
         [
-          "dative/accusative first-person plural imperative object-first-person object-plural"
+          "first-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     },
@@ -863,7 +863,7 @@
       "verb": [
         "extracted",
         [
-          "dative/accusative first-person plural imperative object-second-person object-plural"
+          "first-person dative/accusative plural imperative object-second-person object-plural"
         ]
       ]
     },
@@ -871,7 +871,7 @@
       "verb": [
         "extracted",
         [
-          "dative first-person plural imperative object-third-person object-plural"
+          "first-person dative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -879,7 +879,7 @@
       "verb": [
         "extracted",
         [
-          "accusative first-person plural imperative object-third-person object-singular"
+          "first-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -887,7 +887,7 @@
       "verb": [
         "extracted",
         [
-          "accusative first-person plural imperative object-third-person object-singular"
+          "first-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -895,7 +895,7 @@
       "verb": [
         "extracted",
         [
-          "accusative first-person plural imperative object-third-person object-plural"
+          "first-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -903,7 +903,7 @@
       "verb": [
         "extracted",
         [
-          "accusative first-person plural imperative object-third-person object-plural"
+          "first-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -911,7 +911,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person plural imperative object-first-person object-singular"
+          "informal second-person dative/accusative plural imperative object-first-person object-singular"
         ]
       ]
     },
@@ -919,7 +919,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person plural imperative object-third-person object-singular"
+          "informal second-person dative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -927,7 +927,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person plural imperative object-first-person object-plural"
+          "informal second-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     },
@@ -935,7 +935,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative/accusative second-person plural imperative object-second-person object-plural"
+          "informal second-person dative/accusative plural imperative object-second-person object-plural"
         ]
       ]
     },
@@ -943,7 +943,7 @@
       "verb": [
         "extracted",
         [
-          "informal dative second-person plural imperative object-third-person object-plural"
+          "informal second-person dative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -951,7 +951,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person plural imperative object-third-person object-singular"
+          "informal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -959,7 +959,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person plural imperative object-third-person object-singular"
+          "informal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -967,7 +967,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person plural imperative object-third-person object-plural"
+          "informal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -975,7 +975,7 @@
       "verb": [
         "extracted",
         [
-          "informal accusative second-person plural imperative object-third-person object-plural"
+          "informal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -983,7 +983,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person plural imperative object-first-person object-singular"
+          "formal second-person dative/accusative plural imperative object-first-person object-singular"
         ]
       ]
     },
@@ -991,7 +991,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative second-person plural imperative object-third-person object-singular"
+          "formal second-person dative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -999,7 +999,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person plural imperative object-first-person object-plural"
+          "formal second-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     },
@@ -1007,7 +1007,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative second-person plural imperative object-third-person object-plural"
+          "formal second-person dative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -1015,7 +1015,7 @@
       "verb": [
         "extracted",
         [
-          "formal dative/accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person dative/accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -1023,7 +1023,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person plural imperative object-third-person object-singular"
+          "formal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -1031,7 +1031,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person plural imperative object-third-person object-singular"
+          "formal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     },
@@ -1039,7 +1039,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     },
@@ -1047,7 +1047,7 @@
       "verb": [
         "extracted",
         [
-          "formal accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     }

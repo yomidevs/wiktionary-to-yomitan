@@ -134,7 +134,7 @@ mod tests {
         merge_tag_rows(&mut received);
         assert_eq!(
             received,
-            to_tag_rows(&["nominative/accusative plural strong"])
+            to_tag_rows(&["nominative/accusative strong plural"])
         );
     }
 

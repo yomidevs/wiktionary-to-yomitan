@@ -483,7 +483,7 @@
       [
         "Fuchs",
         [
-          "nominative/genitive/accusative plural definite"
+          "definite nominative/genitive/accusative plural"
         ]
       ]
     ],
@@ -568,7 +568,7 @@
       [
         "Fuchs",
         [
-          "dative plural definite"
+          "definite dative plural"
         ]
       ]
     ],
@@ -608,7 +608,7 @@
       [
         "Herz",
         [
-          "nominative/genitive/dative/accusative plural definite"
+          "definite nominative/genitive/dative/accusative plural"
         ]
       ]
     ],
@@ -693,7 +693,7 @@
       [
         "Fahrer",
         [
-          "dative plural definite"
+          "definite dative plural"
         ]
       ]
     ],
@@ -727,7 +727,7 @@
       [
         "Base",
         [
-          "nominative/genitive/dative/accusative plural definite"
+          "definite nominative/genitive/dative/accusative plural"
         ]
       ]
     ],
@@ -744,7 +744,7 @@
       [
         "sein",
         [
-          "nominative/accusative singular/plural feminine"
+          "nominative/accusative feminine singular/plural"
         ]
       ]
     ],
@@ -761,7 +761,7 @@
       [
         "sein",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ]
     ],
@@ -784,7 +784,7 @@
       [
         "sein",
         [
-          "genitive/dative singular feminine"
+          "genitive/dative feminine singular"
         ]
       ]
     ],
@@ -801,7 +801,7 @@
       [
         "sein",
         [
-          "dative singular masculine/neuter"
+          "dative masculine/neuter singular"
         ]
       ]
     ],
@@ -818,7 +818,7 @@
       [
         "sein",
         [
-          "accusative singular masculine"
+          "accusative masculine singular"
         ]
       ],
       [
@@ -892,19 +892,7 @@
       [
         "gemischt",
         [
-          "genitive plural strong"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "genitive/dative singular feminine strong"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "nominative singular masculine strong/mixed"
+          "masculine/feminine/neuter singular comparative predicative"
         ]
       ],
       [
@@ -916,7 +904,19 @@
       [
         "gemischt",
         [
-          "singular masculine/feminine/neuter comparative predicative"
+          "strong genitive plural"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "strong genitive/dative feminine singular"
+        ]
+      ],
+      [
+        "gemischt",
+        [
+          "strong/mixed nominative masculine singular"
         ]
       ]
     ],
@@ -933,13 +933,13 @@
       [
         "gemischt",
         [
-          "plural superlative predicative"
+          "masculine/feminine/neuter singular superlative predicative"
         ]
       ],
       [
         "gemischt",
         [
-          "singular masculine/feminine/neuter superlative predicative"
+          "plural superlative predicative"
         ]
       ]
     ],
@@ -956,13 +956,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural strong"
+          "strong nominative/accusative feminine singular"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine strong"
+          "strong nominative/accusative plural"
         ]
       ]
     ],
@@ -979,7 +979,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter strong"
+          "strong nominative/accusative neuter singular"
         ]
       ]
     ],
@@ -996,25 +996,25 @@
       [
         "gemischt",
         [
-          "dative plural strong"
+          "indefinite mixed nominative/genitive/dative/accusative plural"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter strong"
+          "strong dative plural"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine strong"
+          "strong genitive neuter singular"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/genitive/dative/accusative plural indefinite mixed"
+          "strong genitive/accusative masculine singular"
         ]
       ]
     ],
@@ -1031,7 +1031,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter strong"
+          "strong dative masculine/neuter singular"
         ]
       ]
     ],
@@ -1048,19 +1048,19 @@
       [
         "gemischt",
         [
-          "genitive plural comparative strong"
+          "strong genitive plural comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/dative singular feminine comparative strong"
+          "strong genitive/dative feminine singular comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative singular masculine comparative strong"
+          "strong nominative masculine singular comparative"
         ]
       ]
     ],
@@ -1077,13 +1077,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural comparative strong"
+          "strong nominative/accusative feminine singular comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine comparative strong"
+          "strong nominative/accusative plural comparative"
         ]
       ]
     ],
@@ -1100,7 +1100,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter comparative strong"
+          "strong nominative/accusative neuter singular comparative"
         ]
       ]
     ],
@@ -1117,25 +1117,25 @@
       [
         "gemischt",
         [
-          "dative plural comparative strong"
+          "indefinite mixed nominative/genitive/dative/accusative plural comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter comparative strong"
+          "strong dative plural comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine comparative strong"
+          "strong genitive neuter singular comparative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/genitive/dative/accusative plural indefinite comparative mixed"
+          "strong genitive/accusative masculine singular comparative"
         ]
       ]
     ],
@@ -1152,7 +1152,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter comparative strong"
+          "strong dative masculine/neuter singular comparative"
         ]
       ]
     ],
@@ -1169,19 +1169,19 @@
       [
         "gemischt",
         [
-          "genitive plural superlative strong"
+          "strong genitive plural superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/dative singular feminine superlative strong"
+          "strong genitive/dative feminine singular superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative singular masculine superlative strong"
+          "strong nominative masculine singular superlative"
         ]
       ]
     ],
@@ -1198,13 +1198,13 @@
       [
         "gemischt",
         [
-          "nominative/accusative plural superlative strong"
+          "strong nominative/accusative feminine singular superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/accusative singular feminine superlative strong"
+          "strong nominative/accusative plural superlative"
         ]
       ]
     ],
@@ -1221,7 +1221,7 @@
       [
         "gemischt",
         [
-          "nominative/accusative singular neuter superlative strong"
+          "strong nominative/accusative neuter singular superlative"
         ]
       ]
     ],
@@ -1238,25 +1238,25 @@
       [
         "gemischt",
         [
-          "dative plural superlative strong"
+          "indefinite mixed nominative/genitive/dative/accusative plural superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive singular neuter superlative strong"
+          "strong dative plural superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "genitive/accusative singular masculine superlative strong"
+          "strong genitive neuter singular superlative"
         ]
       ],
       [
         "gemischt",
         [
-          "nominative/genitive/dative/accusative plural indefinite superlative mixed"
+          "strong genitive/accusative masculine singular superlative"
         ]
       ]
     ],
@@ -1273,7 +1273,7 @@
       [
         "gemischt",
         [
-          "dative singular masculine/neuter superlative strong"
+          "strong dative masculine/neuter singular superlative"
         ]
       ]
     ],

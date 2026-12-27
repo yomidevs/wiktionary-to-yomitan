@@ -26,7 +26,7 @@
       [
         "buneolas",
         [
-          "genitive singular definite"
+          "definite genitive singular"
         ]
       ]
     ],
@@ -43,7 +43,7 @@
       [
         "buneolas",
         [
-          "dative singular definite"
+          "definite dative singular"
         ]
       ],
       [
@@ -66,7 +66,7 @@
       [
         "buneolas",
         [
-          "dative singular definite"
+          "definite dative singular"
         ]
       ],
       [
@@ -89,13 +89,13 @@
       [
         "crodh",
         [
-          "genitive singular"
+          "definite nominative/dative plural"
         ]
       ],
       [
         "crodh",
         [
-          "nominative/dative plural definite"
+          "genitive singular"
         ]
       ]
     ],
@@ -112,7 +112,7 @@
       [
         "crodh",
         [
-          "genitive singular definite"
+          "definite genitive singular"
         ]
       ]
     ],
@@ -129,19 +129,19 @@
       [
         "crodh",
         [
-          "dative singular definite"
+          "definite dative singular"
+        ]
+      ],
+      [
+        "crodh",
+        [
+          "definite genitive plural"
         ]
       ],
       [
         "crodh",
         [
           "eclipsis"
-        ]
-      ],
-      [
-        "crodh",
-        [
-          "genitive plural definite"
         ]
       ]
     ],
@@ -158,7 +158,7 @@
       [
         "crodh",
         [
-          "dative singular definite"
+          "definite dative singular"
         ]
       ],
       [
