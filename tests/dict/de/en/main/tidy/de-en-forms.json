@@ -209,7 +209,7 @@
       "noun": [
         "extracted",
         [
-          "nominative/genitive/accusative plural definite"
+          "definite nominative/genitive/accusative plural"
         ]
       ]
     },
@@ -249,7 +249,7 @@
       "noun": [
         "extracted",
         [
-          "dative plural definite"
+          "definite dative plural"
         ]
       ]
     }
@@ -268,7 +268,7 @@
         "extracted",
         [
           "dative singular",
-          "nominative/genitive/dative/accusative plural definite"
+          "definite nominative/genitive/dative/accusative plural"
         ]
       ]
     },
@@ -310,7 +310,7 @@
       "noun": [
         "extracted",
         [
-          "dative plural definite"
+          "definite dative plural"
         ]
       ]
     }
@@ -330,7 +330,7 @@
       "noun": [
         "extracted",
         [
-          "nominative/genitive/dative/accusative plural definite"
+          "definite nominative/genitive/dative/accusative plural"
         ]
       ]
     }
@@ -340,7 +340,7 @@
       "determiner": [
         "extracted",
         [
-          "nominative/accusative singular/plural feminine"
+          "nominative/accusative feminine singular/plural"
         ]
       ]
     },
@@ -348,7 +348,7 @@
       "determiner": [
         "extracted",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ]
     },
@@ -357,7 +357,7 @@
         "extracted",
         [
           "genitive plural",
-          "genitive/dative singular feminine"
+          "genitive/dative feminine singular"
         ]
       ]
     },
@@ -365,7 +365,7 @@
       "determiner": [
         "extracted",
         [
-          "dative singular masculine/neuter"
+          "dative masculine/neuter singular"
         ]
       ]
     },
@@ -373,7 +373,7 @@
       "determiner": [
         "extracted",
         [
-          "accusative singular masculine",
+          "accusative masculine singular",
           "dative plural"
         ]
       ]
@@ -408,11 +408,11 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural strong",
-          "genitive/dative singular feminine strong",
-          "nominative singular masculine strong/mixed",
+          "masculine/feminine/neuter singular comparative predicative",
           "plural comparative predicative",
-          "singular masculine/feminine/neuter comparative predicative"
+          "strong genitive plural",
+          "strong genitive/dative feminine singular",
+          "strong/mixed nominative masculine singular"
         ]
       ]
     },
@@ -420,8 +420,8 @@
       "adjective": [
         "extracted",
         [
-          "plural superlative predicative",
-          "singular masculine/feminine/neuter superlative predicative"
+          "masculine/feminine/neuter singular superlative predicative",
+          "plural superlative predicative"
         ]
       ]
     },
@@ -429,8 +429,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural strong",
-          "nominative/accusative singular feminine strong"
+          "strong nominative/accusative feminine singular",
+          "strong nominative/accusative plural"
         ]
       ]
     },
@@ -438,7 +438,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter strong"
+          "strong nominative/accusative neuter singular"
         ]
       ]
     },
@@ -446,10 +446,10 @@
       "adjective": [
         "extracted",
         [
-          "dative plural strong",
-          "genitive singular neuter strong",
-          "genitive/accusative singular masculine strong",
-          "nominative/genitive/dative/accusative plural indefinite mixed"
+          "indefinite mixed nominative/genitive/dative/accusative plural",
+          "strong dative plural",
+          "strong genitive neuter singular",
+          "strong genitive/accusative masculine singular"
         ]
       ]
     },
@@ -457,7 +457,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter strong"
+          "strong dative masculine/neuter singular"
         ]
       ]
     },
@@ -465,9 +465,9 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural comparative strong",
-          "genitive/dative singular feminine comparative strong",
-          "nominative singular masculine comparative strong"
+          "strong genitive plural comparative",
+          "strong genitive/dative feminine singular comparative",
+          "strong nominative masculine singular comparative"
         ]
       ]
     },
@@ -475,8 +475,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural comparative strong",
-          "nominative/accusative singular feminine comparative strong"
+          "strong nominative/accusative feminine singular comparative",
+          "strong nominative/accusative plural comparative"
         ]
       ]
     },
@@ -484,7 +484,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter comparative strong"
+          "strong nominative/accusative neuter singular comparative"
         ]
       ]
     },
@@ -492,10 +492,10 @@
       "adjective": [
         "extracted",
         [
-          "dative plural comparative strong",
-          "genitive singular neuter comparative strong",
-          "genitive/accusative singular masculine comparative strong",
-          "nominative/genitive/dative/accusative plural indefinite comparative mixed"
+          "indefinite mixed nominative/genitive/dative/accusative plural comparative",
+          "strong dative plural comparative",
+          "strong genitive neuter singular comparative",
+          "strong genitive/accusative masculine singular comparative"
         ]
       ]
     },
@@ -503,7 +503,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter comparative strong"
+          "strong dative masculine/neuter singular comparative"
         ]
       ]
     },
@@ -511,9 +511,9 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural superlative strong",
-          "genitive/dative singular feminine superlative strong",
-          "nominative singular masculine superlative strong"
+          "strong genitive plural superlative",
+          "strong genitive/dative feminine singular superlative",
+          "strong nominative masculine singular superlative"
         ]
       ]
     },
@@ -521,8 +521,8 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative plural superlative strong",
-          "nominative/accusative singular feminine superlative strong"
+          "strong nominative/accusative feminine singular superlative",
+          "strong nominative/accusative plural superlative"
         ]
       ]
     },
@@ -530,7 +530,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative singular neuter superlative strong"
+          "strong nominative/accusative neuter singular superlative"
         ]
       ]
     },
@@ -538,10 +538,10 @@
       "adjective": [
         "extracted",
         [
-          "dative plural superlative strong",
-          "genitive singular neuter superlative strong",
-          "genitive/accusative singular masculine superlative strong",
-          "nominative/genitive/dative/accusative plural indefinite superlative mixed"
+          "indefinite mixed nominative/genitive/dative/accusative plural superlative",
+          "strong dative plural superlative",
+          "strong genitive neuter singular superlative",
+          "strong genitive/accusative masculine singular superlative"
         ]
       ]
     },
@@ -549,7 +549,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter superlative strong"
+          "strong dative masculine/neuter singular superlative"
         ]
       ]
     }

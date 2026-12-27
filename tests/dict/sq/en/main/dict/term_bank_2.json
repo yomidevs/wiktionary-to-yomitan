@@ -94,7 +94,7 @@
       [
         "gjuhë",
         [
-          "nominative singular definite"
+          "definite nominative singular"
         ]
       ]
     ],
@@ -111,7 +111,7 @@
       [
         "gjuhë",
         [
-          "nominative/accusative plural definite"
+          "definite nominative/accusative plural"
         ]
       ]
     ],
@@ -128,7 +128,7 @@
       [
         "gjuhë",
         [
-          "accusative singular definite"
+          "definite accusative singular"
         ]
       ]
     ],
@@ -145,7 +145,7 @@
       [
         "gjuhë",
         [
-          "dative/ablative singular indefinite"
+          "indefinite dative/ablative singular"
         ]
       ]
     ],
@@ -162,7 +162,7 @@
       [
         "gjuhë",
         [
-          "dative/ablative singular definite"
+          "definite dative/ablative singular"
         ]
       ]
     ],
@@ -179,13 +179,13 @@
       [
         "gjuhë",
         [
-          "dative plural indefinite"
+          "definite ablative plural"
         ]
       ],
       [
         "gjuhë",
         [
-          "dative/ablative plural definite"
+          "definite/indefinite dative plural"
         ]
       ]
     ],
@@ -202,7 +202,7 @@
       [
         "gjuhë",
         [
-          "ablative plural indefinite"
+          "indefinite ablative plural"
         ]
       ]
     ],

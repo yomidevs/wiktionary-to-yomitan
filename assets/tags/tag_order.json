@@ -6,21 +6,6 @@
             "formal"
         ]
     },
-    "case": {
-        "merge": true,
-        "tags": [
-            "nominative",
-            "genitive",
-            "dative",
-            "accusative",
-            "vocative",
-            "ablative",
-            "locative",
-            "partitive",
-            "instrumental",
-            "prepositional"
-        ]
-    },
     "person": {
         "merge": true,
         "tags": [
@@ -45,24 +30,34 @@
             "third-person-semantically"
         ]
     },
-    "number": {
-        "merge": true,
-        "tags": [
-            "singular",
-            "plural"
-        ]
-    },
-    "pluralOnly": {
-        "merge": false,
-        "tags": [
-            "plural-only"
-        ]
-    },
     "definitiveness": {
         "merge": true,
         "tags": [
             "definite",
             "indefinite"
+        ]
+    },
+    "verbTypeGerman": {
+        "merge": true,
+        "tags": [
+            "weak",
+            "strong",
+            "mixed"
+        ]
+    },
+    "case": {
+        "merge": true,
+        "tags": [
+            "nominative",
+            "genitive",
+            "dative",
+            "accusative",
+            "vocative",
+            "ablative",
+            "locative",
+            "partitive",
+            "instrumental",
+            "prepositional"
         ]
     },
     "gender": {
@@ -79,6 +74,19 @@
         "tags": [
             "inanimate",
             "animate"
+        ]
+    },
+    "number": {
+        "merge": true,
+        "tags": [
+            "singular",
+            "plural"
+        ]
+    },
+    "pluralOnly": {
+        "merge": false,
+        "tags": [
+            "plural-only"
         ]
     },
     "comparativeForm": {
@@ -117,13 +125,6 @@
             ]
         }
     },
-    "verbAspect": {
-        "merge": true,
-        "tags": [
-            "imperfective",
-            "perfective"
-        ]
-    },
     "verbVoice": {
         "merge": true,
         "tags": [
@@ -147,19 +148,18 @@
             ]
         }
     },
+    "verbAspect": {
+        "merge": true,
+        "tags": [
+            "imperfective",
+            "perfective"
+        ]
+    },
     "verbNonFinite": {
         "merge": true,
         "tags": [
             "gerund",
             "participle"
-        ]
-    },
-    "verbTypeGerman": {
-        "merge": true,
-        "tags": [
-            "weak",
-            "strong",
-            "mixed"
         ]
     },
     "modifier": {

@@ -12,7 +12,7 @@
       "noun": [
         "extracted",
         [
-          "genitive singular definite"
+          "definite genitive singular"
         ]
       ]
     },
@@ -20,7 +20,7 @@
       "noun": [
         "extracted",
         [
-          "dative singular definite",
+          "definite dative singular",
           "eclipsis"
         ]
       ]
@@ -29,7 +29,7 @@
       "noun": [
         "extracted",
         [
-          "dative singular definite",
+          "definite dative singular",
           "lenition"
         ]
       ]
@@ -40,8 +40,8 @@
       "noun": [
         "extracted",
         [
-          "genitive singular",
-          "nominative/dative plural definite"
+          "definite nominative/dative plural",
+          "genitive singular"
         ]
       ]
     },
@@ -49,7 +49,7 @@
       "noun": [
         "extracted",
         [
-          "genitive singular definite"
+          "definite genitive singular"
         ]
       ]
     },
@@ -57,9 +57,9 @@
       "noun": [
         "extracted",
         [
-          "dative singular definite",
-          "eclipsis",
-          "genitive plural definite"
+          "definite dative singular",
+          "definite genitive plural",
+          "eclipsis"
         ]
       ]
     },
@@ -67,7 +67,7 @@
       "noun": [
         "extracted",
         [
-          "dative singular definite",
+          "definite dative singular",
           "lenition"
         ]
       ]

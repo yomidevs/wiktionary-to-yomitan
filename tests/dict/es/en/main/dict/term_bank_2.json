@@ -49,7 +49,7 @@
       [
         "vivir",
         [
-          "singular masculine past participle"
+          "masculine singular past participle"
         ]
       ]
     ],
@@ -83,7 +83,7 @@
       [
         "vivir",
         [
-          "singular feminine past participle"
+          "feminine singular past participle"
         ]
       ]
     ],
@@ -100,7 +100,7 @@
       [
         "vivir",
         [
-          "plural masculine past participle"
+          "masculine plural past participle"
         ]
       ]
     ],
@@ -117,7 +117,7 @@
       [
         "vivir",
         [
-          "plural feminine past participle"
+          "feminine plural past participle"
         ]
       ]
     ],
@@ -1367,7 +1367,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-singular with-tú"
+          "informal second-person dative/accusative singular imperative object-first-person object-singular with-tú"
         ]
       ]
     ],
@@ -1384,7 +1384,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-second-person object-singular with-tú"
+          "informal second-person dative/accusative singular imperative object-second-person object-singular with-tú"
         ]
       ]
     ],
@@ -1401,7 +1401,7 @@
       [
         "vivir",
         [
-          "informal dative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person dative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     ],
@@ -1418,7 +1418,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-plural with-tú"
+          "informal second-person dative/accusative singular imperative object-first-person object-plural with-tú"
         ]
       ]
     ],
@@ -1435,7 +1435,7 @@
       [
         "vivir",
         [
-          "informal dative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person dative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     ],
@@ -1452,7 +1452,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person accusative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     ],
@@ -1469,7 +1469,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-tú"
+          "informal second-person accusative singular imperative object-third-person object-singular with-tú"
         ]
       ]
     ],
@@ -1486,7 +1486,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person accusative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     ],
@@ -1503,7 +1503,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-tú"
+          "informal second-person accusative singular imperative object-third-person object-plural with-tú"
         ]
       ]
     ],
@@ -1520,7 +1520,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-singular with-vos"
+          "informal second-person dative/accusative singular imperative object-first-person object-singular with-vos"
         ]
       ]
     ],
@@ -1537,7 +1537,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-second-person object-singular with-vos"
+          "informal second-person dative/accusative singular imperative object-second-person object-singular with-vos"
         ]
       ]
     ],
@@ -1554,7 +1554,7 @@
       [
         "vivir",
         [
-          "informal dative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person dative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     ],
@@ -1571,7 +1571,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person singular imperative object-first-person object-plural with-vos"
+          "informal second-person dative/accusative singular imperative object-first-person object-plural with-vos"
         ]
       ]
     ],
@@ -1588,7 +1588,7 @@
       [
         "vivir",
         [
-          "informal dative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person dative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     ],
@@ -1605,7 +1605,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person accusative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     ],
@@ -1622,7 +1622,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-singular with-vos"
+          "informal second-person accusative singular imperative object-third-person object-singular with-vos"
         ]
       ]
     ],
@@ -1639,7 +1639,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person accusative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     ],
@@ -1656,7 +1656,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person singular imperative object-third-person object-plural with-vos"
+          "informal second-person accusative singular imperative object-third-person object-plural with-vos"
         ]
       ]
     ],
@@ -1673,7 +1673,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person singular imperative object-first-person object-singular"
+          "formal second-person dative/accusative singular imperative object-first-person object-singular"
         ]
       ]
     ],
@@ -1690,7 +1690,7 @@
       [
         "vivir",
         [
-          "formal dative second-person singular imperative object-third-person object-singular"
+          "formal second-person dative singular imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1707,7 +1707,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person dative/accusative singular imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1724,7 +1724,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person singular imperative object-first-person object-plural"
+          "formal second-person dative/accusative singular imperative object-first-person object-plural"
         ]
       ]
     ],
@@ -1741,7 +1741,7 @@
       [
         "vivir",
         [
-          "formal dative second-person singular imperative object-third-person object-plural"
+          "formal second-person dative singular imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1758,7 +1758,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person accusative singular imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1775,7 +1775,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person singular imperative object-third-person object-singular"
+          "formal second-person accusative singular imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1792,7 +1792,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person singular imperative object-third-person object-plural"
+          "formal second-person accusative singular imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1809,7 +1809,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person singular imperative object-third-person object-plural"
+          "formal second-person accusative singular imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1826,7 +1826,7 @@
       [
         "vivir",
         [
-          "dative/accusative first-person plural imperative object-second-person object-singular"
+          "first-person dative/accusative plural imperative object-second-person object-singular"
         ]
       ]
     ],
@@ -1843,7 +1843,7 @@
       [
         "vivir",
         [
-          "dative first-person plural imperative object-third-person object-singular"
+          "first-person dative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1860,7 +1860,7 @@
       [
         "vivir",
         [
-          "dative/accusative first-person plural imperative object-first-person object-plural"
+          "first-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     ],
@@ -1877,7 +1877,7 @@
       [
         "vivir",
         [
-          "dative/accusative first-person plural imperative object-second-person object-plural"
+          "first-person dative/accusative plural imperative object-second-person object-plural"
         ]
       ]
     ],
@@ -1894,7 +1894,7 @@
       [
         "vivir",
         [
-          "dative first-person plural imperative object-third-person object-plural"
+          "first-person dative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1911,7 +1911,7 @@
       [
         "vivir",
         [
-          "accusative first-person plural imperative object-third-person object-singular"
+          "first-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1928,7 +1928,7 @@
       [
         "vivir",
         [
-          "accusative first-person plural imperative object-third-person object-singular"
+          "first-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -1945,7 +1945,7 @@
       [
         "vivir",
         [
-          "accusative first-person plural imperative object-third-person object-plural"
+          "first-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1962,7 +1962,7 @@
       [
         "vivir",
         [
-          "accusative first-person plural imperative object-third-person object-plural"
+          "first-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -1979,7 +1979,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person plural imperative object-first-person object-singular"
+          "informal second-person dative/accusative plural imperative object-first-person object-singular"
         ]
       ]
     ],
@@ -1996,7 +1996,7 @@
       [
         "vivir",
         [
-          "informal dative second-person plural imperative object-third-person object-singular"
+          "informal second-person dative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2013,7 +2013,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person plural imperative object-first-person object-plural"
+          "informal second-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     ],
@@ -2030,7 +2030,7 @@
       [
         "vivir",
         [
-          "informal dative/accusative second-person plural imperative object-second-person object-plural"
+          "informal second-person dative/accusative plural imperative object-second-person object-plural"
         ]
       ]
     ],
@@ -2047,7 +2047,7 @@
       [
         "vivir",
         [
-          "informal dative second-person plural imperative object-third-person object-plural"
+          "informal second-person dative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2064,7 +2064,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person plural imperative object-third-person object-singular"
+          "informal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2081,7 +2081,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person plural imperative object-third-person object-singular"
+          "informal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2098,7 +2098,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person plural imperative object-third-person object-plural"
+          "informal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2115,7 +2115,7 @@
       [
         "vivir",
         [
-          "informal accusative second-person plural imperative object-third-person object-plural"
+          "informal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2132,7 +2132,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person plural imperative object-first-person object-singular"
+          "formal second-person dative/accusative plural imperative object-first-person object-singular"
         ]
       ]
     ],
@@ -2149,7 +2149,7 @@
       [
         "vivir",
         [
-          "formal dative second-person plural imperative object-third-person object-singular"
+          "formal second-person dative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2166,7 +2166,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person plural imperative object-first-person object-plural"
+          "formal second-person dative/accusative plural imperative object-first-person object-plural"
         ]
       ]
     ],
@@ -2183,7 +2183,7 @@
       [
         "vivir",
         [
-          "formal dative second-person plural imperative object-third-person object-plural"
+          "formal second-person dative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2200,7 +2200,7 @@
       [
         "vivir",
         [
-          "formal dative/accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person dative/accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2217,7 +2217,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person plural imperative object-third-person object-singular"
+          "formal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2234,7 +2234,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person plural imperative object-third-person object-singular"
+          "formal second-person accusative plural imperative object-third-person object-singular"
         ]
       ]
     ],
@@ -2251,7 +2251,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],
@@ -2268,7 +2268,7 @@
       [
         "vivir",
         [
-          "formal accusative second-person plural imperative object-third-person object-plural"
+          "formal second-person accusative plural imperative object-third-person object-plural"
         ]
       ]
     ],

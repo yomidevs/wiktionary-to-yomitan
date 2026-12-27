@@ -4,7 +4,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine non-past imperfective active indicative"
+          "third-person masculine singular non-past active indicative imperfective"
         ]
       ]
     },
@@ -44,7 +44,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine past perfective active indicative"
+          "first-person masculine/feminine singular past active indicative perfective"
         ]
       ]
     },
@@ -52,7 +52,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine past perfective active indicative"
+          "second-person masculine singular past active indicative perfective"
         ]
       ]
     },
@@ -60,7 +60,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine past perfective active indicative"
+          "third-person masculine singular past active indicative perfective"
         ]
       ],
       "noun": [
@@ -74,7 +74,7 @@
       "verb": [
         "extracted",
         [
-          "second-person masculine/feminine past perfective active indicative dual"
+          "second-person masculine/feminine past active indicative perfective dual"
         ]
       ]
     },
@@ -82,7 +82,7 @@
       "verb": [
         "extracted",
         [
-          "third-person masculine past perfective active indicative dual"
+          "third-person masculine past active indicative perfective dual"
         ]
       ],
       "noun": [
@@ -96,7 +96,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine past perfective active indicative"
+          "first-person masculine/feminine plural past active indicative perfective"
         ]
       ]
     },
@@ -104,7 +104,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine past perfective active indicative"
+          "second-person masculine plural past active indicative perfective"
         ]
       ]
     },
@@ -112,7 +112,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine past perfective active indicative"
+          "third-person masculine plural past active indicative perfective"
         ]
       ]
     },
@@ -120,7 +120,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine past perfective active indicative"
+          "second-person feminine singular past active indicative perfective"
         ]
       ]
     },
@@ -128,7 +128,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular feminine past perfective active indicative"
+          "third-person feminine singular past active indicative perfective"
         ]
       ]
     },
@@ -136,7 +136,7 @@
       "verb": [
         "extracted",
         [
-          "third-person feminine past perfective active indicative dual"
+          "third-person feminine past active indicative perfective dual"
         ]
       ]
     },
@@ -144,7 +144,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural feminine past perfective active indicative"
+          "second-person feminine plural past active indicative perfective"
         ]
       ]
     },
@@ -152,7 +152,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural feminine past perfective active indicative"
+          "third-person feminine plural past active indicative perfective"
         ]
       ]
     },
@@ -160,7 +160,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine non-past imperfective active indicative"
+          "first-person masculine/feminine singular non-past active indicative imperfective"
         ]
       ]
     },
@@ -168,8 +168,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine non-past imperfective active indicative",
-          "third-person singular feminine non-past imperfective active indicative"
+          "second-person masculine singular non-past active indicative imperfective",
+          "third-person feminine singular non-past active indicative imperfective"
         ]
       ]
     },
@@ -177,8 +177,8 @@
       "verb": [
         "extracted",
         [
-          "second-person masculine non-past imperfective active indicative dual",
-          "second/third-person feminine non-past imperfective active indicative dual"
+          "second-person masculine non-past active indicative imperfective dual",
+          "second/third-person feminine non-past active indicative imperfective dual"
         ]
       ]
     },
@@ -186,7 +186,7 @@
       "verb": [
         "extracted",
         [
-          "third-person masculine non-past imperfective active indicative dual"
+          "third-person masculine non-past active indicative imperfective dual"
         ]
       ]
     },
@@ -194,7 +194,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine non-past imperfective active indicative"
+          "first-person masculine/feminine plural non-past active indicative imperfective"
         ]
       ]
     },
@@ -202,7 +202,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine non-past imperfective active indicative"
+          "second-person masculine plural non-past active indicative imperfective"
         ]
       ]
     },
@@ -210,7 +210,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine non-past imperfective active indicative"
+          "third-person masculine plural non-past active indicative imperfective"
         ]
       ]
     },
@@ -218,7 +218,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine non-past imperfective active indicative"
+          "second-person feminine singular non-past active indicative imperfective"
         ]
       ]
     },
@@ -226,9 +226,9 @@
       "verb": [
         "extracted",
         [
-          "second-person plural feminine active jussive",
-          "second-person plural feminine active subjunctive",
-          "second-person plural feminine non-past imperfective active indicative"
+          "second-person feminine plural active jussive",
+          "second-person feminine plural active subjunctive",
+          "second-person feminine plural non-past active indicative imperfective"
         ]
       ]
     },
@@ -236,9 +236,9 @@
       "verb": [
         "extracted",
         [
-          "third-person plural feminine active jussive",
-          "third-person plural feminine active subjunctive",
-          "third-person plural feminine non-past imperfective active indicative"
+          "third-person feminine plural active jussive",
+          "third-person feminine plural active subjunctive",
+          "third-person feminine plural non-past active indicative imperfective"
         ]
       ]
     },
@@ -246,7 +246,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine active subjunctive"
+          "first-person masculine/feminine singular active subjunctive"
         ]
       ]
     },
@@ -254,8 +254,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine active subjunctive",
-          "third-person singular feminine active subjunctive"
+          "second-person masculine singular active subjunctive",
+          "third-person feminine singular active subjunctive"
         ]
       ]
     },
@@ -263,7 +263,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine active subjunctive"
+          "third-person masculine singular active subjunctive"
         ]
       ]
     },
@@ -291,7 +291,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine active subjunctive"
+          "first-person masculine/feminine plural active subjunctive"
         ]
       ]
     },
@@ -299,8 +299,8 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine active jussive",
-          "second-person plural masculine active subjunctive"
+          "second-person masculine plural active jussive",
+          "second-person masculine plural active subjunctive"
         ]
       ]
     },
@@ -308,8 +308,8 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine active jussive",
-          "third-person plural masculine active subjunctive"
+          "third-person masculine plural active jussive",
+          "third-person masculine plural active subjunctive"
         ]
       ]
     },
@@ -317,8 +317,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine active jussive",
-          "second-person singular feminine active subjunctive"
+          "second-person feminine singular active jussive",
+          "second-person feminine singular active subjunctive"
         ]
       ]
     },
@@ -326,7 +326,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine active jussive"
+          "first-person masculine/feminine singular active jussive"
         ]
       ]
     },
@@ -334,8 +334,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine active jussive",
-          "third-person singular feminine active jussive"
+          "second-person masculine singular active jussive",
+          "third-person feminine singular active jussive"
         ]
       ]
     },
@@ -343,7 +343,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine active jussive"
+          "third-person masculine singular active jussive"
         ]
       ]
     },
@@ -351,7 +351,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine active jussive"
+          "first-person masculine/feminine plural active jussive"
         ]
       ]
     },
@@ -359,7 +359,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine active imperative"
+          "second-person masculine singular active imperative"
         ]
       ]
     },
@@ -375,7 +375,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine active imperative"
+          "second-person masculine plural active imperative"
         ]
       ]
     },
@@ -383,7 +383,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine active imperative"
+          "second-person feminine singular active imperative"
         ]
       ]
     },
@@ -391,7 +391,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural feminine active imperative"
+          "second-person feminine plural active imperative"
         ]
       ]
     },
@@ -399,7 +399,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine past perfective passive indicative"
+          "first-person masculine/feminine singular past passive indicative perfective"
         ]
       ]
     },
@@ -407,7 +407,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine past perfective passive indicative"
+          "second-person masculine singular past passive indicative perfective"
         ]
       ]
     },
@@ -415,7 +415,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine past perfective passive indicative"
+          "third-person masculine singular past passive indicative perfective"
         ]
       ]
     },
@@ -423,7 +423,7 @@
       "verb": [
         "extracted",
         [
-          "second-person masculine/feminine past perfective passive indicative dual"
+          "second-person masculine/feminine past passive indicative perfective dual"
         ]
       ]
     },
@@ -431,7 +431,7 @@
       "verb": [
         "extracted",
         [
-          "third-person masculine past perfective passive indicative dual"
+          "third-person masculine past passive indicative perfective dual"
         ]
       ]
     },
@@ -439,7 +439,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine past perfective passive indicative"
+          "first-person masculine/feminine plural past passive indicative perfective"
         ]
       ]
     },
@@ -447,7 +447,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine past perfective passive indicative"
+          "second-person masculine plural past passive indicative perfective"
         ]
       ]
     },
@@ -455,7 +455,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine past perfective passive indicative"
+          "third-person masculine plural past passive indicative perfective"
         ]
       ]
     },
@@ -463,7 +463,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine past perfective passive indicative"
+          "second-person feminine singular past passive indicative perfective"
         ]
       ]
     },
@@ -471,7 +471,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular feminine past perfective passive indicative"
+          "third-person feminine singular past passive indicative perfective"
         ]
       ]
     },
@@ -479,7 +479,7 @@
       "verb": [
         "extracted",
         [
-          "third-person feminine past perfective passive indicative dual"
+          "third-person feminine past passive indicative perfective dual"
         ]
       ]
     },
@@ -487,7 +487,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural feminine past perfective passive indicative"
+          "second-person feminine plural past passive indicative perfective"
         ]
       ]
     },
@@ -495,7 +495,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural feminine past perfective passive indicative"
+          "third-person feminine plural past passive indicative perfective"
         ]
       ]
     },
@@ -503,7 +503,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine non-past imperfective passive indicative"
+          "first-person masculine/feminine singular non-past passive indicative imperfective"
         ]
       ]
     },
@@ -511,8 +511,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine non-past imperfective passive indicative",
-          "third-person singular feminine non-past imperfective passive indicative"
+          "second-person masculine singular non-past passive indicative imperfective",
+          "third-person feminine singular non-past passive indicative imperfective"
         ]
       ]
     },
@@ -520,7 +520,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine non-past imperfective passive indicative"
+          "third-person masculine singular non-past passive indicative imperfective"
         ]
       ]
     },
@@ -528,8 +528,8 @@
       "verb": [
         "extracted",
         [
-          "second-person masculine non-past imperfective passive indicative dual",
-          "second/third-person feminine non-past imperfective passive indicative dual"
+          "second-person masculine non-past passive indicative imperfective dual",
+          "second/third-person feminine non-past passive indicative imperfective dual"
         ]
       ]
     },
@@ -537,7 +537,7 @@
       "verb": [
         "extracted",
         [
-          "third-person masculine non-past imperfective passive indicative dual"
+          "third-person masculine non-past passive indicative imperfective dual"
         ]
       ]
     },
@@ -545,7 +545,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine non-past imperfective passive indicative"
+          "first-person masculine/feminine plural non-past passive indicative imperfective"
         ]
       ]
     },
@@ -553,7 +553,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine non-past imperfective passive indicative"
+          "second-person masculine plural non-past passive indicative imperfective"
         ]
       ]
     },
@@ -561,7 +561,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine non-past imperfective passive indicative"
+          "third-person masculine plural non-past passive indicative imperfective"
         ]
       ]
     },
@@ -569,7 +569,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine non-past imperfective passive indicative"
+          "second-person feminine singular non-past passive indicative imperfective"
         ]
       ]
     },
@@ -577,9 +577,9 @@
       "verb": [
         "extracted",
         [
-          "second-person plural feminine non-past imperfective passive indicative",
-          "second-person plural feminine passive jussive",
-          "second-person plural feminine passive subjunctive"
+          "second-person feminine plural non-past passive indicative imperfective",
+          "second-person feminine plural passive jussive",
+          "second-person feminine plural passive subjunctive"
         ]
       ]
     },
@@ -587,9 +587,9 @@
       "verb": [
         "extracted",
         [
-          "third-person plural feminine non-past imperfective passive indicative",
-          "third-person plural feminine passive jussive",
-          "third-person plural feminine passive subjunctive"
+          "third-person feminine plural non-past passive indicative imperfective",
+          "third-person feminine plural passive jussive",
+          "third-person feminine plural passive subjunctive"
         ]
       ]
     },
@@ -597,7 +597,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine passive subjunctive"
+          "first-person masculine/feminine singular passive subjunctive"
         ]
       ]
     },
@@ -605,8 +605,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine passive subjunctive",
-          "third-person singular feminine passive subjunctive"
+          "second-person masculine singular passive subjunctive",
+          "third-person feminine singular passive subjunctive"
         ]
       ]
     },
@@ -614,7 +614,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine passive subjunctive"
+          "third-person masculine singular passive subjunctive"
         ]
       ]
     },
@@ -642,7 +642,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine passive subjunctive"
+          "first-person masculine/feminine plural passive subjunctive"
         ]
       ]
     },
@@ -650,8 +650,8 @@
       "verb": [
         "extracted",
         [
-          "second-person plural masculine passive jussive",
-          "second-person plural masculine passive subjunctive"
+          "second-person masculine plural passive jussive",
+          "second-person masculine plural passive subjunctive"
         ]
       ]
     },
@@ -659,8 +659,8 @@
       "verb": [
         "extracted",
         [
-          "third-person plural masculine passive jussive",
-          "third-person plural masculine passive subjunctive"
+          "third-person masculine plural passive jussive",
+          "third-person masculine plural passive subjunctive"
         ]
       ]
     },
@@ -668,8 +668,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular feminine passive jussive",
-          "second-person singular feminine passive subjunctive"
+          "second-person feminine singular passive jussive",
+          "second-person feminine singular passive subjunctive"
         ]
       ]
     },
@@ -677,7 +677,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular masculine/feminine passive jussive"
+          "first-person masculine/feminine singular passive jussive"
         ]
       ]
     },
@@ -685,8 +685,8 @@
       "verb": [
         "extracted",
         [
-          "second-person singular masculine passive jussive",
-          "third-person singular feminine passive jussive"
+          "second-person masculine singular passive jussive",
+          "third-person feminine singular passive jussive"
         ]
       ]
     },
@@ -694,7 +694,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular masculine passive jussive"
+          "third-person masculine singular passive jussive"
         ]
       ]
     },
@@ -702,7 +702,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural masculine/feminine passive jussive"
+          "first-person masculine/feminine plural passive jussive"
         ]
       ]
     },
@@ -710,8 +710,8 @@
       "noun": [
         "extracted",
         [
-          "informal plural broken-form construct triptote",
-          "informal plural indefinite broken-form triptote"
+          "informal indefinite plural broken-form triptote",
+          "informal plural broken-form construct triptote"
         ]
       ]
     },
@@ -719,8 +719,8 @@
       "noun": [
         "extracted",
         [
-          "informal singular construct triptote",
-          "informal singular indefinite triptote"
+          "informal indefinite singular triptote",
+          "informal singular construct triptote"
         ]
       ]
     },
@@ -728,7 +728,7 @@
       "noun": [
         "extracted",
         [
-          "informal singular definite triptote"
+          "informal definite singular triptote"
         ]
       ]
     },
@@ -736,7 +736,7 @@
       "noun": [
         "extracted",
         [
-          "nominative singular indefinite triptote"
+          "indefinite nominative singular triptote"
         ]
       ]
     },
@@ -744,7 +744,7 @@
       "noun": [
         "extracted",
         [
-          "nominative singular definite triptote"
+          "definite nominative singular triptote"
         ]
       ]
     },
@@ -760,7 +760,7 @@
       "noun": [
         "extracted",
         [
-          "accusative singular indefinite triptote"
+          "indefinite accusative singular triptote"
         ]
       ]
     },
@@ -768,7 +768,7 @@
       "noun": [
         "extracted",
         [
-          "accusative singular definite triptote"
+          "definite accusative singular triptote"
         ]
       ]
     },
@@ -776,7 +776,7 @@
       "noun": [
         "extracted",
         [
-          "genitive singular indefinite triptote"
+          "indefinite genitive singular triptote"
         ]
       ]
     },
@@ -784,7 +784,7 @@
       "noun": [
         "extracted",
         [
-          "genitive singular definite triptote"
+          "definite genitive singular triptote"
         ]
       ]
     },
@@ -800,7 +800,7 @@
       "noun": [
         "extracted",
         [
-          "informal singular indefinite dual triptote"
+          "informal indefinite singular dual triptote"
         ]
       ]
     },
@@ -808,7 +808,7 @@
       "noun": [
         "extracted",
         [
-          "informal singular definite dual triptote"
+          "informal definite singular dual triptote"
         ]
       ]
     },
@@ -825,7 +825,7 @@
       "noun": [
         "extracted",
         [
-          "nominative singular indefinite dual triptote"
+          "indefinite nominative singular dual triptote"
         ]
       ]
     },
@@ -833,7 +833,7 @@
       "noun": [
         "extracted",
         [
-          "nominative singular definite dual triptote"
+          "definite nominative singular dual triptote"
         ]
       ]
     },
@@ -841,7 +841,7 @@
       "noun": [
         "extracted",
         [
-          "genitive/accusative singular indefinite dual triptote"
+          "indefinite genitive/accusative singular dual triptote"
         ]
       ]
     },
@@ -849,7 +849,7 @@
       "noun": [
         "extracted",
         [
-          "genitive/accusative singular definite dual triptote"
+          "definite genitive/accusative singular dual triptote"
         ]
       ]
     },
@@ -857,7 +857,7 @@
       "noun": [
         "extracted",
         [
-          "informal plural definite broken-form triptote"
+          "informal definite plural broken-form triptote"
         ]
       ]
     },
@@ -865,7 +865,7 @@
       "noun": [
         "extracted",
         [
-          "nominative plural indefinite broken-form triptote"
+          "indefinite nominative plural broken-form triptote"
         ]
       ]
     },
@@ -873,7 +873,7 @@
       "noun": [
         "extracted",
         [
-          "nominative plural definite broken-form triptote"
+          "definite nominative plural broken-form triptote"
         ]
       ]
     },
@@ -889,7 +889,7 @@
       "noun": [
         "extracted",
         [
-          "accusative plural indefinite broken-form triptote"
+          "indefinite accusative plural broken-form triptote"
         ]
       ]
     },
@@ -897,7 +897,7 @@
       "noun": [
         "extracted",
         [
-          "accusative plural definite broken-form triptote"
+          "definite accusative plural broken-form triptote"
         ]
       ]
     },
@@ -913,7 +913,7 @@
       "noun": [
         "extracted",
         [
-          "genitive plural indefinite broken-form triptote"
+          "indefinite genitive plural broken-form triptote"
         ]
       ]
     },
@@ -921,7 +921,7 @@
       "noun": [
         "extracted",
         [
-          "genitive plural definite broken-form triptote"
+          "definite genitive plural broken-form triptote"
         ]
       ]
     },

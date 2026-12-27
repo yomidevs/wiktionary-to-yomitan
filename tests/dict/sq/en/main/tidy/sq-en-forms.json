@@ -48,7 +48,7 @@
       "noun": [
         "extracted",
         [
-          "nominative singular definite"
+          "definite nominative singular"
         ]
       ]
     },
@@ -56,7 +56,7 @@
       "noun": [
         "extracted",
         [
-          "nominative/accusative plural definite"
+          "definite nominative/accusative plural"
         ]
       ]
     },
@@ -64,7 +64,7 @@
       "noun": [
         "extracted",
         [
-          "accusative singular definite"
+          "definite accusative singular"
         ]
       ]
     },
@@ -72,7 +72,7 @@
       "noun": [
         "extracted",
         [
-          "dative/ablative singular indefinite"
+          "indefinite dative/ablative singular"
         ]
       ]
     },
@@ -80,7 +80,7 @@
       "noun": [
         "extracted",
         [
-          "dative/ablative singular definite"
+          "definite dative/ablative singular"
         ]
       ]
     },
@@ -88,8 +88,8 @@
       "noun": [
         "extracted",
         [
-          "dative plural indefinite",
-          "dative/ablative plural definite"
+          "definite ablative plural",
+          "definite/indefinite dative plural"
         ]
       ]
     },
@@ -97,7 +97,7 @@
       "noun": [
         "extracted",
         [
-          "ablative plural indefinite"
+          "indefinite ablative plural"
         ]
       ]
     }

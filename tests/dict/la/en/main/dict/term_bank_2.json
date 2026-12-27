@@ -2340,13 +2340,13 @@
       [
         "rectus",
         [
-          "nominative/accusative/vocative plural neuter"
+          "nominative/accusative/vocative neuter plural"
         ]
       ],
       [
         "rectus",
         [
-          "nominative/vocative singular feminine"
+          "nominative/vocative feminine singular"
         ]
       ]
     ],
@@ -2363,13 +2363,13 @@
       [
         "rectus",
         [
-          "accusative singular masculine"
+          "accusative masculine singular"
         ]
       ],
       [
         "rectus",
         [
-          "nominative/accusative/vocative singular neuter"
+          "nominative/accusative/vocative neuter singular"
         ]
       ]
     ],
@@ -2437,7 +2437,7 @@
       [
         "rectus",
         [
-          "nominative singular masculine"
+          "nominative masculine singular"
         ]
       ]
     ],
@@ -2454,13 +2454,13 @@
       [
         "rectus",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ],
       [
         "rectus",
         [
-          "nominative/vocative plural masculine"
+          "nominative/vocative masculine plural"
         ]
       ]
     ],
@@ -2477,13 +2477,13 @@
       [
         "rectus",
         [
-          "genitive/dative singular feminine"
+          "genitive/dative feminine singular"
         ]
       ],
       [
         "rectus",
         [
-          "nominative/vocative plural feminine"
+          "nominative/vocative feminine plural"
         ]
       ]
     ],
@@ -2500,7 +2500,7 @@
       [
         "rectus",
         [
-          "genitive plural masculine/neuter"
+          "genitive masculine/neuter plural"
         ]
       ]
     ],
@@ -2517,7 +2517,7 @@
       [
         "rectus",
         [
-          "genitive plural feminine"
+          "genitive feminine plural"
         ]
       ]
     ],
@@ -2534,7 +2534,7 @@
       [
         "rectus",
         [
-          "dative/ablative singular masculine/neuter"
+          "dative/ablative masculine/neuter singular"
         ]
       ]
     ],
@@ -2551,7 +2551,7 @@
       [
         "rectus",
         [
-          "dative/ablative plural masculine/feminine/neuter"
+          "dative/ablative masculine/feminine/neuter plural"
         ]
       ]
     ],
@@ -2568,7 +2568,7 @@
       [
         "rectus",
         [
-          "accusative singular feminine"
+          "accusative feminine singular"
         ]
       ]
     ],
@@ -2585,7 +2585,7 @@
       [
         "rectus",
         [
-          "accusative plural masculine"
+          "accusative masculine plural"
         ]
       ]
     ],
@@ -2602,7 +2602,7 @@
       [
         "rectus",
         [
-          "accusative plural feminine"
+          "accusative feminine plural"
         ]
       ]
     ],
@@ -2619,7 +2619,7 @@
       [
         "rectus",
         [
-          "ablative singular feminine"
+          "ablative feminine singular"
         ]
       ]
     ],
@@ -2636,7 +2636,7 @@
       [
         "rectus",
         [
-          "vocative singular masculine"
+          "vocative masculine singular"
         ]
       ]
     ],
@@ -5438,13 +5438,13 @@
       [
         "pulcher",
         [
-          "nominative/accusative/vocative plural neuter"
+          "nominative/accusative/vocative neuter plural"
         ]
       ],
       [
         "pulcher",
         [
-          "nominative/vocative singular feminine"
+          "nominative/vocative feminine singular"
         ]
       ]
     ],
@@ -5461,13 +5461,13 @@
       [
         "pulcher",
         [
-          "accusative singular masculine"
+          "accusative masculine singular"
         ]
       ],
       [
         "pulcher",
         [
-          "nominative/accusative/vocative singular neuter"
+          "nominative/accusative/vocative neuter singular"
         ]
       ]
     ],
@@ -5535,7 +5535,7 @@
       [
         "pulcher",
         [
-          "nominative singular masculine"
+          "nominative masculine singular"
         ]
       ]
     ],
@@ -5552,13 +5552,13 @@
       [
         "pulcher",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ],
       [
         "pulcher",
         [
-          "nominative/vocative plural masculine"
+          "nominative/vocative masculine plural"
         ]
       ]
     ],
@@ -5575,13 +5575,13 @@
       [
         "pulcher",
         [
-          "genitive/dative singular feminine"
+          "genitive/dative feminine singular"
         ]
       ],
       [
         "pulcher",
         [
-          "nominative/vocative plural feminine"
+          "nominative/vocative feminine plural"
         ]
       ]
     ],
@@ -5598,7 +5598,7 @@
       [
         "pulcher",
         [
-          "genitive plural masculine/neuter"
+          "genitive masculine/neuter plural"
         ]
       ]
     ],
@@ -5615,7 +5615,7 @@
       [
         "pulcher",
         [
-          "genitive plural feminine"
+          "genitive feminine plural"
         ]
       ]
     ],
@@ -5632,7 +5632,7 @@
       [
         "pulcher",
         [
-          "dative/ablative singular masculine/neuter"
+          "dative/ablative masculine/neuter singular"
         ]
       ]
     ],
@@ -5649,7 +5649,7 @@
       [
         "pulcher",
         [
-          "dative/ablative plural masculine/feminine/neuter"
+          "dative/ablative masculine/feminine/neuter plural"
         ]
       ]
     ],
@@ -5666,7 +5666,7 @@
       [
         "pulcher",
         [
-          "accusative singular feminine"
+          "accusative feminine singular"
         ]
       ]
     ],
@@ -5683,7 +5683,7 @@
       [
         "pulcher",
         [
-          "accusative plural masculine"
+          "accusative masculine plural"
         ]
       ]
     ],
@@ -5700,7 +5700,7 @@
       [
         "pulcher",
         [
-          "accusative plural feminine"
+          "accusative feminine plural"
         ]
       ]
     ],
@@ -5717,7 +5717,7 @@
       [
         "pulcher",
         [
-          "ablative singular feminine"
+          "ablative feminine singular"
         ]
       ]
     ],

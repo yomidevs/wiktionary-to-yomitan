@@ -4,7 +4,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular past perfective passive indicative"
+          "first-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -12,7 +12,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular past perfective passive indicative"
+          "first-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -20,7 +20,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular perfective passive indicative dependent"
+          "first-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -28,8 +28,8 @@
       "verb": [
         "extracted",
         [
-          "first-person singular future perfective passive indicative",
-          "first-person singular perfective passive indicative dependent"
+          "first-person singular future passive indicative perfective",
+          "first-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -37,7 +37,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular present imperfective passive indicative"
+          "second-person singular present passive indicative imperfective"
         ]
       ]
     },
@@ -45,7 +45,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular perfective passive indicative dependent"
+          "second-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -53,7 +53,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular perfective passive indicative dependent"
+          "second-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -61,7 +61,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular present imperfective passive indicative"
+          "third-person singular present passive indicative imperfective"
         ]
       ]
     },
@@ -70,7 +70,7 @@
         "extracted",
         [
           "passive infinitive-aorist",
-          "third-person singular perfective passive indicative dependent"
+          "third-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -79,7 +79,7 @@
         "extracted",
         [
           "passive infinitive-aorist",
-          "third-person singular perfective passive indicative dependent"
+          "third-person singular passive indicative perfective dependent"
         ]
       ]
     },
@@ -87,7 +87,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural present imperfective passive indicative"
+          "first-person plural present passive indicative imperfective"
         ]
       ]
     },
@@ -95,7 +95,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural perfective passive indicative dependent"
+          "first-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -103,7 +103,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural perfective passive indicative dependent"
+          "first-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -111,7 +111,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural perfective passive indicative rare dependent"
+          "first-person plural passive indicative perfective rare dependent"
         ]
       ]
     },
@@ -119,8 +119,8 @@
       "verb": [
         "extracted",
         [
-          "second-person plural imperfective passive imperative",
-          "second-person plural present imperfective passive indicative"
+          "second-person plural passive imperative imperfective",
+          "second-person plural present passive indicative imperfective"
         ]
       ]
     },
@@ -128,7 +128,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural present imperfective passive indicative"
+          "second-person plural present passive indicative imperfective"
         ]
       ]
     },
@@ -136,7 +136,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural perfective passive indicative dependent"
+          "second-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -144,7 +144,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural perfective passive indicative dependent"
+          "second-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -152,7 +152,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural present imperfective passive indicative"
+          "third-person plural present passive indicative imperfective"
         ]
       ]
     },
@@ -160,7 +160,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural perfective passive indicative dependent"
+          "third-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -168,7 +168,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural perfective passive indicative dependent"
+          "third-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -176,7 +176,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural perfective passive indicative dependent"
+          "third-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -184,7 +184,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural perfective passive indicative dependent"
+          "third-person plural passive indicative perfective dependent"
         ]
       ]
     },
@@ -192,7 +192,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular imperfect imperfective passive indicative"
+          "first-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -200,7 +200,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular imperfect imperfective passive indicative"
+          "first-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -208,7 +208,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular imperfect imperfective passive indicative"
+          "second-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -216,7 +216,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular imperfect imperfective passive indicative"
+          "second-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -224,7 +224,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular past perfective passive indicative"
+          "second-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -232,7 +232,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular past perfective passive indicative"
+          "second-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -240,7 +240,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular imperfect imperfective passive indicative"
+          "third-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -248,7 +248,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular imperfect imperfective passive indicative"
+          "third-person singular imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -256,7 +256,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular past perfective passive indicative"
+          "third-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -264,7 +264,7 @@
       "verb": [
         "extracted",
         [
-          "third-person singular past perfective passive indicative"
+          "third-person singular past passive indicative perfective"
         ]
       ]
     },
@@ -272,7 +272,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural imperfect imperfective passive indicative"
+          "first-person plural imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -280,7 +280,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural past perfective passive indicative"
+          "first-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -288,7 +288,7 @@
       "verb": [
         "extracted",
         [
-          "first-person plural past perfective passive indicative"
+          "first-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -296,7 +296,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural imperfect imperfective passive indicative"
+          "second-person plural imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -304,7 +304,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural past perfective passive indicative"
+          "second-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -312,7 +312,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural past perfective passive indicative"
+          "second-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -320,7 +320,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural imperfect imperfective passive indicative"
+          "third-person plural imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -328,7 +328,7 @@
       "verb": [
         "extracted",
         [
-          "informal third-person plural imperfect imperfective passive indicative"
+          "informal third-person plural imperfect passive indicative imperfective"
         ]
       ]
     },
@@ -336,7 +336,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural past perfective passive indicative"
+          "third-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -344,7 +344,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural past perfective passive indicative"
+          "third-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -352,7 +352,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural past perfective passive indicative"
+          "third-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -360,7 +360,7 @@
       "verb": [
         "extracted",
         [
-          "third-person plural past perfective passive indicative"
+          "third-person plural past passive indicative perfective"
         ]
       ]
     },
@@ -368,7 +368,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular future imperfective passive indicative progressive"
+          "first-person singular future passive indicative imperfective progressive"
         ]
       ]
     },
@@ -376,7 +376,7 @@
       "verb": [
         "extracted",
         [
-          "first-person singular future perfective passive indicative"
+          "first-person singular future passive indicative perfective"
         ]
       ]
     },
@@ -384,7 +384,7 @@
       "verb": [
         "extracted",
         [
-          "future imperfective/perfective passive subjunctive"
+          "future passive subjunctive imperfective/perfective"
         ]
       ]
     },
@@ -392,7 +392,7 @@
       "verb": [
         "extracted",
         [
-          "future imperfective/perfective passive subjunctive"
+          "future passive subjunctive imperfective/perfective"
         ]
       ]
     },
@@ -400,7 +400,7 @@
       "verb": [
         "extracted",
         [
-          "future imperfective/perfective passive subjunctive"
+          "future passive subjunctive imperfective/perfective"
         ]
       ]
     },
@@ -408,7 +408,7 @@
       "verb": [
         "extracted",
         [
-          "second-person singular perfective passive imperative"
+          "second-person singular passive imperative perfective"
         ]
       ]
     },
@@ -416,7 +416,7 @@
       "verb": [
         "extracted",
         [
-          "second-person plural perfective passive imperative"
+          "second-person plural passive imperative perfective"
         ]
       ]
     },

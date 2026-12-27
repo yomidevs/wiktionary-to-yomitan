@@ -102,7 +102,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative singular masculine"
+          "nominative masculine singular"
         ]
       ]
     },
@@ -111,7 +111,7 @@
         "extracted",
         [
           "nominative/accusative/vocative feminine dual",
-          "nominative/vocative singular feminine"
+          "nominative/vocative feminine singular"
         ]
       ]
     },
@@ -119,8 +119,8 @@
       "adjective": [
         "extracted",
         [
-          "accusative singular masculine",
-          "nominative/accusative/vocative singular neuter"
+          "accusative masculine singular",
+          "nominative/accusative/vocative neuter singular"
         ]
       ]
     },
@@ -136,7 +136,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/vocative plural masculine"
+          "nominative/vocative masculine plural"
         ]
       ]
     },
@@ -144,7 +144,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/vocative plural feminine"
+          "nominative/vocative feminine plural"
         ]
       ]
     },
@@ -152,7 +152,7 @@
       "adjective": [
         "extracted",
         [
-          "nominative/accusative/vocative plural neuter"
+          "nominative/accusative/vocative neuter plural"
         ]
       ]
     },
@@ -160,7 +160,7 @@
       "adjective": [
         "extracted",
         [
-          "genitive singular masculine/neuter"
+          "genitive masculine/neuter singular"
         ]
       ]
     },
@@ -168,8 +168,8 @@
       "adjective": [
         "extracted",
         [
-          "accusative plural feminine",
-          "genitive singular feminine"
+          "accusative feminine plural",
+          "genitive feminine singular"
         ]
       ]
     },
@@ -193,7 +193,7 @@
       "adjective": [
         "extracted",
         [
-          "genitive plural masculine/feminine/neuter"
+          "genitive masculine/feminine/neuter plural"
         ]
       ]
     },
@@ -201,7 +201,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular masculine/neuter"
+          "dative masculine/neuter singular"
         ]
       ]
     },
@@ -209,7 +209,7 @@
       "adjective": [
         "extracted",
         [
-          "dative singular feminine"
+          "dative feminine singular"
         ]
       ]
     },
@@ -217,7 +217,7 @@
       "adjective": [
         "extracted",
         [
-          "dative plural masculine/neuter"
+          "dative masculine/neuter plural"
         ]
       ]
     },
@@ -225,7 +225,7 @@
       "adjective": [
         "extracted",
         [
-          "dative plural feminine"
+          "dative feminine plural"
         ]
       ]
     },
@@ -233,7 +233,7 @@
       "adjective": [
         "extracted",
         [
-          "accusative singular feminine"
+          "accusative feminine singular"
         ]
       ]
     },
@@ -241,7 +241,7 @@
       "adjective": [
         "extracted",
         [
-          "accusative plural masculine"
+          "accusative masculine plural"
         ]
       ]
     },
@@ -249,7 +249,7 @@
       "adjective": [
         "extracted",
         [
-          "vocative singular masculine"
+          "vocative masculine singular"
         ]
       ]
     },

@@ -304,7 +304,7 @@
       [
         "přít",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ],
       [
@@ -344,13 +344,13 @@
       [
         "přít",
         [
-          "singular masculine animate past participle"
+          "masculine animate singular past participle"
         ]
       ],
       [
         "přít",
         [
-          "singular masculine inanimate past participle"
+          "masculine inanimate singular past participle"
         ]
       ]
     ],
@@ -367,7 +367,7 @@
       [
         "přít",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     ],
@@ -384,13 +384,13 @@
       [
         "přít",
         [
-          "plural feminine past participle"
+          "feminine plural past participle"
         ]
       ],
       [
         "přít",
         [
-          "plural masculine inanimate past participle"
+          "masculine inanimate plural past participle"
         ]
       ]
     ],
@@ -407,13 +407,13 @@
       [
         "přít",
         [
-          "plural neuter past active participle"
+          "feminine singular past active participle"
         ]
       ],
       [
         "přít",
         [
-          "singular feminine past active participle"
+          "neuter plural past active participle"
         ]
       ]
     ],
@@ -430,7 +430,7 @@
       [
         "přít",
         [
-          "singular neuter past participle"
+          "neuter singular past participle"
         ]
       ]
     ],
@@ -447,7 +447,7 @@
       [
         "přít",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     ],
@@ -464,7 +464,7 @@
       [
         "přít",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     ],
@@ -481,7 +481,7 @@
       [
         "přít",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     ],
@@ -753,13 +753,13 @@
       [
         "být",
         [
-          "singular masculine animate past participle"
+          "masculine animate singular past participle"
         ]
       ],
       [
         "být",
         [
-          "singular masculine inanimate past participle"
+          "masculine inanimate singular past participle"
         ]
       ]
     ],
@@ -776,7 +776,7 @@
       [
         "být",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     ],
@@ -793,13 +793,13 @@
       [
         "být",
         [
-          "plural feminine past participle"
+          "feminine plural past participle"
         ]
       ],
       [
         "být",
         [
-          "plural masculine inanimate past participle"
+          "masculine inanimate plural past participle"
         ]
       ]
     ],
@@ -816,13 +816,13 @@
       [
         "být",
         [
-          "plural neuter past participle"
+          "feminine singular past participle"
         ]
       ],
       [
         "být",
         [
-          "singular feminine past participle"
+          "neuter plural past participle"
         ]
       ]
     ],
@@ -839,7 +839,7 @@
       [
         "být",
         [
-          "singular neuter past participle"
+          "neuter singular past participle"
         ]
       ]
     ],
@@ -856,7 +856,7 @@
       [
         "být",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     ],
@@ -873,7 +873,7 @@
       [
         "být",
         [
-          "singular masculine past transgressive"
+          "masculine singular past transgressive"
         ]
       ]
     ],
@@ -890,7 +890,7 @@
       [
         "být",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     ],
@@ -907,7 +907,7 @@
       [
         "být",
         [
-          "singular feminine/neuter past transgressive"
+          "feminine/neuter singular past transgressive"
         ]
       ]
     ],
@@ -1281,13 +1281,13 @@
       [
         "nebýt",
         [
-          "singular masculine animate past participle"
+          "masculine animate singular past participle"
         ]
       ],
       [
         "nebýt",
         [
-          "singular masculine inanimate past participle"
+          "masculine inanimate singular past participle"
         ]
       ]
     ],
@@ -1304,7 +1304,7 @@
       [
         "nebýt",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     ],
@@ -1321,13 +1321,13 @@
       [
         "nebýt",
         [
-          "plural feminine past participle"
+          "feminine plural past participle"
         ]
       ],
       [
         "nebýt",
         [
-          "plural masculine inanimate past participle"
+          "masculine inanimate plural past participle"
         ]
       ]
     ],
@@ -1344,13 +1344,13 @@
       [
         "nebýt",
         [
-          "plural neuter past participle"
+          "feminine singular past participle"
         ]
       ],
       [
         "nebýt",
         [
-          "singular feminine past participle"
+          "neuter plural past participle"
         ]
       ]
     ],
@@ -1367,7 +1367,7 @@
       [
         "nebýt",
         [
-          "singular neuter past active participle"
+          "neuter singular past active participle"
         ]
       ]
     ],
@@ -1384,7 +1384,7 @@
       [
         "nebýt",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     ],
@@ -1401,7 +1401,7 @@
       [
         "nebýt",
         [
-          "singular masculine past transgressive"
+          "masculine singular past transgressive"
         ]
       ]
     ],
@@ -1418,7 +1418,7 @@
       [
         "nebýt",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     ],
@@ -1435,7 +1435,7 @@
       [
         "nebýt",
         [
-          "singular feminine/neuter past transgressive"
+          "feminine/neuter singular past transgressive"
         ]
       ]
     ],

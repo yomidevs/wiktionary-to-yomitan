@@ -143,7 +143,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine present transgressive",
+          "masculine singular present transgressive",
           "third-person singular present indicative"
         ]
       ]
@@ -160,8 +160,8 @@
       "verb": [
         "extracted",
         [
-          "singular masculine animate past participle",
-          "singular masculine inanimate past participle"
+          "masculine animate singular past participle",
+          "masculine inanimate singular past participle"
         ]
       ]
     },
@@ -169,7 +169,7 @@
       "verb": [
         "extracted",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     },
@@ -177,8 +177,8 @@
       "verb": [
         "extracted",
         [
-          "plural feminine past participle",
-          "plural masculine inanimate past participle"
+          "feminine plural past participle",
+          "masculine inanimate plural past participle"
         ]
       ]
     },
@@ -186,8 +186,8 @@
       "verb": [
         "extracted",
         [
-          "plural neuter past active participle",
-          "singular feminine past active participle"
+          "feminine singular past active participle",
+          "neuter plural past active participle"
         ]
       ]
     },
@@ -195,7 +195,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter past participle"
+          "neuter singular past participle"
         ]
       ]
     },
@@ -203,7 +203,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     },
@@ -211,7 +211,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     },
@@ -219,7 +219,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     },
@@ -349,8 +349,8 @@
       "verb": [
         "extracted",
         [
-          "singular masculine animate past participle",
-          "singular masculine inanimate past participle"
+          "masculine animate singular past participle",
+          "masculine inanimate singular past participle"
         ]
       ]
     },
@@ -358,7 +358,7 @@
       "verb": [
         "extracted",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     },
@@ -366,8 +366,8 @@
       "verb": [
         "extracted",
         [
-          "plural feminine past participle",
-          "plural masculine inanimate past participle"
+          "feminine plural past participle",
+          "masculine inanimate plural past participle"
         ]
       ]
     },
@@ -375,8 +375,8 @@
       "verb": [
         "extracted",
         [
-          "plural neuter past participle",
-          "singular feminine past participle"
+          "feminine singular past participle",
+          "neuter plural past participle"
         ]
       ]
     },
@@ -384,7 +384,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter past participle"
+          "neuter singular past participle"
         ]
       ]
     },
@@ -392,7 +392,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     },
@@ -400,7 +400,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine past transgressive"
+          "masculine singular past transgressive"
         ]
       ]
     },
@@ -408,7 +408,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     },
@@ -416,7 +416,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter past transgressive"
+          "feminine/neuter singular past transgressive"
         ]
       ]
     },
@@ -594,8 +594,8 @@
       "verb": [
         "extracted",
         [
-          "singular masculine animate past participle",
-          "singular masculine inanimate past participle"
+          "masculine animate singular past participle",
+          "masculine inanimate singular past participle"
         ]
       ]
     },
@@ -603,7 +603,7 @@
       "verb": [
         "extracted",
         [
-          "plural masculine animate past participle"
+          "masculine animate plural past participle"
         ]
       ]
     },
@@ -611,8 +611,8 @@
       "verb": [
         "extracted",
         [
-          "plural feminine past participle",
-          "plural masculine inanimate past participle"
+          "feminine plural past participle",
+          "masculine inanimate plural past participle"
         ]
       ]
     },
@@ -620,8 +620,8 @@
       "verb": [
         "extracted",
         [
-          "plural neuter past participle",
-          "singular feminine past participle"
+          "feminine singular past participle",
+          "neuter plural past participle"
         ]
       ]
     },
@@ -629,7 +629,7 @@
       "verb": [
         "extracted",
         [
-          "singular neuter past active participle"
+          "neuter singular past active participle"
         ]
       ]
     },
@@ -637,7 +637,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine present transgressive"
+          "masculine singular present transgressive"
         ]
       ]
     },
@@ -645,7 +645,7 @@
       "verb": [
         "extracted",
         [
-          "singular masculine past transgressive"
+          "masculine singular past transgressive"
         ]
       ]
     },
@@ -653,7 +653,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter present transgressive"
+          "feminine/neuter singular present transgressive"
         ]
       ]
     },
@@ -661,7 +661,7 @@
       "verb": [
         "extracted",
         [
-          "singular feminine/neuter past transgressive"
+          "feminine/neuter singular past transgressive"
         ]
       ]
     },
