@@ -15,13 +15,13 @@
       [
         "pflegen",
         [
-          "second-person plural present indicative"
+          "second-person plural present"
         ]
       ],
       [
         "pflegen",
         [
-          "third-person singular present indicative"
+          "third-person singular present"
         ]
       ]
     ],
@@ -38,7 +38,7 @@
       [
         "pflegen",
         [
-          "first/third-person singular indicative preterite"
+          "first/third-person singular preterite"
         ]
       ],
       [
@@ -84,7 +84,7 @@
       [
         "pflegen",
         [
-          "first/third-person singular indicative preterite"
+          "first/third-person singular preterite"
         ]
       ],
       [
@@ -164,7 +164,7 @@
       [
         "pflegen",
         [
-          "first-person singular present indicative"
+          "first-person singular present"
         ]
       ],
       [
@@ -193,7 +193,7 @@
       [
         "pflegen",
         [
-          "second-person singular present indicative"
+          "second-person singular present"
         ]
       ]
     ],
@@ -244,7 +244,7 @@
       [
         "pflegen",
         [
-          "first/third-person plural indicative preterite"
+          "first/third-person plural preterite"
         ]
       ],
       [
@@ -273,7 +273,7 @@
       [
         "pflegen",
         [
-          "second-person singular indicative preterite"
+          "second-person singular preterite"
         ]
       ]
     ],
@@ -296,7 +296,7 @@
       [
         "pflegen",
         [
-          "second-person plural indicative preterite"
+          "second-person plural preterite"
         ]
       ]
     ],
@@ -330,7 +330,7 @@
       [
         "pflegen",
         [
-          "first/third-person plural indicative preterite"
+          "first/third-person plural preterite"
         ]
       ]
     ],
@@ -364,7 +364,7 @@
       [
         "pflegen",
         [
-          "second-person singular indicative preterite"
+          "second-person singular preterite"
         ]
       ]
     ],
@@ -381,7 +381,7 @@
       [
         "pflegen",
         [
-          "second-person plural indicative preterite"
+          "second-person plural preterite"
         ]
       ]
     ],
@@ -483,7 +483,7 @@
       [
         "Fuchs",
         [
-          "definite nominative/genitive/accusative plural"
+          "nominative/genitive/accusative plural"
         ]
       ]
     ],
@@ -568,7 +568,7 @@
       [
         "Fuchs",
         [
-          "definite dative plural"
+          "dative plural"
         ]
       ]
     ],
@@ -608,7 +608,7 @@
       [
         "Herz",
         [
-          "definite nominative/genitive/dative/accusative plural"
+          "nominative/genitive/dative/accusative plural"
         ]
       ]
     ],
@@ -693,7 +693,7 @@
       [
         "Fahrer",
         [
-          "definite dative plural"
+          "dative plural"
         ]
       ]
     ],
@@ -727,7 +727,7 @@
       [
         "Base",
         [
-          "definite nominative/genitive/dative/accusative plural"
+          "nominative/genitive/dative/accusative plural"
         ]
       ]
     ],
@@ -892,13 +892,7 @@
       [
         "gemischt",
         [
-          "masculine/feminine/neuter singular comparative predicative"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "plural comparative predicative"
+          "comparative predicative"
         ]
       ],
       [
@@ -933,13 +927,7 @@
       [
         "gemischt",
         [
-          "masculine/feminine/neuter singular superlative predicative"
-        ]
-      ],
-      [
-        "gemischt",
-        [
-          "plural superlative predicative"
+          "superlative predicative"
         ]
       ]
     ],
