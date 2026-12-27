@@ -61,5 +61,34 @@
         }
       ]
     }
+  ],
+  [
+    "ἀγρόν",
+    "ipa",
+    {
+      "reading": "ᾰ̓γρόν",
+      "transcriptions": [
+        {
+          "ipa": "/a.ɡrón/",
+          "tags": [
+            "5ᵗʰ BCE Attic"
+          ]
+        },
+        {
+          "ipa": "/aˈɣron/",
+          "tags": [
+            "4ᵗʰ CE Koine",
+            "10ᵗʰ CE Medieval",
+            "15ᵗʰ CE Constantinopolitan"
+          ]
+        },
+        {
+          "ipa": "/aˈɡron/",
+          "tags": [
+            "1ˢᵗ CE Egyptian"
+          ]
+        }
+      ]
+    }
   ]
 ]

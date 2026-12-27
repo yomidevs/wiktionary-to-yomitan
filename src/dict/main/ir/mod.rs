@@ -470,40 +470,6 @@ pub fn preprocess_main(
     // WARN: mutates entry::tags, entry::forms::form::tags and entry::senses::sense::tags
     preprocess_tags(edition, source, entry);
 
-    // WARN: mutates entry::senses::sense::tags
-    match edition {
-        Edition::En => {
-            // The original fetched them from head_templates but it is better not to touch that
-            // and we can do the same by looking at the tags of the canonical form.
-            if let Some(cform) = entry.canonical_form() {
-                let cform_tags: Vec<_> = cform.tags.clone();
-                for sense in &mut entry.senses {
-                    for tag in &cform_tags {
-                        if tag != "canonical" && !sense.tags.contains(tag) {
-                            sense.tags.push(tag.into());
-                        }
-                    }
-                }
-            }
-        }
-        Edition::El => {
-            // Fetch gender from a matching form
-            let gender_tags = ["masculine", "feminine", "neuter"];
-            for form in &entry.forms {
-                if form.form == entry.word {
-                    for sense in &mut entry.senses {
-                        for tag in &form.tags {
-                            if gender_tags.contains(&tag.as_str()) && !sense.tags.contains(tag) {
-                                sense.tags.push(tag.into());
-                            }
-                        }
-                    }
-                }
-            }
-        }
-        _ => (),
-    }
-
     // WARN: mutates entry::senses::sense::glosses
     //
     // Deal with "no definition" glosses, cf. https://it.wiktionary.org/wiki/cartoccio#Italian
@@ -519,7 +485,7 @@ pub fn preprocess_main(
         }
     }
 
-    // WARN: mutates entry::senses
+    // WARN: mutates entry::senses and entry::senses::sense::tags
     //
     // What if the current word is an inflection but *also* has an inflection table?
     // https://el.wiktionary.org/wiki/ψηφίσας
@@ -536,7 +502,7 @@ pub fn preprocess_main(
     // nothing. Not ideal.
     //
     // There are two choices, make C point to B, or keep A as a non-lemma. We opt for the latter,
-    // checking that there are no trivial forms (C) in WordEntry. Only then we can safely delete
+    // checking that there are no non-trivial forms (C) in WordEntry. Only then we can safely delete
     // the sense.
     //
     // Note that deleting senses is a good decision overall: it reduces clutter and forces the
@@ -546,10 +512,20 @@ pub fn preprocess_main(
 
     let old_senses = std::mem::take(&mut entry.senses);
     let mut senses_without_inflections = Vec::new();
-    for sense in old_senses {
+    for mut sense in old_senses {
         if may_drop_sense && handle_inflection_sense(edition, source, entry, &sense, irs) {
             // handled as inflection
-        } else if handle_alt_of_sense(entry, &sense, irs) {
+            continue;
+        }
+        // Comes after the inflections, since the canonical tags do not describe them
+        if edition == Edition::En {
+            for tag in entry.canonical_tags() {
+                if !sense.tags.contains(tag) {
+                    sense.tags.push(tag.clone());
+                }
+            }
+        }
+        if handle_alt_of_sense(entry, &sense, irs) {
             // handled as alt-of
         } else if handle_see_sense(edition, entry, &sense, irs) {
             // handled as see
@@ -1102,7 +1078,7 @@ fn handle_inflection_sense(
                 // very rare
                 vec![format!("redirected from {}", entry.word)]
             } else {
-                allowed_tags
+                vec![allowed_tags.join(" ")]
             };
             for form in &sense.form_of {
                 irs.insert_form(
@@ -1144,107 +1120,78 @@ fn handle_inflection_sense(
             if !is_inflection {
                 return false;
             }
-            handle_inflection_sense_en(source, entry, sense, irs);
-            true
+            handle_inflection_sense_generic(source, entry, sense, irs)
         }
-        // (This comment talks about the Italian edition since it was the first implementation)
-        //
-        // Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
-        //
-        // This is the most generic way of dealing with inflection, but assumes that the
-        // edition is parsed by kaikki with "form_of" at sense level. It could be extended to
-        // other languages.
-        //
-        // Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
-        // are guaranteed that if we find an inflection, all the glosses are variations of that
-        // inflection.
-        // This means that a word like "cura", that both in Spanish and Italian is both a verb
-        // and a noun, will not have the glosses intermingled: we will only find glosses for
-        // the verb in the verb "etymology", and similarly for the noun.
-        // Therefore, we can safely assume that, if we have a form_of, every gloss is an
-        // explanation about the inflection, and that the only condition we really care about,
-        // is the presence of a "form_of".
-        //
-        // Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
-        // Cf. https://it.wiktionary.org/wiki/ceni#Italiano
-        _ => {
-            if sense.form_of.len() != 1 {
-                return false;
-            }
-            // One could use sense::glosses as tags, but while they carry important
-            // information, they are obscenely verbose.
-            let form_of = &sense.form_of[0];
-            // Some redirections may not contain the "form-of" tag at sense level!
-            // https://kaikki.org/jawiktionary/日本語/meaning/名/名前/名前.html
-            debug_assert!(
-                sense.tags.iter().any(|tag| *tag == "form-of")
-                    || entry.tags.iter().any(|tag| *tag == "form-of")
-            );
-            let allowed_tags: Vec<_> = sense
-                .tags
-                .iter()
-                .filter(|tag| *tag != "form-of")
-                .map(String::from)
-                .collect();
-            let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
-                vec![format!("redirected from {}", entry.word)]
-            } else {
-                allowed_tags
-            };
-            // We need to normalize, for instance, for the la-ja, so that appellantur redirects to
-            // appellare and not to appellāre (since only appellare appears as lemma)
-            let norm_form_of_word = normalize_orthography(source, &form_of.word);
-            irs.insert_form(
-                &norm_form_of_word,
-                &entry.word,
-                &entry.pos,
-                FormSource::Inflection,
-                inflection_tags,
-            );
-            true
-        }
+        _ => handle_inflection_sense_generic(source, entry, sense, irs),
     }
 }
 
-fn handle_inflection_sense_en(source: Lang, entry: &WordEntry, sense: &Sense, irs: &mut Tidy) {
-    let uninflected = match sense.form_of.as_slice() {
-        [alt_form] => &alt_form.word,
-        _ => return,
+// (This comment talks about the Italian edition since it was the first implementation)
+//
+// Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
+//
+// This is the most generic way of dealing with inflection, but assumes that the
+// edition is parsed by kaikki with "form_of" at sense level. It could be extended to
+// other languages.
+//
+// Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
+// are guaranteed that if we find an inflection, all the glosses are variations of that
+// inflection.
+// This means that a word like "cura", that both in Spanish and Italian is both a verb
+// and a noun, will not have the glosses intermingled: we will only find glosses for
+// the verb in the verb "etymology", and similarly for the noun.
+// Therefore, we can safely assume that, if we have a form_of, every gloss is an
+// explanation about the inflection, and that the only condition we really care about,
+// is the presence of a "form_of".
+//
+// Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
+// Cf. https://it.wiktionary.org/wiki/ceni#Italiano
+fn handle_inflection_sense_generic(
+    source: Lang,
+    entry: &WordEntry,
+    sense: &Sense,
+    irs: &mut Tidy,
+) -> bool {
+    if sense.form_of.len() != 1 {
+        return false;
+    }
+    // One could use sense::glosses as tags, but while they carry important
+    // information, they are obscenely verbose.
+    let form_of = &sense.form_of[0];
+    // Some redirections may not contain the "form-of" tag at sense level!
+    // https://kaikki.org/jawiktionary/日本語/meaning/名/名前/名前.html
+    debug_assert!(
+        sense.tags.iter().any(|tag| *tag == "form-of")
+            || entry.tags.iter().any(|tag| *tag == "form-of")
+    );
+    let allowed_tags: Vec<_> = sense
+        .tags
+        .iter()
+        .filter(|tag| *tag != "form-of")
+        .map(String::from)
+        .collect();
+    let inflection_tags: Vec<_> = if allowed_tags.is_empty() {
+        vec![format!("redirected from {}", entry.word)]
+    } else {
+        vec![allowed_tags.join(" ")]
     };
-
-    // Not sure if this is better (cf. ru-en) over entry.word but it is what was done in
-    // the original, so lets not change that for the moment.
-    let inflected = get_canonical_word(source, entry).unwrap_or_else(|| entry.word.clone());
-
-    if inflected == *uninflected {
-        return;
+    // Ex. for the la-ja, appellantur redirects to appellare and not to appellāre
+    let uninflected = page_title(source, &form_of.word);
+    if entry.word == uninflected {
+        return true;
     }
-
-    let mut inflections = Set::default();
-    let of_uninflected = format!("of {uninflected}");
-    for gloss in &sense.glosses {
-        if gloss.ends_with(':') {
-            continue;
-        }
-
-        let cleaned = gloss.replace(&of_uninflected, "").replace(':', "");
-
-        let inflection = PARENS_RE.replace_all(&cleaned, "").trim().to_string();
-
-        if !inflection.is_empty() {
-            inflections.insert(inflection);
-        }
-    }
-
-    for inflection in inflections {
-        irs.insert_form(
-            uninflected,
-            &inflected,
-            &entry.pos,
-            FormSource::Inflection,
-            vec![inflection],
-        );
-    }
+    // Some editions have other things in the canonical form (ex. a.ba.ci in the la-pt)
+    let inflected = get_canonical_word(source, entry)
+        .filter(|word| page_title(source, word) == entry.word)
+        .unwrap_or_else(|| entry.word.clone());
+    irs.insert_form(
+        &uninflected,
+        &inflected,
+        &entry.pos,
+        FormSource::Inflection,
+        inflection_tags,
+    );
+    true
 }
 
 fn handle_alt_of_sense(entry: &WordEntry, sense: &Sense, irs: &mut Tidy) -> bool {
@@ -1285,7 +1232,7 @@ fn handle_alt_of_sense(entry: &WordEntry, sense: &Sense, irs: &mut Tidy) -> bool
             &entry.word,
             &entry.pos,
             FormSource::AltOfSense,
-            sense_tags.clone(),
+            vec![sense_tags.join(" ")],
         );
         handled = true;
     }
@@ -1340,6 +1287,9 @@ fn handle_see_sense(edition: Edition, entry: &WordEntry, sense: &Sense, irs: &mu
 
 /// Normalize a word to fit Yomitan behaviour.
 ///
+/// Yomitan also looks up the scanned text without diacritics, so we save the forms without
+/// them. For the lemma that a form redirects to, use `page_title`.
+///
 /// See [diacritics], and the [descriptor registry].
 ///
 /// [diacritics]: https://github.com/yomidevs/yomitan/blob/master/docs/development/language-features.md#removing-diacritics
@@ -1387,5 +1337,29 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
         }
         Lang::Uk | Lang::Ru => word.replace('\u{0301}', ""),
         _ => word.to_string(),
+    }
+}
+
+/// Return the title of the Wiktionary page of a word, which is how we save lemmas.
+///
+/// Ex. appellāre > appellare, σκῠ́λος > σκύλος, but casă > casă
+///
+/// Yomitan looks up the lemma of a form exactly as we write it, without normalizing it.
+///
+/// This is a simple version of the rules of [Wiktionary] (`strip_diacritics`): not 100%
+/// accurate, but better than the plain [`normalize_orthography`] that we used before.
+/// Kaikki has this title in the `links` of a sense, but only for the English edition.
+///
+/// [Wiktionary]: https://en.wiktionary.org/wiki/Module:languages/data/2
+fn page_title(source: Lang, word: &str) -> String {
+    match source {
+        Lang::Ro => word.to_string(),
+        // Remove only the macron and the breve
+        Lang::Grc => word
+            .nfd()
+            .filter(|c| !matches!(c, '\u{0304}' | '\u{0306}'))
+            .nfc()
+            .collect(),
+        _ => normalize_orthography(source, word),
     }
 }

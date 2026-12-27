@@ -75,8 +75,7 @@
       "noun": [
         "altofsense",
         [
-          "alt-of",
-          "archaic"
+          "archaic alt-of"
         ]
       ]
     }
@@ -122,8 +121,7 @@
       "noun": [
         "altofsense",
         [
-          "alt-of",
-          "misspelling"
+          "alt-of misspelling"
         ]
       ]
     }
@@ -151,10 +149,7 @@
       "noun": [
         "altofsense",
         [
-          "alt-of",
-          "alternative",
-          "plural",
-          "plural-only"
+          "plural plural-only alt-of alternative"
         ]
       ]
     }
@@ -208,9 +203,7 @@
       "prefix": [
         "altofsense",
         [
-          "alt-of",
-          "alternative",
-          "morpheme"
+          "alt-of alternative morpheme"
         ]
       ]
     }

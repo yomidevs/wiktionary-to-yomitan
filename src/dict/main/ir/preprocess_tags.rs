@@ -14,6 +14,7 @@ pub fn preprocess_tags(edition: Edition, source: Lang, entry: &mut WordEntry) {
     match (edition, source) {
         (Edition::Ja, Lang::Ja) => preprocess_tags_ja_ja(entry),
         (Edition::En, Lang::De) => preprocess_tags_de_en(entry),
+        (Edition::El, _) => preprocess_tags_el(entry),
         _ => (),
     }
 }
@@ -38,6 +39,22 @@ fn preprocess_tags_de_en(entry: &mut WordEntry) {
         // https://en.wikipedia.org/wiki/German_adjectives#Strong_inflection
         if tags.iter().any(|tag| tag == "strong") {
             tags.retain(|tag| tag != "without-article");
+        }
+    }
+}
+
+fn preprocess_tags_el(entry: &mut WordEntry) {
+    // Fetch gender from a matching form
+    let gender_tags = ["masculine", "feminine", "neuter"];
+    for form in &entry.forms {
+        if form.form == entry.word {
+            for sense in &mut entry.senses {
+                for tag in &form.tags {
+                    if gender_tags.contains(&tag.as_str()) && !sense.tags.contains(tag) {
+                        sense.tags.push(tag.into());
+                    }
+                }
+            }
         }
     }
 }

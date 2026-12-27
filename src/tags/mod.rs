@@ -104,6 +104,9 @@ pub fn sort_tag_rows(rows: &mut [TagRow]) {
 /// Examples:
 /// * ["a b", "b a"] -> ["b a"]
 /// * ["s no ne", "ne s no", "ne", "no"] -> ["ne s no"]
+///
+/// Known issue: "past" is removed if there is a "past participle", even though they are different
+/// forms. This happens in most English regular verbs (cf. focused), but the lookup still works.
 pub fn remove_redundant_tag_rows(rows: &mut Vec<TagRow>) {
     let mut keep = vec![true; rows.len()];
 

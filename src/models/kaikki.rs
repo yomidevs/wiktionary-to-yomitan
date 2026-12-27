@@ -181,6 +181,14 @@ impl WordEntry {
         self.tagged_forms(&["canonical"]).next()
     }
 
+    /// Return the tags of the canonical form (the headword line), without `canonical` itself.
+    pub fn canonical_tags(&self) -> impl Iterator<Item = &Tag> {
+        self.canonical_form()
+            .into_iter()
+            .flat_map(|form| &form.tags)
+            .filter(|tag| *tag != "canonical")
+    }
+
     /// Return the first non-empty form with the `romanization` tag.
     pub fn romanization_form(&self) -> Option<&Form> {
         self.tagged_forms(&["romanization"]).next()

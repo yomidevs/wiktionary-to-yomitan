@@ -1422,25 +1422,7 @@
       [
         "ハシる",
         [
-          "alt-of"
-        ]
-      ],
-      [
-        "ハシる",
-        [
-          "alternative"
-        ]
-      ],
-      [
-        "ハシる",
-        [
-          "godan"
-        ]
-      ],
-      [
-        "ハシる",
-        [
-          "intransitive"
+          "alt-of alternative godan intransitive"
         ]
       ]
     ],

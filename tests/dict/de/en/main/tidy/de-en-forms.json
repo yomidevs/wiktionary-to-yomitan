@@ -340,8 +340,7 @@
       "determiner": [
         "extracted",
         [
-          "nominative/accusative plural",
-          "nominative/accusative singular feminine"
+          "nominative/accusative singular/plural feminine"
         ]
       ]
     },
@@ -409,7 +408,6 @@
       "adjective": [
         "extracted",
         [
-          "comparative degree",
           "genitive plural strong",
           "genitive/dative singular feminine strong",
           "nominative singular masculine strong/mixed",

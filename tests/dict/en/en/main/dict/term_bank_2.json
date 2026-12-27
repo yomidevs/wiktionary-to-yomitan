@@ -163,13 +163,7 @@
       [
         "synonym",
         [
-          "alt-of"
-        ]
-      ],
-      [
-        "synonym",
-        [
-          "archaic"
+          "archaic alt-of"
         ]
       ]
     ],
@@ -254,13 +248,7 @@
       [
         "peninsula",
         [
-          "alt-of"
-        ]
-      ],
-      [
-        "peninsula",
-        [
-          "misspelling"
+          "alt-of misspelling"
         ]
       ]
     ],
@@ -311,25 +299,7 @@
       [
         "1920s",
         [
-          "alt-of"
-        ]
-      ],
-      [
-        "1920s",
-        [
-          "alternative"
-        ]
-      ],
-      [
-        "1920s",
-        [
-          "plural"
-        ]
-      ],
-      [
-        "1920s",
-        [
-          "plural-only"
+          "plural plural-only alt-of alternative"
         ]
       ]
     ],
@@ -431,19 +401,7 @@
       [
         "cephalo-",
         [
-          "alt-of"
-        ]
-      ],
-      [
-        "cephalo-",
-        [
-          "alternative"
-        ]
-      ],
-      [
-        "cephalo-",
-        [
-          "morpheme"
+          "alt-of alternative morpheme"
         ]
       ]
     ],
