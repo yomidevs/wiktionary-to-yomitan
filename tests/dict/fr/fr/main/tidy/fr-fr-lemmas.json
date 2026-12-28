@@ -280,5 +280,35 @@
         }
       ]
     }
+  },
+  "callus": {
+    "": {
+      "noun": [
+        {
+          "gloss_tree": {
+            "Partie plus ou moins ventrue à la base de la lemme chez les poacées.": {
+              "topics": [
+                "botany"
+              ],
+              "examples": [
+                {
+                  "text": "Longs poils aranéeux sur le callus (peuvent être absents sur les fleurons décortiqués).",
+                  "ref": "seedidguide",
+                  "bold_text_offsets": [
+                    [
+                      28,
+                      34
+                    ]
+                  ]
+                }
+              ]
+            },
+            "Définition manquante ou à compléter. (Ajouter)": {}
+          },
+          "wlink": "https://fr.wiktionary.org/wiki/callus#French",
+          "klink": "https://kaikki.org/frwiktionary/All%20languages%20combined/meaning/c/ca/callus.html"
+        }
+      ]
+    }
   }
 }
