@@ -145,7 +145,7 @@
       [
         "قدم",
         [
-          "second-person masculine/feminine past active indicative perfective dual"
+          "second-person masculine/feminine dual past active indicative perfective"
         ]
       ]
     ],
@@ -162,7 +162,7 @@
       [
         "قدم",
         [
-          "third-person masculine past active indicative perfective dual"
+          "third-person masculine dual past active indicative perfective"
         ]
       ]
     ],
@@ -264,7 +264,7 @@
       [
         "قدم",
         [
-          "third-person feminine past active indicative perfective dual"
+          "third-person feminine dual past active indicative perfective"
         ]
       ]
     ],
@@ -355,13 +355,13 @@
       [
         "قدم",
         [
-          "second-person masculine non-past active indicative imperfective dual"
+          "second-person masculine dual non-past active indicative imperfective"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine non-past active indicative imperfective dual"
+          "second/third-person feminine dual non-past active indicative imperfective"
         ]
       ]
     ],
@@ -378,7 +378,7 @@
       [
         "قدم",
         [
-          "third-person masculine non-past active indicative imperfective dual"
+          "third-person masculine dual non-past active indicative imperfective"
         ]
       ]
     ],
@@ -578,25 +578,25 @@
       [
         "قدم",
         [
-          "second-person masculine active dual jussive"
+          "second-person masculine dual active jussive"
         ]
       ],
       [
         "قدم",
         [
-          "second-person masculine active subjunctive dual"
+          "second-person masculine dual active subjunctive"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine active dual jussive"
+          "second/third-person feminine dual active jussive"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine active subjunctive dual"
+          "second/third-person feminine dual active subjunctive"
         ]
       ]
     ],
@@ -613,13 +613,13 @@
       [
         "قدم",
         [
-          "third-person masculine active dual jussive"
+          "third-person masculine dual active jussive"
         ]
       ],
       [
         "قدم",
         [
-          "third-person masculine active subjunctive dual"
+          "third-person masculine dual active subjunctive"
         ]
       ]
     ],
@@ -813,7 +813,7 @@
       [
         "قدم",
         [
-          "second-person masculine/feminine active imperative dual"
+          "second-person masculine/feminine dual active imperative"
         ]
       ]
     ],
@@ -932,7 +932,7 @@
       [
         "قدم",
         [
-          "second-person masculine/feminine past passive indicative perfective dual"
+          "second-person masculine/feminine dual past passive indicative perfective"
         ]
       ]
     ],
@@ -949,7 +949,7 @@
       [
         "قدم",
         [
-          "third-person masculine past passive indicative perfective dual"
+          "third-person masculine dual past passive indicative perfective"
         ]
       ]
     ],
@@ -1051,7 +1051,7 @@
       [
         "قدم",
         [
-          "third-person feminine past passive indicative perfective dual"
+          "third-person feminine dual past passive indicative perfective"
         ]
       ]
     ],
@@ -1159,13 +1159,13 @@
       [
         "قدم",
         [
-          "second-person masculine non-past passive indicative imperfective dual"
+          "second-person masculine dual non-past passive indicative imperfective"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine non-past passive indicative imperfective dual"
+          "second/third-person feminine dual non-past passive indicative imperfective"
         ]
       ]
     ],
@@ -1182,7 +1182,7 @@
       [
         "قدم",
         [
-          "third-person masculine non-past passive indicative imperfective dual"
+          "third-person masculine dual non-past passive indicative imperfective"
         ]
       ]
     ],
@@ -1382,25 +1382,25 @@
       [
         "قدم",
         [
-          "second-person masculine passive dual jussive"
+          "second-person masculine dual passive jussive"
         ]
       ],
       [
         "قدم",
         [
-          "second-person masculine passive subjunctive dual"
+          "second-person masculine dual passive subjunctive"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine passive dual jussive"
+          "second/third-person feminine dual passive jussive"
         ]
       ],
       [
         "قدم",
         [
-          "second/third-person feminine passive subjunctive dual"
+          "second/third-person feminine dual passive subjunctive"
         ]
       ]
     ],
@@ -1417,13 +1417,13 @@
       [
         "قدم",
         [
-          "third-person masculine passive dual jussive"
+          "third-person masculine dual passive jussive"
         ]
       ],
       [
         "قدم",
         [
-          "third-person masculine passive subjunctive dual"
+          "third-person masculine dual passive subjunctive"
         ]
       ]
     ],
@@ -1816,7 +1816,7 @@
       [
         "قدم",
         [
-          "informal indefinite singular dual triptote"
+          "informal indefinite singular/dual triptote"
         ]
       ]
     ],
@@ -1833,7 +1833,7 @@
       [
         "قدم",
         [
-          "informal definite singular dual triptote"
+          "informal definite singular/dual triptote"
         ]
       ]
     ],
@@ -1850,13 +1850,13 @@
       [
         "قدم",
         [
-          "genitive/accusative singular construct dual triptote"
+          "genitive/accusative singular/dual construct triptote"
         ]
       ],
       [
         "قدم",
         [
-          "informal singular construct dual triptote"
+          "informal singular/dual construct triptote"
         ]
       ]
     ],
@@ -1873,7 +1873,7 @@
       [
         "قدم",
         [
-          "indefinite nominative singular dual triptote"
+          "indefinite nominative singular/dual triptote"
         ]
       ]
     ],
@@ -1890,7 +1890,7 @@
       [
         "قدم",
         [
-          "definite nominative singular dual triptote"
+          "definite nominative singular/dual triptote"
         ]
       ]
     ],
@@ -1907,7 +1907,7 @@
       [
         "قدم",
         [
-          "nominative singular construct dual triptote"
+          "nominative singular/dual construct triptote"
         ]
       ]
     ],
@@ -1924,7 +1924,7 @@
       [
         "قدم",
         [
-          "indefinite genitive/accusative singular dual triptote"
+          "indefinite genitive/accusative singular/dual triptote"
         ]
       ]
     ],
@@ -1941,7 +1941,7 @@
       [
         "قدم",
         [
-          "definite genitive/accusative singular dual triptote"
+          "definite genitive/accusative singular/dual triptote"
         ]
       ]
     ],
