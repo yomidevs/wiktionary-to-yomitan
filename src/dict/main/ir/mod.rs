@@ -471,19 +471,7 @@ pub fn preprocess_main(
     preprocess_tags(edition, source, entry);
 
     // WARN: mutates entry::senses::sense::glosses
-    //
-    // Deal with "no definition" glosses, cf. https://it.wiktionary.org/wiki/cartoccio#Italian
-    // That is, glosses that are of no value, usually of the shape "Empty definition, add one at
-    // this link etc."
-    //
-    // See also: https://it.wiktionary.org/wiki/Template:Nodef
-    if edition == Edition::It {
-        for sense in &mut entry.senses {
-            sense
-                .glosses
-                .retain(|gloss| *gloss != "definizione mancante; se vuoi, aggiungila tu");
-        }
-    }
+    remove_missing_definitions(edition, entry);
 
     // WARN: mutates entry::senses and entry::senses::sense::tags
     //
@@ -550,6 +538,23 @@ pub fn preprocess_main(
                 }
             }
         }
+    }
+}
+
+/// Remove the glosses that only say that the definition is missing.
+///
+/// Cf. https://it.wiktionary.org/wiki/cartoccio#Italian
+/// Cf. https://it.wiktionary.org/wiki/Template:Nodef
+fn remove_missing_definitions(edition: Edition, entry: &mut WordEntry) {
+    let missing = match edition {
+        Edition::Fr => "Définition manquante ou à compléter. (Ajouter)",
+        Edition::It => "definizione mancante; se vuoi, aggiungila tu",
+        _ => return,
+    };
+    for sense in &mut entry.senses {
+        sense
+            .glosses
+            .retain(|gloss| gloss.trim_end_matches([' ', '.', '…']) != missing);
     }
 }
 
