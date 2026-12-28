@@ -70,7 +70,7 @@
         ]
     },
     "animacy": {
-        "merge": false,
+        "merge": true,
         "tags": [
             "inanimate",
             "animate"
@@ -80,6 +80,7 @@
         "merge": true,
         "tags": [
             "singular",
+            "dual",
             "plural"
         ]
     },
@@ -185,6 +186,11 @@
             "object-plural",
             "negative",
             "combined-form"
-        ]
+        ],
+        "precise": {
+            "infinitive": [
+                "infinitive-zu"
+            ]
+        }
     }
 }
