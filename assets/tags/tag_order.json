@@ -130,6 +130,7 @@
         "merge": true,
         "tags": [
             "active",
+            "middle",
             "passive"
         ]
     },
@@ -139,6 +140,7 @@
             "imperative",
             "indicative",
             "subjunctive",
+            "optative",
             "hortative",
             "interrogative"
         ],

@@ -90,5 +90,39 @@
         }
       ]
     }
+  ],
+  [
+    "κλαίῃ",
+    "ipa",
+    {
+      "reading": "κλαίῃ",
+      "transcriptions": [
+        {
+          "ipa": "/klǎi̯.ɛːi̯/",
+          "tags": [
+            "5ᵗʰ BCE Attic"
+          ]
+        },
+        {
+          "ipa": "/ˈklɛ.i/",
+          "tags": [
+            "4ᵗʰ CE Koine"
+          ]
+        },
+        {
+          "ipa": "/ˈkle.i/",
+          "tags": [
+            "10ᵗʰ CE Medieval",
+            "15ᵗʰ CE Constantinopolitan"
+          ]
+        },
+        {
+          "ipa": "/ˈklɛ.e̝/",
+          "tags": [
+            "1ˢᵗ CE Egyptian"
+          ]
+        }
+      ]
+    }
   ]
 ]
