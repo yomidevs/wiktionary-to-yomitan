@@ -1289,6 +1289,24 @@ fn handle_see_sense(edition: Edition, entry: &WordEntry, sense: &Sense, irs: &mu
     true
 }
 
+/// Languages that [`normalize_orthography`] changes.
+///
+/// The other languages can skip looking for lemmas to link without diacritics, since there are none.
+pub const NORMALIZED_LANGS: [Lang; 12] = [
+    Lang::Ar,
+    Lang::Fa,
+    Lang::La,
+    Lang::Ang,
+    Lang::Sga,
+    Lang::Grc,
+    Lang::Ro,
+    Lang::Id,
+    Lang::Tl,
+    Lang::Sh,
+    Lang::Uk,
+    Lang::Ru,
+];
+
 /// Normalize a word to fit Yomitan behaviour.
 ///
 /// Yomitan also looks up the scanned text without diacritics, so we save the forms without
@@ -1307,7 +1325,7 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
         '\u{064F}', '\u{0650}', '\u{0651}', '\u{0652}', '\u{0653}', '\u{0654}', '\u{0655}',
         '\u{0656}', '\u{0670}',
     ];
-    match source {
+    let normalized = match source {
         Lang::Ar | Lang::Fa => word
             .chars()
             .filter(|c| !ARABIC_DIACRITICS.contains(c))
@@ -1341,7 +1359,9 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
         }
         Lang::Uk | Lang::Ru => word.replace('\u{0301}', ""),
         _ => word.to_string(),
-    }
+    };
+    debug_assert!(normalized == word || NORMALIZED_LANGS.contains(&source));
+    normalized
 }
 
 /// Return the title of the Wiktionary page of a word, which is how we save lemmas.

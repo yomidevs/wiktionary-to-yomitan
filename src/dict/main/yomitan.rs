@@ -5,7 +5,10 @@ use crate::{
     cli::LangSpecs,
     dict::{
         main::{
-            ir::{FormMap, GlossInfo, GlossTree, LemmaInfo, LemmaMap, Tidy, normalize_orthography},
+            ir::{
+                FormMap, GlossInfo, GlossTree, LemmaInfo, LemmaMap, NORMALIZED_LANGS, Tidy,
+                normalize_orthography,
+            },
             locale::{
                 localize_etymology_string, localize_examples_string, localize_grammar_string,
             },
@@ -24,9 +27,13 @@ use crate::{
 };
 
 pub fn to_yomitan_impl(langs: LangSpecs, irs: &Tidy) -> YomitanDict {
+    let mut forms = to_yomitan_forms(langs.source, &irs.form_map);
+    if NORMALIZED_LANGS.contains(&langs.source) {
+        forms.extend(links_without_diacritics(langs.source, &irs.lemma_map));
+    }
     YomitanDict::new(
         to_yomitan_lemmas(langs.source, langs.target, &irs.lemma_map),
-        to_yomitan_forms(langs.source, &irs.form_map),
+        forms,
         vec![],
     )
 }
@@ -558,6 +565,24 @@ fn to_yomitan_forms(source: Lang, form_map: &FormMap) -> Vec<TermBankEntryForm> 
                 rule_identifiers(source, uninflected, &short_tags),
                 deinflection_definitions,
             )
+        })
+        .collect()
+}
+
+/// Link the lemmas without diacritics to the lemma, to find them if the text has no accents or, in
+/// Yomitan, different ones.
+///
+/// Ex. αγρος > ἀγρός, to find ἀγρός from αγρος and, in Yomitan, from ἀγρὸς
+fn links_without_diacritics(source: Lang, lemma_map: &LemmaMap) -> Vec<TermBankEntryForm> {
+    let lemmas: Set<_> = lemma_map.flat_iter().map(|(lemma, ..)| lemma).collect();
+    lemmas
+        .into_iter()
+        .filter_map(|lemma| {
+            let normalized = normalize_orthography(source, lemma);
+            (normalized != lemma).then(|| {
+                let link = DetailedDefinition::Inflection((lemma.to_string(), vec![]));
+                TermBankEntryForm::new(normalized, String::new(), String::new(), vec![link])
+            })
         })
         .collect()
 }
