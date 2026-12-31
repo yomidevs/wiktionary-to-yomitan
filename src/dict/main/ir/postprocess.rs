@@ -1,6 +1,9 @@
 //! Post-processing pass.
 //!
-//! Deduplicates and normalizes tags across all forms.
+//! Runs once all the entries are processed, for what needs to see all the lemmas and forms:
+//! - Add the kanji and odoriji writings (only ja-ja)
+//! - Deduplicate, merge and sort the tags of each form
+//! - Link the forms of a form to the lemma
 
 use crate::{
     Map, Set,
@@ -17,10 +20,7 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
     // This cast is only for convenience, we could match on EditionSpec variants directly.
     let edition: Edition = langs.edition.try_into().unwrap();
     if (edition, langs.source) == (Edition::Ja, Lang::Ja) {
-        let kana_to_kanji = collect_kana_to_kanji(&irs.form_map);
-        postprocess_japanese_kanji_lemmas(irs, &kana_to_kanji);
-        postprocess_japanese_kanji_forms(&mut irs.form_map, &kana_to_kanji);
-        postprocess_japanese_odoriji_lemmas(irs);
+        postprocess_japanese(irs);
         // Write ir message again after the changes.
         found_ir_message_impl(langs, irs);
     }
@@ -30,6 +30,25 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
 
     // Comes last because sorting the tags would break the "« word" part.
     link_forms_to_lemma(langs.source, irs);
+}
+
+fn postprocess_forms(form_map: &mut FormMap) {
+    for (_, _, _, _, rows) in form_map.flat_iter_mut() {
+        // Keep only unique rows and remove row subsets
+        remove_redundant_tag_rows(rows);
+
+        // Merges
+        merge_tag_rows(rows);
+
+        // Sort the tags of each row
+        for row in rows.iter_mut() {
+            let mut tags: Vec<&str> = row.tags().collect();
+            sort_tags(&mut tags);
+            *row = TagRow::from_tags(&tags);
+        }
+
+        sort_tag_rows(rows);
+    }
 }
 
 /// If a form redirects to a word that is not a lemma, but a form of one, redirect to that lemma.
@@ -88,23 +107,11 @@ fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     }
 }
 
-fn postprocess_forms(form_map: &mut FormMap) {
-    for (_, _, _, _, rows) in form_map.flat_iter_mut() {
-        // Keep only unique rows and remove row subsets
-        remove_redundant_tag_rows(rows);
-
-        // Merges
-        merge_tag_rows(rows);
-
-        // Sort the tags of each row
-        for row in rows.iter_mut() {
-            let mut tags: Vec<&str> = row.tags().collect();
-            sort_tags(&mut tags);
-            *row = TagRow::from_tags(&tags);
-        }
-
-        sort_tag_rows(rows);
-    }
+fn postprocess_japanese(irs: &mut Tidy) {
+    let kana_to_kanji = collect_kana_to_kanji(&irs.form_map);
+    postprocess_japanese_kanji_lemmas(irs, &kana_to_kanji);
+    postprocess_japanese_kanji_forms(&mut irs.form_map, &kana_to_kanji);
+    postprocess_japanese_odoriji_lemmas(irs);
 }
 
 fn is_kana_to_kanji_row(row: &TagRow) -> bool {
