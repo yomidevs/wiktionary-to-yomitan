@@ -13,16 +13,6 @@ use crate::{
 };
 
 pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
-    // Check for form redirects A > B where B does not have a lemma, to remove bloat.
-    // This can happen when:
-    // 1. A form redirects to another form that's not registered as a lemma
-    // 2. Data inconsistencies in the source dictionary
-    //
-    // Caveats:
-    // 1. People using multiple dictionaries, where B as a lemma in another dict.
-    // 2. A > B > C and C has a lemma (to test)
-    // check_orphaned_redirects(irs);
-
     // SAFETY: for the main dictionary, EditionSpec is always of the One variant.
     // This cast is only for convenience, we could match on EditionSpec variants directly.
     let edition: Edition = langs.edition.try_into().unwrap();
@@ -47,8 +37,9 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
 /// Ex. καθορισμένη > καθορισμένος > καθορίζω becomes καθορισμένη > καθορίζω.
 ///
 /// Those words have no lemma because we skip the entries that only describe another word
-/// ("participle of..."). Without this, their forms show nothing: Yomitan only follows one redirect,
-/// and the other formats drop the forms without a lemma.
+/// ("participle of..."), but they can have their own table: a participle comes from a verb, and
+/// declines like an adjective. Without this, the forms in that table show nothing: Yomitan only
+/// follows one redirect, and the other formats drop the forms without a lemma.
 ///
 /// The word is kept in the tags (feminine singular « καθορισμένος), written like Yomitan writes
 /// several steps. Otherwise nejsem (I am not) > nebýt > být would look like "I am".
@@ -58,8 +49,6 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
 ///
 /// NOTE: the link can be wrong if unrelated words share the word in between, mostly in ja-ja:
 /// 申す (to say) > もうす > 帽子 (hat).
-///
-/// TODO: clear previous discussions about this topic in the codebase
 fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     let lemmas: Set<_> = irs.lemma_map.0.keys().map(|k| k.lemma.as_str()).collect();
     let forms = &mut irs.form_map.0;
@@ -97,29 +86,6 @@ fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     for (key, value) in new_forms.0 {
         forms.entry(key).or_insert(value);
     }
-}
-
-// For now, only diagnostic.
-#[allow(unused)]
-fn check_orphaned_redirects(irs: &mut Tidy) {
-    let mut orphaned_count = 0;
-    let total = irs.form_map.len();
-
-    let lemmas_found: Set<_> = irs
-        .lemma_map
-        .0
-        .iter()
-        .map(|(key, _)| key.lemma.as_str())
-        .collect();
-
-    for (uninfl, _, _, _, _) in irs.form_map.flat_iter() {
-        if !lemmas_found.contains(uninfl) {
-            // tracing::debug!("{:?} does not exist as lemma", uninfl);
-            orphaned_count += 1;
-        }
-    }
-
-    tracing::error!("{orphaned_count} orphaned_count from {total}");
 }
 
 fn postprocess_forms(form_map: &mut FormMap) {

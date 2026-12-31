@@ -475,33 +475,13 @@ pub fn preprocess_main(
 
     // WARN: mutates entry::senses and entry::senses::sense::tags
     //
-    // What if the current word is an inflection but *also* has an inflection table?
+    // Deleting the senses that only describe another word reduces clutter and forces the redirect.
+    // If the word also has a table, its forms are linked in `link_forms_to_lemma`.
     // https://el.wiktionary.org/wiki/ψηφίσας
-    //
-    // That is, imagine participle A comes from verb B, but A is treated as an adjective, so
-    // it has a declension table. If we are not careful, every word C in the table that is a form
-    // of A will not appear in the dictionary!
-    //
-    // It does not happen in English, but bear with this fake example:
-    // * C = runnings < A = running < B = run
-    // then, by saying that A is just a form of B, we will remove the sense, and the entry won't be
-    // added to lemmas because there are no senses at all. All the information in the declension
-    // table saying C < A will yield no results. Effectively, hovering over C in yomitan will show
-    // nothing. Not ideal.
-    //
-    // There are two choices, make C point to B, or keep A as a non-lemma. We opt for the latter,
-    // checking that there are no non-trivial forms (C) in WordEntry. Only then we can safely delete
-    // the sense.
-    //
-    // Note that deleting senses is a good decision overall: it reduces clutter and forces the
-    // redirect. One just has to be careful about when to do it
-    //
-    let may_drop_sense = !opts.experimental || entry.non_trivial_forms().next().is_none();
-
     let old_senses = std::mem::take(&mut entry.senses);
     let mut senses_without_inflections = Vec::new();
     for mut sense in old_senses {
-        if may_drop_sense && handle_inflection_sense(edition, source, entry, &sense, irs) {
+        if handle_inflection_sense(edition, source, entry, &sense, irs) {
             // handled as inflection
             continue;
         }
@@ -715,12 +695,7 @@ fn process_alt_forms(entry: &WordEntry, irs: &mut Tidy) {
 #[expect(clippy::single_match)]
 fn process_no_gloss(edition: Edition, entry: &WordEntry, irs: &mut Tidy) {
     match edition {
-        // Unfortunately we are in the same A from B, B from C situation discussed in
-        // preprocess_entry. There is no easy solution for adding the lemma back because at
-        // this point the gloss has been deleted. Maybe reconsider the original approach of
-        // deleting glosses, and mark them somehow as "inflection-only".
-        //
-        // At any rate, this will still add useful redirections.
+        // The forms of the participle are linked in `link_forms_to_lemma`.
         Edition::El => {
             if entry.is_participle()
                 && let Some(form_of) = entry.form_of.first()
