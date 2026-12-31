@@ -543,7 +543,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
     for form in entry.non_trivial_forms() {
         debug_assert_ne!(form.form, entry.word);
 
-        if should_break_at_finish_forms(edition, source, form) {
+        if should_break_at_finnish_forms(edition, source, form) {
             break;
         }
 
@@ -568,7 +568,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
     }
 }
 
-// This requires knowledge of witktionary table structures, the edition language and Yomitan.
+// This requires knowledge of wiktionary table structures, the edition language and Yomitan.
 // The point being to skip unnecessary forms because either:
 // - They are already included in a shorter form which is equally useful
 //   Ex. if we have the fr "arrive", don't add "j'arrive"
@@ -625,7 +625,7 @@ fn should_skip_form(edition: Edition, source: Lang, entry: &WordEntry, form: &Fo
         }
         (Edition::En, Lang::Fi) => {
             // Bloated, remove anything non-essential
-            // For the reasoning behind possessive, see. should_break_at_finish_forms
+            // For the reasoning behind possessive, see. should_break_at_finnish_forms
             //
             // Possessive forms come tagged either "possessive" or, since the tables now
             // expose the number of the possessum, "singular-possessive"/"plural-possessive".
@@ -661,7 +661,7 @@ fn is_japanese_romanization(form: &str) -> bool {
 // There are simply too many forms, so we prune the less used (possessive).
 //
 // https://uusikielemme.fi/finnish-grammar/possessive-suffixes-possessiivisuffiksit#one
-fn should_break_at_finish_forms(edition: Edition, source: Lang, form: &Form) -> bool {
+fn should_break_at_finnish_forms(edition: Edition, source: Lang, form: &Form) -> bool {
     if matches!((edition, source), (Edition::En, Lang::Fi)) {
         // HACK: 1. For tables that parse the title
         // https://kaikki.org/dictionary/Finnish/meaning/p/p%C3%A4/p%C3%A4%C3%A4.html

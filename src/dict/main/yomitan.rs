@@ -276,7 +276,7 @@ fn push_gloss_nodes(
         return;
     };
 
-    // We dont want tags from the parent appearing again in the children
+    // We don't want tags from the parent appearing again in the children
     let mut new_common_short_tags_found = minimal_tags;
     new_common_short_tags_found.extend_from_slice(common_short_tags_found);
 

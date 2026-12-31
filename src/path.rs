@@ -165,7 +165,7 @@ impl PathManager {
     /// Example: `data/dict/el/el/main/`
     /// Example: `data/dict/el/el/glossary/`
     //
-    // TODO: make this depend on WriterFromat?
+    // TODO: make this depend on WriterFormat?
     fn dir_stage(&self) -> PathBuf {
         let dir_stage = self.dir_dict().join(self.dict_ty.to_string());
 
