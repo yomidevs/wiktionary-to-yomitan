@@ -10,5 +10,29 @@
         }
       ]
     }
+  ],
+  [
+    "καθορίζω",
+    "ipa",
+    {
+      "reading": "καθορίζω",
+      "transcriptions": [
+        {
+          "ipa": "/ka.θoˈɾi.zo/"
+        }
+      ]
+    }
+  ],
+  [
+    "καθορισμένος",
+    "ipa",
+    {
+      "reading": "καθορισμένος",
+      "transcriptions": [
+        {
+          "ipa": "/ka.θo.ɾiˈzme.nos/"
+        }
+      ]
+    }
   ]
 ]

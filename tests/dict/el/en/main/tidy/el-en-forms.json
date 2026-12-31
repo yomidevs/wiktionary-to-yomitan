@@ -428,5 +428,799 @@
         ]
       ]
     }
+  },
+  "καθορίζω": {
+    "καθόρισα": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular past active indicative perfective"
+        ]
+      ]
+    },
+    "καθορίζομαι": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσω": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθοριστώ": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθώ": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future passive indicative perfective",
+          "first-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζεις": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσεις": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζεσαι": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστείς": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθείς": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζει": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσει": {
+      "verb": [
+        "extracted",
+        [
+          "active infinitive-aorist",
+          "third-person singular active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζεται": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστεί": {
+      "verb": [
+        "extracted",
+        [
+          "passive infinitive-aorist",
+          "third-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθεί": {
+      "verb": [
+        "extracted",
+        [
+          "passive infinitive-aorist",
+          "third-person singular passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζουμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίζομε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present active indicative imperfective rare"
+        ]
+      ]
+    },
+    "καθορίσουμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίσομε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural active indicative perfective rare dependent"
+        ]
+      ]
+    },
+    "καθοριζόμαστε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural present passive indicative imperfective",
+          "informal first-person plural imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστούμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθούμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζετε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural active imperative imperfective",
+          "second-person plural present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσετε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζεστε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural passive imperative imperfective",
+          "second-person plural present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζόσαστε": {
+      "verb": [
+        "extracted",
+        [
+          "informal second-person plural imperfect passive indicative imperfective",
+          "second-person plural present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστείτε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural passive imperative perfective",
+          "second-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθείτε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural passive imperative perfective",
+          "second-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζουν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίζουνε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσουν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίσουνε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural active indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορίζονται": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural present passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστούν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθοριστούνε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθούν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθορισθούνε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural passive indicative perfective dependent"
+        ]
+      ]
+    },
+    "καθόριζα": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζόμουν": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζόμουνα": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίστηκα": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσθηκα": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθόριζες": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθόρισες": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular past active indicative perfective"
+        ]
+      ]
+    },
+    "καθοριζόσουν": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζόσουνα": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίστηκες": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσθηκες": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθόριζε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular active imperative imperfective",
+          "third-person singular imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθόρισε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular active imperative perfective",
+          "third-person singular past active indicative perfective"
+        ]
+      ]
+    },
+    "καθοριζόταν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζότανε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίστηκε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσθηκε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person singular past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίζαμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσαμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural past active indicative perfective"
+        ]
+      ]
+    },
+    "καθοριζόμασταν": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστήκαμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορισθήκαμε": {
+      "verb": [
+        "extracted",
+        [
+          "first-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίζατε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίσατε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural past active indicative perfective"
+        ]
+      ]
+    },
+    "καθοριζόσασταν": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριστήκατε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορισθήκατε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθόριζαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίζαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίζανε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect active indicative imperfective"
+        ]
+      ]
+    },
+    "καθόρισαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past active indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past active indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσανε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past active indicative perfective"
+        ]
+      ]
+    },
+    "καθορίζονταν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθοριζόντουσαν": {
+      "verb": [
+        "extracted",
+        [
+          "informal third-person plural imperfect passive indicative imperfective"
+        ]
+      ]
+    },
+    "καθορίστηκαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθοριστήκαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθοριστήκανε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσθηκαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορισθήκαν": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορισθήκανε": {
+      "verb": [
+        "extracted",
+        [
+          "third-person plural past passive indicative perfective"
+        ]
+      ]
+    },
+    "θα καθορίζω": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future active indicative imperfective progressive"
+        ]
+      ]
+    },
+    "θα καθορίσω": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future active indicative perfective"
+        ]
+      ]
+    },
+    "θα καθορίζομαι": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future passive indicative imperfective continuative"
+        ]
+      ]
+    },
+    "θα καθοριστώ": {
+      "verb": [
+        "extracted",
+        [
+          "first-person singular future passive indicative perfective"
+        ]
+      ]
+    },
+    "καθορίσου": {
+      "verb": [
+        "extracted",
+        [
+          "second-person singular passive imperative perfective"
+        ]
+      ]
+    },
+    "καθορίστε": {
+      "verb": [
+        "extracted",
+        [
+          "second-person plural active imperative perfective"
+        ]
+      ]
+    },
+    "καθορίζοντας": {
+      "verb": [
+        "extracted",
+        [
+          "present active participle"
+        ]
+      ]
+    },
+    "έχοντας καθορίσει": {
+      "verb": [
+        "extracted",
+        [
+          "past active participle"
+        ]
+      ]
+    },
+    "καθορισμένος": {
+      "verb": [
+        "extracted",
+        [
+          "masculine perfect passive participle",
+          "past passive participle"
+        ]
+      ]
+    }
+  },
+  "καθορισμένος": {
+    "καθορισμένη": {
+      "verb": [
+        "extracted",
+        [
+          "nominative/accusative/vocative feminine singular"
+        ]
+      ]
+    },
+    "καθορισμένο": {
+      "verb": [
+        "extracted",
+        [
+          "accusative masculine singular",
+          "nominative/accusative/vocative neuter singular"
+        ]
+      ]
+    },
+    "καθορισμένοι": {
+      "verb": [
+        "extracted",
+        [
+          "nominative/vocative masculine plural"
+        ]
+      ]
+    },
+    "καθορισμένες": {
+      "verb": [
+        "extracted",
+        [
+          "nominative/accusative/vocative feminine plural"
+        ]
+      ]
+    },
+    "καθορισμένα": {
+      "verb": [
+        "extracted",
+        [
+          "nominative/accusative/vocative neuter plural"
+        ]
+      ]
+    },
+    "καθορισμένου": {
+      "verb": [
+        "extracted",
+        [
+          "genitive masculine/neuter singular"
+        ]
+      ]
+    },
+    "καθορισμένης": {
+      "verb": [
+        "extracted",
+        [
+          "genitive feminine singular"
+        ]
+      ]
+    },
+    "καθορισμένων": {
+      "verb": [
+        "extracted",
+        [
+          "genitive masculine/feminine/neuter plural"
+        ]
+      ]
+    },
+    "καθορισμένους": {
+      "verb": [
+        "extracted",
+        [
+          "accusative masculine plural"
+        ]
+      ]
+    },
+    "καθορισμένε": {
+      "verb": [
+        "extracted",
+        [
+          "vocative masculine singular"
+        ]
+      ]
+    }
   }
 }
