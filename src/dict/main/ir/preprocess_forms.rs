@@ -152,7 +152,7 @@ fn preprocess_verb_forms_es_es(entry: &mut WordEntry) {
     });
 }
 
-// This function is made based on preprocess_forms_de_de. See that function for more details.
+// This function is made based on preprocess_verb_forms_de_de. See that function for more details.
 fn preprocess_verb_forms_fr_fr(entry: &mut WordEntry) {
     const PRONOUNS: &[&str] = &["je ", "tu ", "il/elle/on ", "nous ", "vous ", "ils/elles "];
     strip_prefixes(entry, PRONOUNS);

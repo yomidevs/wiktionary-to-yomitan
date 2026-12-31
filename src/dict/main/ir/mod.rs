@@ -1105,25 +1105,13 @@ fn handle_inflection_sense(
     }
 }
 
-// (This comment talks about the Italian edition since it was the first implementation)
+// The most generic way of dealing with inflections: it only needs one "form_of" at sense level.
+//
+// Kaikki splits the entries by etymology and part of speech, so the glosses of a noun and a verb
+// with the same spelling (ex. "cura" in Italian) are not mixed. Therefore, if there is a "form_of",
+// every gloss is about the inflection.
 //
 // Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
-//
-// This is the most generic way of dealing with inflection, but assumes that the
-// edition is parsed by kaikki with "form_of" at sense level. It could be extended to
-// other languages.
-//
-// Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
-// are guaranteed that if we find an inflection, all the glosses are variations of that
-// inflection.
-// This means that a word like "cura", that both in Spanish and Italian is both a verb
-// and a noun, will not have the glosses intermingled: we will only find glosses for
-// the verb in the verb "etymology", and similarly for the noun.
-// Therefore, we can safely assume that, if we have a form_of, every gloss is an
-// explanation about the inflection, and that the only condition we really care about,
-// is the presence of a "form_of".
-//
-// Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
 // Cf. https://it.wiktionary.org/wiki/ceni#Italiano
 fn handle_inflection_sense_generic(
     source: Lang,
@@ -1346,7 +1334,7 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
 /// Yomitan looks up the lemma of a form exactly as we write it, without normalizing it.
 ///
 /// This is a simple version of the rules of [Wiktionary] (`strip_diacritics`): not 100%
-/// accurate, but better than the plain [`normalize_orthography`] that we used before.
+/// accurate, but better than the plain [`normalize_orthography`].
 /// Kaikki has this title in the `links` of a sense, but only for the English edition.
 ///
 /// [Wiktionary]: https://en.wiktionary.org/wiki/Module:languages/data/2
