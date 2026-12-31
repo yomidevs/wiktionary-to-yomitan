@@ -17,7 +17,7 @@ pub fn is_valid_rule(lang: Lang, rule: &str) -> bool {
         Lang::Ga => matches!(rule, "adj" | "adv" | "n" | "np" | "ns" | "v" | "v_phr"),
         Lang::Grc => matches!(rule, "adj" | "n" | "v"),
         Lang::Ja => matches!(rule, "-く" | "-た" | "-て" | "-なさい" | "-ば" | "-ます" | "-ません" | "-ゃ" | "-ん" | "adj-i" | "v" | "v1" | "v1d" | "v1p" | "v5" | "v5d" | "v5s" | "v5sp" | "v5ss" | "vk" | "vs" | "vz"),
-        Lang::Ko => matches!(rule, "adj" | "do" | "euo" | "euob" | "eusi" | "f" | "ida" | "jab" | "jao" | "jaob" | "p" | "sab" | "sao" | "saob" | "v"),
+        Lang::Ko => matches!(rule, "adj" | "do" | "euo" | "euob" | "eusi" | "f" | "ida" | "jab" | "jao" | "jaob" | "n" | "p" | "pn" | "sab" | "sao" | "saob" | "v"),
         Lang::La => matches!(rule, "adj" | "adj12" | "adj3" | "adv" | "n" | "n1" | "n1p" | "n1s" | "n2" | "n2p" | "n2s" | "n3" | "n3p" | "n3s" | "n4" | "n4p" | "n4s" | "n5" | "n5p" | "n5s" | "np" | "ns" | "v"),
         Lang::Sq => matches!(rule, "adj" | "adv" | "n" | "np" | "ns" | "v"),
         Lang::Uk => matches!(rule, "adj" | "adv" | "n" | "num" | "pron" | "v"),
