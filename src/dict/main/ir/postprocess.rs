@@ -20,7 +20,7 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
     // This cast is only for convenience, we could match on EditionSpec variants directly.
     let edition: Edition = langs.edition.try_into().unwrap();
     if (edition, langs.source) == (Edition::Ja, Lang::Ja) {
-        postprocess_japanese(irs);
+        postprocess_ja_ja(irs);
         // Write ir message again after the changes.
         found_ir_message_impl(langs, irs);
     }
@@ -107,11 +107,11 @@ fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     }
 }
 
-fn postprocess_japanese(irs: &mut Tidy) {
+fn postprocess_ja_ja(irs: &mut Tidy) {
     let kana_to_kanji = collect_kana_to_kanji(&irs.form_map);
-    postprocess_japanese_kanji_lemmas(irs, &kana_to_kanji);
-    postprocess_japanese_kanji_forms(&mut irs.form_map, &kana_to_kanji);
-    postprocess_japanese_odoriji_lemmas(irs);
+    postprocess_kanji_lemmas_ja_ja(irs, &kana_to_kanji);
+    postprocess_kanji_forms_ja_ja(&mut irs.form_map, &kana_to_kanji);
+    postprocess_odoriji_lemmas_ja_ja(irs);
 }
 
 fn is_kana_to_kanji_row(row: &TagRow) -> bool {
@@ -143,7 +143,7 @@ fn collect_kana_to_kanji(form_map: &FormMap) -> Map<String, Vec<String>> {
     map
 }
 
-fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String, Vec<String>>) {
+fn postprocess_kanji_lemmas_ja_ja(irs: &mut Tidy, kana_to_kanji: &Map<String, Vec<String>>) {
     let mut new_lemmas = LemmaMap::default();
     for (lemma, _, pos, info) in irs.lemma_map.flat_iter() {
         let Some(kanji_writings) = kana_to_kanji.get(lemma) else {
@@ -205,10 +205,7 @@ fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String,
     );
 }
 
-fn postprocess_japanese_kanji_forms(
-    form_map: &mut FormMap,
-    kana_to_kanji: &Map<String, Vec<String>>,
-) {
+fn postprocess_kanji_forms_ja_ja(form_map: &mut FormMap, kana_to_kanji: &Map<String, Vec<String>>) {
     // Step 1: Collect conjugated kana forms: kana_root -> Vec<(conjugated_kana, pos, rows)>
     // uninflected=kana, inflected=conjugated_kana
     let mut kana_conjugations: Map<String, Vec<(String, String, Vec<TagRow>)>> = Map::default();
@@ -297,7 +294,7 @@ fn replace_kana_prefix_with_kanji(
     }
 }
 
-fn postprocess_japanese_odoriji_lemmas(irs: &mut Tidy) {
+fn postprocess_odoriji_lemmas_ja_ja(irs: &mut Tidy) {
     let lemmas: Set<&str> = irs
         .lemma_map
         .0

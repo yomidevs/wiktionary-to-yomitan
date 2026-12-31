@@ -543,7 +543,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
     for form in entry.non_trivial_forms() {
         debug_assert_ne!(form.form, entry.word);
 
-        if should_break_at_finnish_forms(edition, source, form) {
+        if should_break_at_forms_fi_en(edition, source, form) {
             break;
         }
 
@@ -625,7 +625,7 @@ fn should_skip_form(edition: Edition, source: Lang, entry: &WordEntry, form: &Fo
         }
         (Edition::En, Lang::Fi) => {
             // Bloated, remove anything non-essential
-            // For the reasoning behind possessive, see. should_break_at_finnish_forms
+            // For the reasoning behind possessive, see. should_break_at_forms_fi_en
             //
             // Possessive forms come tagged either "possessive" or, since the tables now
             // expose the number of the possessum, "singular-possessive"/"plural-possessive".
@@ -661,7 +661,7 @@ fn is_japanese_romanization(form: &str) -> bool {
 // There are simply too many forms, so we prune the less used (possessive).
 //
 // https://uusikielemme.fi/finnish-grammar/possessive-suffixes-possessiivisuffiksit#one
-fn should_break_at_finnish_forms(edition: Edition, source: Lang, form: &Form) -> bool {
+fn should_break_at_forms_fi_en(edition: Edition, source: Lang, form: &Form) -> bool {
     if matches!((edition, source), (Edition::En, Lang::Fi)) {
         // HACK: 1. For tables that parse the title
         // https://kaikki.org/dictionary/Finnish/meaning/p/p%C3%A4/p%C3%A4%C3%A4.html
@@ -723,7 +723,7 @@ fn process_no_gloss(edition: Edition, entry: &WordEntry, irs: &mut Tidy) {
 // It is relatively rare (since extra readings are rare), and as such, it has low priority.
 pub fn get_reading(edition: Edition, source: Lang, entry: &WordEntry) -> Option<String> {
     match (edition, source) {
-        (Edition::En | Edition::Zh, Lang::Ja) => get_japanese_reading(entry),
+        (Edition::En | Edition::Zh, Lang::Ja) => get_reading_ja(entry),
         (Edition::En, Lang::Fa) => entry.romanization_form().map(|f| f.form.clone()),
         (Edition::Ja, _) => entry.transliteration_form().map(|f| {
             f.form
@@ -754,7 +754,7 @@ fn get_canonical_word(source: Lang, entry: &WordEntry) -> Option<String> {
 // TODO: work with this to return a &str
 //
 // Does not support multiple readings
-fn get_japanese_reading(entry: &WordEntry) -> Option<String> {
+fn get_reading_ja(entry: &WordEntry) -> Option<String> {
     // The original parses head_templates directly (which probably deserves a PR to
     // wiktextract), although imo pronunciation templates should have been better.
     // There is no pronunciation template info in en-wiktextract, and while I think that
