@@ -243,5 +243,20 @@
         }
       ]
     }
+  },
+  "καθορίζω": {
+    "": {
+      "verb": [
+        {
+          "gloss_tree": {
+            "to determine, stipulate": {}
+          },
+          "etymology_text": "Learnedly, from Hellenistic Koine Greek καθορίζω (kathorízō). By surface analysis, καθ- (of κατα- (kata-, “thoroughly”) + ορίζω (orízo, “define”), the καθ- being harmonized with the old rough breathing of ὁρίζω (horízō).",
+          "head_info_text": "καθορίζω • (kathorízo)\nκαθορίζω • (kathorízo) (past καθόρισα, passive καθορίζομαι)",
+          "wlink": "https://en.wiktionary.org/wiki/καθορίζω#Greek",
+          "klink": "https://kaikki.org/dictionary/Greek/meaning/κ/κα/καθορίζω.html"
+        }
+      ]
+    }
   }
 }

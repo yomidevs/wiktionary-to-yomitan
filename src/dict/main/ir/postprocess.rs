@@ -5,7 +5,7 @@
 use crate::{
     Map, Set,
     cli::LangSpecs,
-    dict::main::ir::{FormMap, FormSource, LemmaMap, Tidy, found_ir_message_impl},
+    dict::main::ir::{FormMap, FormSource, LemmaMap, Tidy, found_ir_message_impl, page_title},
     lang::{Edition, Lang},
     models::kaikki::TagRow,
     tags::{merge_tag_rows, remove_redundant_tag_rows, sort_tag_rows, sort_tags},
@@ -35,8 +35,68 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
         found_ir_message_impl(langs, irs);
     }
 
-    // Comes last in case some other postprocessing logic added redundant rows.
+    // Comes after the rest in case some other postprocessing logic added redundant rows.
     postprocess_forms(&mut irs.form_map);
+
+    // Comes last because sorting the tags would break the "« word" part.
+    link_forms_to_lemma(langs.source, irs);
+}
+
+/// If a form redirects to a word that is not a lemma, but a form of one, redirect to that lemma.
+///
+/// Ex. καθορισμένη > καθορισμένος > καθορίζω becomes καθορισμένη > καθορίζω.
+///
+/// Those words have no lemma because we skip the entries that only describe another word
+/// ("participle of..."). Without this, their forms show nothing: Yomitan only follows one redirect,
+/// and the other formats drop the forms without a lemma.
+///
+/// The word is kept in the tags (feminine singular « καθορισμένος), written like Yomitan writes
+/// several steps. Otherwise nejsem (I am not) > nebýt > být would look like "I am".
+///
+/// If the word is not a form of any lemma, the redirect stays as it is: the word may be a lemma in
+/// another dictionary.
+///
+/// NOTE: the link can be wrong if unrelated words share the word in between, mostly in ja-ja:
+/// 申す (to say) > もうす > 帽子 (hat).
+///
+/// TODO: clear previous discussions about this topic in the codebase
+fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
+    let lemmas: Set<_> = irs.lemma_map.0.keys().map(|k| k.lemma.as_str()).collect();
+    let forms = &mut irs.form_map.0;
+
+    // The words that are not lemmas (καθορισμένος), with their lemmas (καθορίζω)
+    let mut parents: Map<String, Set<String>> = Map::default();
+    for key in forms.keys() {
+        if !lemmas.contains(key.uninflected.as_str()) {
+            parents.entry(key.uninflected.clone()).or_default();
+        }
+    }
+    for key in forms.keys() {
+        if lemmas.contains(key.uninflected.as_str())
+            && let Some(found) = parents.get_mut(&page_title(source, &key.inflected))
+        {
+            found.insert(key.uninflected.clone());
+        }
+    }
+    parents.retain(|_, found| !found.is_empty());
+
+    let to_link: Vec<_> = forms
+        .extract_if(.., |key, _| parents.contains_key(&key.uninflected))
+        .collect();
+    let mut new_forms = FormMap::default();
+    for (key, (_, mut rows)) in to_link {
+        for row in &mut rows {
+            *row = TagRow::new(format!("{} « {}", row.as_str(), key.uninflected));
+        }
+        for lemma in &parents[&key.uninflected] {
+            let (pos, rows) = (key.pos.long(), rows.clone());
+            new_forms.insert(lemma, &key.inflected, pos, FormSource::PostProcessed, rows);
+        }
+    }
+    // Keep the forms that already redirect to the lemma as they are
+    for (key, value) in new_forms.0 {
+        forms.entry(key).or_insert(value);
+    }
 }
 
 // For now, only diagnostic.
