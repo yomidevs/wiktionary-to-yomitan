@@ -315,14 +315,12 @@
           "transliteration"
         ]
       ]
-    }
-  },
-  "はやく": {
+    },
     "速く": {
       "character": [
-        "inflection",
+        "postprocessed",
         [
-          "redirected from 速く"
+          "redirected from 速く « はやく"
         ]
       ]
     }

@@ -449,232 +449,230 @@
           "imperfective negative"
         ]
       ]
-    }
-  },
-  "nebýt": {
+    },
     "nejsoucí": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "active participle adjectival"
+          "active participle adjectival « nebýt"
         ]
       ]
     },
     "nebyvší": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "active participle adjectival"
+          "active participle adjectival « nebýt"
         ]
       ]
     },
     "nejsem": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "first-person singular present indicative"
+          "first-person singular present indicative « nebýt"
         ]
       ]
     },
     "nejsme": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "first-person plural present indicative"
+          "first-person plural present indicative « nebýt"
         ]
       ]
     },
     "nebuďme": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "first-person plural present imperative"
+          "first-person plural present imperative « nebýt"
         ]
       ]
     },
     "nejsi": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person singular present indicative"
+          "second-person singular present indicative « nebýt"
         ]
       ]
     },
     "nejste": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person plural present indicative"
+          "second-person plural present indicative « nebýt"
         ]
       ]
     },
     "nebuď": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person singular present imperative"
+          "second-person singular present imperative « nebýt"
         ]
       ]
     },
     "nebuďte": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person plural present imperative"
+          "second-person plural present imperative « nebýt"
         ]
       ]
     },
     "není": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "third-person singular present indicative"
+          "third-person singular present indicative « nebýt"
         ]
       ]
     },
     "nejsou": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "third-person plural present indicative"
+          "third-person plural present indicative « nebýt"
         ]
       ]
     },
     "nebudu": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "first-person singular"
+          "first-person singular « nebýt"
         ]
       ]
     },
     "nebudeme": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "first-person plural"
+          "first-person plural « nebýt"
         ]
       ]
     },
     "nebudeš": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person singular"
+          "second-person singular « nebýt"
         ]
       ]
     },
     "nebudete": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "second-person plural"
+          "second-person plural « nebýt"
         ]
       ]
     },
     "nebude": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "third-person singular"
+          "third-person singular « nebýt"
         ]
       ]
     },
     "nebudou": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "third-person plural"
+          "third-person plural « nebýt"
         ]
       ]
     },
     "nebyl": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "masculine inanimate/animate singular past participle"
+          "masculine inanimate/animate singular past participle « nebýt"
         ]
       ]
     },
     "nebyli": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "masculine animate plural past participle"
+          "masculine animate plural past participle « nebýt"
         ]
       ]
     },
     "nebyly": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "feminine plural past participle",
-          "masculine inanimate plural past participle"
+          "feminine plural past participle « nebýt",
+          "masculine inanimate plural past participle « nebýt"
         ]
       ]
     },
     "nebyla": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "feminine singular past participle",
-          "neuter plural past participle"
+          "feminine singular past participle « nebýt",
+          "neuter plural past participle « nebýt"
         ]
       ]
     },
     "nebylo": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "neuter singular past active participle"
+          "neuter singular past active participle « nebýt"
         ]
       ]
     },
     "nejsa": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "masculine singular present transgressive"
+          "masculine singular present transgressive « nebýt"
         ]
       ]
     },
     "nebyv": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "masculine singular past transgressive"
+          "masculine singular past transgressive « nebýt"
         ]
       ]
     },
     "nejsouc": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "feminine/neuter singular present transgressive"
+          "feminine/neuter singular present transgressive « nebýt"
         ]
       ]
     },
     "nebyvši": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "feminine/neuter singular past transgressive"
+          "feminine/neuter singular past transgressive « nebýt"
         ]
       ]
     },
     "nejsouce": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "plural present transgressive"
+          "plural present transgressive « nebýt"
         ]
       ]
     },
     "nebyvše": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "plural past transgressive"
+          "plural past transgressive « nebýt"
         ]
       ]
     }

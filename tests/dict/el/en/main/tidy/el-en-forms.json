@@ -1138,87 +1138,85 @@
           "past passive participle"
         ]
       ]
-    }
-  },
-  "καθορισμένος": {
+    },
     "καθορισμένη": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "nominative/accusative/vocative feminine singular"
+          "nominative/accusative/vocative feminine singular « καθορισμένος"
         ]
       ]
     },
     "καθορισμένο": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "accusative masculine singular",
-          "nominative/accusative/vocative neuter singular"
+          "accusative masculine singular « καθορισμένος",
+          "nominative/accusative/vocative neuter singular « καθορισμένος"
         ]
       ]
     },
     "καθορισμένοι": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "nominative/vocative masculine plural"
+          "nominative/vocative masculine plural « καθορισμένος"
         ]
       ]
     },
     "καθορισμένες": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "nominative/accusative/vocative feminine plural"
+          "nominative/accusative/vocative feminine plural « καθορισμένος"
         ]
       ]
     },
     "καθορισμένα": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "nominative/accusative/vocative neuter plural"
+          "nominative/accusative/vocative neuter plural « καθορισμένος"
         ]
       ]
     },
     "καθορισμένου": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "genitive masculine/neuter singular"
+          "genitive masculine/neuter singular « καθορισμένος"
         ]
       ]
     },
     "καθορισμένης": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "genitive feminine singular"
+          "genitive feminine singular « καθορισμένος"
         ]
       ]
     },
     "καθορισμένων": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "genitive masculine/feminine/neuter plural"
+          "genitive masculine/feminine/neuter plural « καθορισμένος"
         ]
       ]
     },
     "καθορισμένους": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "accusative masculine plural"
+          "accusative masculine plural « καθορισμένος"
         ]
       ]
     },
     "καθορισμένε": {
       "verb": [
-        "extracted",
+        "postprocessed",
         [
-          "vocative masculine singular"
+          "vocative masculine singular « καθορισμένος"
         ]
       ]
     }
