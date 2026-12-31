@@ -475,33 +475,13 @@ pub fn preprocess_main(
 
     // WARN: mutates entry::senses and entry::senses::sense::tags
     //
-    // What if the current word is an inflection but *also* has an inflection table?
+    // Deleting the senses that only describe another word reduces clutter and forces the redirect.
+    // If the word also has a table, its forms are linked in `link_forms_to_lemma`.
     // https://el.wiktionary.org/wiki/ψηφίσας
-    //
-    // That is, imagine participle A comes from verb B, but A is treated as an adjective, so
-    // it has a declension table. If we are not careful, every word C in the table that is a form
-    // of A will not appear in the dictionary!
-    //
-    // It does not happen in English, but bear with this fake example:
-    // * C = runnings < A = running < B = run
-    // then, by saying that A is just a form of B, we will remove the sense, and the entry won't be
-    // added to lemmas because there are no senses at all. All the information in the declension
-    // table saying C < A will yield no results. Effectively, hovering over C in yomitan will show
-    // nothing. Not ideal.
-    //
-    // There are two choices, make C point to B, or keep A as a non-lemma. We opt for the latter,
-    // checking that there are no non-trivial forms (C) in WordEntry. Only then we can safely delete
-    // the sense.
-    //
-    // Note that deleting senses is a good decision overall: it reduces clutter and forces the
-    // redirect. One just has to be careful about when to do it
-    //
-    let may_drop_sense = !opts.experimental || entry.non_trivial_forms().next().is_none();
-
     let old_senses = std::mem::take(&mut entry.senses);
     let mut senses_without_inflections = Vec::new();
     for mut sense in old_senses {
-        if may_drop_sense && handle_inflection_sense(edition, source, entry, &sense, irs) {
+        if handle_inflection_sense(edition, source, entry, &sense, irs) {
             // handled as inflection
             continue;
         }
@@ -563,7 +543,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
     for form in entry.non_trivial_forms() {
         debug_assert_ne!(form.form, entry.word);
 
-        if should_break_at_finish_forms(edition, source, form) {
+        if should_break_at_forms_fi_en(edition, source, form) {
             break;
         }
 
@@ -588,7 +568,7 @@ fn process_forms(edition: Edition, source: Lang, entry: &WordEntry, irs: &mut Ti
     }
 }
 
-// This requires knowledge of witktionary table structures, the edition language and Yomitan.
+// This requires knowledge of wiktionary table structures, the edition language and Yomitan.
 // The point being to skip unnecessary forms because either:
 // - They are already included in a shorter form which is equally useful
 //   Ex. if we have the fr "arrive", don't add "j'arrive"
@@ -645,7 +625,7 @@ fn should_skip_form(edition: Edition, source: Lang, entry: &WordEntry, form: &Fo
         }
         (Edition::En, Lang::Fi) => {
             // Bloated, remove anything non-essential
-            // For the reasoning behind possessive, see. should_break_at_finish_forms
+            // For the reasoning behind possessive, see. should_break_at_forms_fi_en
             //
             // Possessive forms come tagged either "possessive" or, since the tables now
             // expose the number of the possessum, "singular-possessive"/"plural-possessive".
@@ -681,7 +661,7 @@ fn is_japanese_romanization(form: &str) -> bool {
 // There are simply too many forms, so we prune the less used (possessive).
 //
 // https://uusikielemme.fi/finnish-grammar/possessive-suffixes-possessiivisuffiksit#one
-fn should_break_at_finish_forms(edition: Edition, source: Lang, form: &Form) -> bool {
+fn should_break_at_forms_fi_en(edition: Edition, source: Lang, form: &Form) -> bool {
     if matches!((edition, source), (Edition::En, Lang::Fi)) {
         // HACK: 1. For tables that parse the title
         // https://kaikki.org/dictionary/Finnish/meaning/p/p%C3%A4/p%C3%A4%C3%A4.html
@@ -715,12 +695,7 @@ fn process_alt_forms(entry: &WordEntry, irs: &mut Tidy) {
 #[expect(clippy::single_match)]
 fn process_no_gloss(edition: Edition, entry: &WordEntry, irs: &mut Tidy) {
     match edition {
-        // Unfortunately we are in the same A from B, B from C situation discussed in
-        // preprocess_entry. There is no easy solution for adding the lemma back because at
-        // this point the gloss has been deleted. Maybe reconsider the original approach of
-        // deleting glosses, and mark them somehow as "inflection-only".
-        //
-        // At any rate, this will still add useful redirections.
+        // The forms of the participle are linked in `link_forms_to_lemma`.
         Edition::El => {
             if entry.is_participle()
                 && let Some(form_of) = entry.form_of.first()
@@ -748,7 +723,7 @@ fn process_no_gloss(edition: Edition, entry: &WordEntry, irs: &mut Tidy) {
 // It is relatively rare (since extra readings are rare), and as such, it has low priority.
 pub fn get_reading(edition: Edition, source: Lang, entry: &WordEntry) -> Option<String> {
     match (edition, source) {
-        (Edition::En | Edition::Zh, Lang::Ja) => get_japanese_reading(entry),
+        (Edition::En | Edition::Zh, Lang::Ja) => get_reading_ja(entry),
         (Edition::En, Lang::Fa) => entry.romanization_form().map(|f| f.form.clone()),
         (Edition::Ja, _) => entry.transliteration_form().map(|f| {
             f.form
@@ -779,7 +754,7 @@ fn get_canonical_word(source: Lang, entry: &WordEntry) -> Option<String> {
 // TODO: work with this to return a &str
 //
 // Does not support multiple readings
-fn get_japanese_reading(entry: &WordEntry) -> Option<String> {
+fn get_reading_ja(entry: &WordEntry) -> Option<String> {
     // The original parses head_templates directly (which probably deserves a PR to
     // wiktextract), although imo pronunciation templates should have been better.
     // There is no pronunciation template info in en-wiktextract, and while I think that
@@ -1130,25 +1105,13 @@ fn handle_inflection_sense(
     }
 }
 
-// (This comment talks about the Italian edition since it was the first implementation)
+// The most generic way of dealing with inflections: it only needs one "form_of" at sense level.
+//
+// Kaikki splits the entries by etymology and part of speech, so the glosses of a noun and a verb
+// with the same spelling (ex. "cura" in Italian) are not mixed. Therefore, if there is a "form_of",
+// every gloss is about the inflection.
 //
 // Cf. https://kaikki.org/itwiktionary/Italiano/meaning/s/sc/scorrevo.html
-//
-// This is the most generic way of dealing with inflection, but assumes that the
-// edition is parsed by kaikki with "form_of" at sense level. It could be extended to
-// other languages.
-//
-// Note: because of how "etymologies" (read, definitions) are processed by Kaikki, we
-// are guaranteed that if we find an inflection, all the glosses are variations of that
-// inflection.
-// This means that a word like "cura", that both in Spanish and Italian is both a verb
-// and a noun, will not have the glosses intermingled: we will only find glosses for
-// the verb in the verb "etymology", and similarly for the noun.
-// Therefore, we can safely assume that, if we have a form_of, every gloss is an
-// explanation about the inflection, and that the only condition we really care about,
-// is the presence of a "form_of".
-//
-// Cf. https://it.wiktionary.org/wiki/cura#Italiano (fixed recently)
 // Cf. https://it.wiktionary.org/wiki/ceni#Italiano
 fn handle_inflection_sense_generic(
     source: Lang,
@@ -1371,7 +1334,7 @@ pub fn normalize_orthography(source: Lang, word: &str) -> String {
 /// Yomitan looks up the lemma of a form exactly as we write it, without normalizing it.
 ///
 /// This is a simple version of the rules of [Wiktionary] (`strip_diacritics`): not 100%
-/// accurate, but better than the plain [`normalize_orthography`] that we used before.
+/// accurate, but better than the plain [`normalize_orthography`].
 /// Kaikki has this title in the `links` of a sense, but only for the English edition.
 ///
 /// [Wiktionary]: https://en.wiktionary.org/wiki/Module:languages/data/2

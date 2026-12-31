@@ -207,13 +207,11 @@ impl Diagnostics {
 
         self.pos.process(edition, source, target, entry.pos, word);
 
-        // for tag in entry.tags {
         for tag in entry.tags.into_iter().chain(entry.topics) {
             self.tags_top.process(edition, source, target, tag, word);
         }
 
         for sense in entry.senses {
-            // for tag in sense.tags {
             for tag in sense.tags.into_iter().chain(sense.topics) {
                 self.tags_inner.process(edition, source, target, tag, word);
             }

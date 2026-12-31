@@ -1,6 +1,9 @@
 //! Post-processing pass.
 //!
-//! Deduplicates and normalizes tags across all forms.
+//! Runs once all the entries are processed, for what needs to see all the lemmas and forms:
+//! - Add the kanji and odoriji writings (only ja-ja)
+//! - Deduplicate, merge and sort the tags of each form
+//! - Link the forms of a form to the lemma
 
 use crate::{
     Map, Set,
@@ -13,24 +16,11 @@ use crate::{
 };
 
 pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
-    // Check for form redirects A > B where B does not have a lemma, to remove bloat.
-    // This can happen when:
-    // 1. A form redirects to another form that's not registered as a lemma
-    // 2. Data inconsistencies in the source dictionary
-    //
-    // Caveats:
-    // 1. People using multiple dictionaries, where B as a lemma in another dict.
-    // 2. A > B > C and C has a lemma (to test)
-    // check_orphaned_redirects(irs);
-
     // SAFETY: for the main dictionary, EditionSpec is always of the One variant.
     // This cast is only for convenience, we could match on EditionSpec variants directly.
     let edition: Edition = langs.edition.try_into().unwrap();
     if (edition, langs.source) == (Edition::Ja, Lang::Ja) {
-        let kana_to_kanji = collect_kana_to_kanji(&irs.form_map);
-        postprocess_japanese_kanji_lemmas(irs, &kana_to_kanji);
-        postprocess_japanese_kanji_forms(&mut irs.form_map, &kana_to_kanji);
-        postprocess_japanese_odoriji_lemmas(irs);
+        postprocess_ja_ja(irs);
         // Write ir message again after the changes.
         found_ir_message_impl(langs, irs);
     }
@@ -42,13 +32,33 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
     link_forms_to_lemma(langs.source, irs);
 }
 
+fn postprocess_forms(form_map: &mut FormMap) {
+    for (_, _, _, _, rows) in form_map.flat_iter_mut() {
+        // Keep only unique rows and remove row subsets
+        remove_redundant_tag_rows(rows);
+
+        // Merges
+        merge_tag_rows(rows);
+
+        // Sort the tags of each row
+        for row in rows.iter_mut() {
+            let mut tags: Vec<&str> = row.tags().collect();
+            sort_tags(&mut tags);
+            *row = TagRow::from_tags(&tags);
+        }
+
+        sort_tag_rows(rows);
+    }
+}
+
 /// If a form redirects to a word that is not a lemma, but a form of one, redirect to that lemma.
 ///
 /// Ex. καθορισμένη > καθορισμένος > καθορίζω becomes καθορισμένη > καθορίζω.
 ///
 /// Those words have no lemma because we skip the entries that only describe another word
-/// ("participle of..."). Without this, their forms show nothing: Yomitan only follows one redirect,
-/// and the other formats drop the forms without a lemma.
+/// ("participle of..."), but they can have their own table: a participle comes from a verb, and
+/// declines like an adjective. Without this, the forms in that table show nothing: Yomitan only
+/// follows one redirect, and the other formats drop the forms without a lemma.
 ///
 /// The word is kept in the tags (feminine singular « καθορισμένος), written like Yomitan writes
 /// several steps. Otherwise nejsem (I am not) > nebýt > být would look like "I am".
@@ -58,8 +68,6 @@ pub fn postprocess_main(langs: LangSpecs, irs: &mut Tidy) {
 ///
 /// NOTE: the link can be wrong if unrelated words share the word in between, mostly in ja-ja:
 /// 申す (to say) > もうす > 帽子 (hat).
-///
-/// TODO: clear previous discussions about this topic in the codebase
 fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     let lemmas: Set<_> = irs.lemma_map.0.keys().map(|k| k.lemma.as_str()).collect();
     let forms = &mut irs.form_map.0;
@@ -99,46 +107,11 @@ fn link_forms_to_lemma(source: Lang, irs: &mut Tidy) {
     }
 }
 
-// For now, only diagnostic.
-#[allow(unused)]
-fn check_orphaned_redirects(irs: &mut Tidy) {
-    let mut orphaned_count = 0;
-    let total = irs.form_map.len();
-
-    let lemmas_found: Set<_> = irs
-        .lemma_map
-        .0
-        .iter()
-        .map(|(key, _)| key.lemma.as_str())
-        .collect();
-
-    for (uninfl, _, _, _, _) in irs.form_map.flat_iter() {
-        if !lemmas_found.contains(uninfl) {
-            // tracing::debug!("{:?} does not exist as lemma", uninfl);
-            orphaned_count += 1;
-        }
-    }
-
-    tracing::error!("{orphaned_count} orphaned_count from {total}");
-}
-
-fn postprocess_forms(form_map: &mut FormMap) {
-    for (_, _, _, _, rows) in form_map.flat_iter_mut() {
-        // Keep only unique rows and remove row subsets
-        remove_redundant_tag_rows(rows);
-
-        // Merges
-        merge_tag_rows(rows);
-
-        // Sort the tags of each row
-        for row in rows.iter_mut() {
-            let mut tags: Vec<&str> = row.tags().collect();
-            sort_tags(&mut tags);
-            *row = TagRow::from_tags(&tags);
-        }
-
-        sort_tag_rows(rows);
-    }
+fn postprocess_ja_ja(irs: &mut Tidy) {
+    let kana_to_kanji = collect_kana_to_kanji(&irs.form_map);
+    postprocess_kanji_lemmas_ja_ja(irs, &kana_to_kanji);
+    postprocess_kanji_forms_ja_ja(&mut irs.form_map, &kana_to_kanji);
+    postprocess_odoriji_lemmas_ja_ja(irs);
 }
 
 fn is_kana_to_kanji_row(row: &TagRow) -> bool {
@@ -170,7 +143,7 @@ fn collect_kana_to_kanji(form_map: &FormMap) -> Map<String, Vec<String>> {
     map
 }
 
-fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String, Vec<String>>) {
+fn postprocess_kanji_lemmas_ja_ja(irs: &mut Tidy, kana_to_kanji: &Map<String, Vec<String>>) {
     let mut new_lemmas = LemmaMap::default();
     for (lemma, _, pos, info) in irs.lemma_map.flat_iter() {
         let Some(kanji_writings) = kana_to_kanji.get(lemma) else {
@@ -188,7 +161,7 @@ fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String,
         // We use the wiktionary link to dedup to avoid inserting twice the same info.
         // Because the link alone includes many etymologies, we also use etymology_text
         // (unrelated to etymology, it could have been any other field), to be less coarse.
-        // It is not unfallible (the proper, and expensive, solution would be to hash "info")
+        // It is not infallible (the proper, and expensive, solution would be to hash "info")
         // but should be valid for almost, if not every practical case.
         let mut seen = Set::default();
         for info in infos {
@@ -232,10 +205,7 @@ fn postprocess_japanese_kanji_lemmas(irs: &mut Tidy, kana_to_kanji: &Map<String,
     );
 }
 
-fn postprocess_japanese_kanji_forms(
-    form_map: &mut FormMap,
-    kana_to_kanji: &Map<String, Vec<String>>,
-) {
+fn postprocess_kanji_forms_ja_ja(form_map: &mut FormMap, kana_to_kanji: &Map<String, Vec<String>>) {
     // Step 1: Collect conjugated kana forms: kana_root -> Vec<(conjugated_kana, pos, rows)>
     // uninflected=kana, inflected=conjugated_kana
     let mut kana_conjugations: Map<String, Vec<(String, String, Vec<TagRow>)>> = Map::default();
@@ -324,7 +294,7 @@ fn replace_kana_prefix_with_kanji(
     }
 }
 
-fn postprocess_japanese_odoriji_lemmas(irs: &mut Tidy) {
+fn postprocess_odoriji_lemmas_ja_ja(irs: &mut Tidy) {
     let lemmas: Set<&str> = irs
         .lemma_map
         .0
